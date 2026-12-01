@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "g3_base": "69ce387b4111dcf9f9035ee33bb91d4a35f360cb",
+  "g4_a": {
+    "evidence_type": "mathematical_witness",
+    "rate_hypotheses": [
+      {"name": "stable", "kappa": "0", "prior": "1/4"},
+      {"name": "slow", "kappa": "3/25", "prior": "1/4"},
+      {"name": "medium", "kappa": "3/10", "prior": "1/4"},
+      {"name": "fast", "kappa": "16/25", "prior": "1/4"}
+    ],
+    "rule_stationary_on": "1/2",
+    "jam_model": "G3 frozen fit, shared and independent across doors",
+    "emissions": "G3 registered table",
+    "baselines": "G3 fixed dynamic and development-selected adaptive decay",
+    "diagnostics": ["frozen_hypothesis_weights", "door_swap", "lock_only", "duplicate_id", "public_replay"],
+    "witness_search": {
+      "past_ticks": [4, 5, 6, 7, 8, 9],
+      "schedules": ["attempt_only", "audit_every_third_tick"],
+      "root_frames": ["task_start", "after_shared_attempt_failure"],
+      "initial_budget": 42,
+      "matching": ["room", "current_door", "memory_version", "current_and_last_visible_observation", "local_and_total_budget", "counts_by_action_door_outcome"],
+      "acceptance": "Each pair has different rate posteriors and different unique optimal first actions with positive exact regret on both sides; at least one side selects a verification action. Each configured baseline and the frozen-weight control incur strict regret on at least one side. Find two distinct pairs across different schedules or current ticks."
+    }
+  },
+  "g4_b": {
+    "evidence_type": "offline_development",
+    "a_acceptance_commit": "6a9eac12ba87f4d63042231ef1278e910734459b",
+    "namespace": "ftmr-v4-g4-20261117/development/v1",
+    "worlds_per_condition": 16,
+    "condition_order": ["W1", "W2", "W3", "W4"],
+    "conditions": {
+      "W1": {"label": "stable rules, nominal faults", "rule_p01": "0", "rule_p10": "0", "jam": "g3_fit"},
+      "W2": {"label": "slow persistent rule changes", "rule_p01": "2/25", "rule_p10": "2/25", "jam": "g3_fit"},
+      "W3": {"label": "fast rule changes", "rule_p01": "7/25", "rule_p10": "7/25", "jam": "g3_fit"},
+      "W4": {"label": "stable rules, frequent transient faults", "rule_p01": "0", "rule_p10": "0",
+             "jam": {"p01": "3/5", "p10": "9/10"}}
+    },
+    "base_methods": ["dynamic", "adaptive", "hierarchical"],
+    "ablations": ["freeze_weights", "fixed_prior_mean", "no_fault_state", "exchangeable_counts", "no_provenance", "adaptive"],
+    "primary_budget": 42,
+    "sensitivity_budgets": [30, 54],
+    "primary_endpoint": "Per world: completed tasks / 12 fixed exposures under budget 42. Each world and condition equally weighted.",
+    "safety_endpoint": "False revision events / 12 fixed task exposures, contrasted against each baseline at budget 42.",
+    "safety_margin_max_excess": "1/100",
+    "primary_margin_vs_strongest": "3/100",
+    "min_conditions_with_positive_gain_vs_both": 2,
+    "attribution": {
+      "completion_vs_each_of": ["freeze_weights", "fixed_prior_mean"],
+      "completion_difference_strictly_positive": true,
+      "same_prefix_companion": "freeze_weights",
+      "min_strict_disagreements": 1,
+      "utility_tolerance": 1e-10
+    },
+    "duplicate_delivery": {"action": "attempt", "occurrence_per_task": 1, "replays": 1},
+    "common_random_numbers": "G3 FixedWorld keyed by namespace, condition index, world index, and SHA-256 of canonical [namespace, condition ID, world index].",
+    "calibration": {"rule_probability_bin_count": 5, "rate_interval_mass": "9/10"},
+    "analysis": {
+      "paired_interval": "Two-sided descriptive percentile interval by paired bootstrap within each condition; resample worlds, then pool equal strata weights.",
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 2026111704,
+      "bootstrap_confidence": "19/20",
+      "missing_data": "Any incomplete or nonreplayable cell blocks the whole cohort. Recover deterministic technical failures on the original keys with the same freeze.",
+      "reproducibility_required": true
+    }
+  },
+  "g4_c": {"state": "PENDING_G4_B", "execution_authorized": false}
+}

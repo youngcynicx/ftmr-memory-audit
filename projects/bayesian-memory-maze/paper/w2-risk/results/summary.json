@@ -1,0 +1,401 @@
+{
+  "arm_means": {
+    "B": {
+      "D0": {
+        "completed_tasks": 1.625850473488936,
+        "cost": 7.425298345418846,
+        "current_audit": 0.8631623002076402,
+        "current_completed": 0.7851843504853304,
+        "current_correct_revision": 0.7673433054465272,
+        "current_cost": 4.721003480174145,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 1.0,
+        "current_missed_revision": 0.23265669455347293,
+        "next_audit": 0.355384746853621,
+        "next_completed": 0.8406661230036057,
+        "next_correct_revision": 0.1843659369520878,
+        "next_cost": 2.7042948652447003,
+        "next_false_revision": 0.015053370579574567,
+        "next_initial_stale": 0.2754316234249172,
+        "next_memory_valid": 0.7245683765750828,
+        "next_missed_revision": 0.09106568647282948,
+        "reference_probe_used": 0.0,
+        "utility": 1.6208326832957447
+      },
+      "D2": {
+        "completed_tasks": 1.6235159646560764,
+        "cost": 7.42478042726115,
+        "current_audit": 0.8634641297295514,
+        "current_completed": 0.7815251876719447,
+        "current_correct_revision": 0.7771177167565964,
+        "current_cost": 4.756168809952414,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 1.0,
+        "current_missed_revision": 0.22288228324340373,
+        "next_audit": 0.342919165211826,
+        "next_completed": 0.8419907769841319,
+        "next_correct_revision": 0.17815355978338698,
+        "next_cost": 2.668611617308737,
+        "next_false_revision": 0.014497076545250717,
+        "next_initial_stale": 0.2672211179244592,
+        "next_memory_valid": 0.7327788820755409,
+        "next_missed_revision": 0.08906755814107217,
+        "reference_probe_used": 0.687036748190578,
+        "utility": 1.6186836058076597
+      },
+      "audit": {
+        "completed_tasks": 1.6317112876501156,
+        "cost": 7.4361859266901895,
+        "current_audit": 0.8634641297295514,
+        "current_completed": 0.7815251876719447,
+        "current_correct_revision": 0.7771177167565964,
+        "current_cost": 4.756168809952414,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 1.0,
+        "current_missed_revision": 0.22288228324340373,
+        "next_audit": 0.3657861663828443,
+        "next_completed": 0.8501860999781711,
+        "next_correct_revision": 0.1982280640477766,
+        "next_cost": 2.6800171167377753,
+        "next_false_revision": 0.014553276188531469,
+        "next_initial_stale": 0.2672211179244592,
+        "next_memory_valid": 0.7327788820755409,
+        "next_missed_revision": 0.06899305387668253,
+        "reference_probe_used": 0.687036748190578,
+        "utility": 1.6268601955872717
+      }
+    },
+    "overall": {
+      "D0": {
+        "completed_tasks": 1.6398117757169093,
+        "cost": 5.911926266620811,
+        "current_audit": 0.4752644512852191,
+        "current_completed": 0.7604785711299757,
+        "current_correct_revision": 0.20603303529254097,
+        "current_cost": 3.717697177716652,
+        "current_false_revision": 0.020857546448298667,
+        "current_initial_stale": 0.2817999555981324,
+        "current_missed_revision": 0.07576692030559141,
+        "next_audit": 0.21281974345605992,
+        "next_completed": 0.8793332045869334,
+        "next_correct_revision": 0.09286839397614378,
+        "next_cost": 2.1942290889041596,
+        "next_false_revision": 0.01096326390381224,
+        "next_initial_stale": 0.1611645520732677,
+        "next_memory_valid": 0.8388354479267324,
+        "next_missed_revision": 0.06829615809712387,
+        "reference_probe_used": 0.0,
+        "utility": 1.6292048389328722
+      },
+      "D2": {
+        "completed_tasks": 1.6430375704715614,
+        "cost": 5.8367465692977,
+        "current_audit": 0.40257326476978966,
+        "current_completed": 0.762117899222866,
+        "current_correct_revision": 0.20736111524166587,
+        "current_cost": 3.6702872011477834,
+        "current_false_revision": 0.01721720256123832,
+        "current_initial_stale": 0.2817999555981324,
+        "current_missed_revision": 0.07443884035646657,
+        "next_audit": 0.19644890806103738,
+        "next_completed": 0.8809196712486954,
+        "next_correct_revision": 0.08709772657323135,
+        "next_cost": 2.166459368149917,
+        "next_false_revision": 0.009967365631300254,
+        "next_initial_stale": 0.15699107605087212,
+        "next_memory_valid": 0.8430089239491279,
+        "next_missed_revision": 0.06989334947764077,
+        "reference_probe_used": 0.6134185303514377,
+        "utility": 1.633976047740715
+      },
+      "audit": {
+        "completed_tasks": 1.6360257785582746,
+        "cost": 5.960553299110186,
+        "current_audit": 0.40257326476978966,
+        "current_completed": 0.762117899222866,
+        "current_correct_revision": 0.20736111524166587,
+        "current_cost": 3.6702872011477834,
+        "current_false_revision": 0.01721720256123832,
+        "current_initial_stale": 0.2817999555981324,
+        "current_missed_revision": 0.07443884035646657,
+        "next_audit": 0.3016383112714676,
+        "next_completed": 0.8739078793354086,
+        "next_correct_revision": 0.11364701887170665,
+        "next_cost": 2.2902660979624034,
+        "next_false_revision": 0.017536384585846023,
+        "next_initial_stale": 0.15699107605087212,
+        "next_memory_valid": 0.8430089239491279,
+        "next_missed_revision": 0.04334405717916545,
+        "reference_probe_used": 0.6134185303514377,
+        "utility": 1.6244412495092464
+      }
+    }
+  },
+  "bootstrap_invalid": 0,
+  "bootstrap_valid": 20000,
+  "distinct_histories": 72,
+  "eligible": 313,
+  "flow": {
+    "eligible": 313,
+    "first_attempt_success": 721,
+    "insufficient_global_after_failure": 0,
+    "no_action": 0,
+    "other_first_action": 166
+  },
+  "initial_B": {
+    "realized_worlds": 82,
+    "weighted_mass": 66.8079035098798,
+    "zero_mass_worlds": 0
+  },
+  "model_requests": 0,
+  "natural_balance": {
+    "global": {
+      "26": 4,
+      "27": 4,
+      "28": 6,
+      "29": 7,
+      "30": 12,
+      "31": 60,
+      "32": 56,
+      "33": 54,
+      "34": 107,
+      "35": 3
+    },
+    "local": {
+      "3": 4,
+      "4": 309
+    }
+  },
+  "negative_subtree_comparison": {
+    "different": 3,
+    "equal": 103,
+    "hierarchical_did_not_probe_first": 121,
+    "known_rate_did_not_probe_first": 86
+  },
+  "next_completion": {
+    "D2_minus_D0": {
+      "B": {
+        "estimate": 0.001324653980526217,
+        "interval": [
+          -0.00029102731756322004,
+          0.003226786997791608
+        ]
+      },
+      "overall": {
+        "estimate": 0.0015864666617620162,
+        "interval": [
+          0.0010506578767369012,
+          0.0021967602139014598
+        ]
+      }
+    },
+    "audit_minus_D0": {
+      "B": {
+        "estimate": 0.009519976974565336,
+        "interval": [
+          0.007745899883540051,
+          0.011542657038263345
+        ]
+      },
+      "overall": {
+        "estimate": -0.005425325251524788,
+        "interval": [
+          -0.006461941478520174,
+          -0.004451884156906162
+        ]
+      }
+    },
+    "audit_minus_D2": {
+      "B": {
+        "estimate": 0.00819532299403912,
+        "interval": [
+          0.007383662617009864,
+          0.009010092181542272
+        ]
+      },
+      "overall": {
+        "estimate": -0.0070117919132868115,
+        "interval": [
+          -0.008271414536536686,
+          -0.00584422784970947
+        ]
+      }
+    }
+  },
+  "opposing_directions": {
+    "D2_minus_D0": {
+      "count": 155,
+      "denominator": 313,
+      "distinct_count": 16,
+      "distinct_denominator": 72,
+      "interval": [
+        0.4402132279450937,
+        0.5503183141985191
+      ]
+    },
+    "audit_minus_D2": {
+      "count": 192,
+      "denominator": 313,
+      "distinct_count": 28,
+      "distinct_denominator": 72,
+      "interval": [
+        0.5584058817857757,
+        0.6656809541487226
+      ]
+    }
+  },
+  "other_first_actions": {
+    "probe_other": 17,
+    "rule_audit": 149
+  },
+  "other_mean_differences": {
+    "D2_minus_D0": {
+      "B": {
+        "completed_tasks": -0.002334508832859683,
+        "cost": -0.0005179181576959735,
+        "current_audit": 0.00030182952191126766,
+        "current_completed": -0.0036591628133857412,
+        "current_correct_revision": 0.009774411310069175,
+        "current_cost": 0.035165329778268806,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": -0.009774411310069203,
+        "next_audit": -0.012465581641794954,
+        "next_completed": 0.0013246539805262803,
+        "next_correct_revision": -0.006212377168700822,
+        "next_cost": -0.03568324793596345,
+        "next_false_revision": -0.0005562940343238499,
+        "next_initial_stale": -0.008210505500458043,
+        "next_memory_valid": 0.008210505500458098,
+        "next_missed_revision": -0.001998128331757304,
+        "reference_probe_used": 0.687036748190578,
+        "utility": -0.002149077488085016
+      },
+      "overall": {
+        "completed_tasks": 0.0032257947546521226,
+        "cost": -0.0751796973231107,
+        "current_audit": -0.07269118651542944,
+        "current_completed": 0.0016393280928902465,
+        "current_correct_revision": 0.0013280799491248996,
+        "current_cost": -0.04740997656886847,
+        "current_false_revision": -0.003640343887060346,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": -0.001328079949124844,
+        "next_audit": -0.016370835395022543,
+        "next_completed": 0.0015864666617619871,
+        "next_correct_revision": -0.005770667402912433,
+        "next_cost": -0.027769720754242666,
+        "next_false_revision": -0.0009958982725119855,
+        "next_initial_stale": -0.004173476022395567,
+        "next_memory_valid": 0.004173476022395484,
+        "next_missed_revision": 0.0015971913805168936,
+        "reference_probe_used": 0.6134185303514377,
+        "utility": 0.004771208807842875
+      }
+    },
+    "audit_minus_D0": {
+      "B": {
+        "completed_tasks": 0.005860814161179562,
+        "cost": 0.010887581271343372,
+        "current_audit": 0.00030182952191126766,
+        "current_completed": -0.0036591628133857412,
+        "current_correct_revision": 0.009774411310069175,
+        "current_cost": 0.035165329778268806,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": -0.009774411310069203,
+        "next_audit": 0.0104014195292233,
+        "next_completed": 0.009519976974565414,
+        "next_correct_revision": 0.013862127095688792,
+        "next_cost": -0.02427774850692499,
+        "next_false_revision": -0.0005000943910430985,
+        "next_initial_stale": -0.008210505500458043,
+        "next_memory_valid": 0.008210505500458098,
+        "next_missed_revision": -0.022072632596146946,
+        "reference_probe_used": 0.687036748190578,
+        "utility": 0.006027512291526982
+      },
+      "overall": {
+        "completed_tasks": -0.003785997158634702,
+        "cost": 0.04862703248937539,
+        "current_audit": -0.07269118651542944,
+        "current_completed": 0.0016393280928902465,
+        "current_correct_revision": 0.0013280799491248996,
+        "current_cost": -0.04740997656886847,
+        "current_false_revision": -0.003640343887060346,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": -0.001328079949124844,
+        "next_audit": 0.0888185678154077,
+        "next_completed": -0.005425325251524837,
+        "next_correct_revision": 0.02077862489556287,
+        "next_cost": 0.09603700905824386,
+        "next_false_revision": 0.006573120682033784,
+        "next_initial_stale": -0.004173476022395567,
+        "next_memory_valid": 0.004173476022395484,
+        "next_missed_revision": -0.024952100917958422,
+        "reference_probe_used": 0.6134185303514377,
+        "utility": -0.004763589423625758
+      }
+    },
+    "audit_minus_D2": {
+      "B": {
+        "completed_tasks": 0.008195322994039245,
+        "cost": 0.011405499429039345,
+        "current_audit": 0.0,
+        "current_completed": 0.0,
+        "current_correct_revision": 0.0,
+        "current_cost": 0.0,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": 0.0,
+        "next_audit": 0.022867001171018253,
+        "next_completed": 0.008195322994039134,
+        "next_correct_revision": 0.020074504264389614,
+        "next_cost": 0.011405499429038457,
+        "next_false_revision": 5.6199643280751416e-05,
+        "next_initial_stale": 0.0,
+        "next_memory_valid": 0.0,
+        "next_missed_revision": -0.020074504264389642,
+        "reference_probe_used": 0.0,
+        "utility": 0.008176589779611998
+      },
+      "overall": {
+        "completed_tasks": -0.0070117919132868245,
+        "cost": 0.12380672981248608,
+        "current_audit": 0.0,
+        "current_completed": 0.0,
+        "current_correct_revision": 0.0,
+        "current_cost": 0.0,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": 0.0,
+        "next_audit": 0.10518940321043024,
+        "next_completed": -0.0070117919132868245,
+        "next_correct_revision": 0.026549292298475302,
+        "next_cost": 0.12380672981248653,
+        "next_false_revision": 0.007569018954545769,
+        "next_initial_stale": 0.0,
+        "next_memory_valid": 0.0,
+        "next_missed_revision": -0.026549292298475316,
+        "reference_probe_used": 0.0,
+        "utility": -0.009534798231468633
+      }
+    }
+  },
+  "provenance": {
+    "design_sha256": "f1432c48fc1537dfd7bb1d02ccfb3eba67f99977977371cd43f1f6b8be84542a",
+    "freeze": "3e4f2ed5d90d65f9fa7af4342dde6333c8b88b05",
+    "manifest_sha256": "7e699f8919c3e7cc7def126eb44d49dabb292b8a52de9ba0f8b02d22c3aead8c"
+  },
+  "supports_average_tradeoff": true,
+  "trigger": {
+    "B_and_trigger_mass": 1.5276964077936945,
+    "B_probability": 0.022867001171018236,
+    "overall_probability": 0.10518940321043024,
+    "p_B_given_trigger": 0.046400293615745984,
+    "positive_distinct_histories": 28,
+    "positive_worlds": 192,
+    "weighted_mass": 32.924283204864665
+  },
+  "worlds": 1200
+}

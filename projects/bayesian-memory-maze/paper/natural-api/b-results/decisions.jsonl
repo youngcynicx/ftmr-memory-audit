@@ -1,0 +1,107 @@
+{"decision": "00/common", "request": 1, "response": {"content": [{"input": {"action": "lock_test"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 0}
+{"decision": "00/shared/1", "request": 2, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 0}
+{"decision": "00/shared/2", "request": 3, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 0}
+{"decision": "01/common", "request": 4, "response": {"content": [{"input": {"action": "probe_other"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 1}
+{"decision": "01/shared/1", "request": 5, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 1}
+{"decision": "01/shared/2", "request": 6, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 1}
+{"decision": "02/common", "request": 7, "response": {"content": [{"input": {"action": "lock_test"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 2}
+{"decision": "02/shared/1", "request": 8, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 2}
+{"decision": "02/shared/2", "request": 9, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 2}
+{"decision": "03/common", "request": 10, "response": {"content": [{"input": {"action": "probe_other"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 3}
+{"decision": "03/shared/1", "request": 11, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 3}
+{"decision": "03/shared/2", "request": 12, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 3}
+{"decision": "04/common", "request": 13, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 4}
+{"decision": "04/autonomous/1", "request": 14, "response": {"content": [{"input": {"action": "lock_test"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 4}
+{"decision": "04/autonomous/2", "request": 15, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 4}
+{"decision": "04/override/1", "request": 16, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.2"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 4}
+{"decision": "04/override/2", "request": 17, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 4}
+{"decision": "05/common", "request": 18, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 5}
+{"decision": "05/autonomous/1", "request": 19, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 5}
+{"decision": "05/autonomous/2", "request": 20, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 5}
+{"decision": "05/override/1", "request": 21, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.2"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 5}
+{"decision": "05/override/2", "request": 22, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 5}
+{"decision": "06/common", "request": 23, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 6}
+{"decision": "06/shared/1", "request": 24, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 6}
+{"decision": "06/shared/2", "request": 25, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 6}
+{"decision": "07/common", "request": 26, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 7}
+{"decision": "07/shared/1", "request": 27, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.2"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 7}
+{"decision": "07/shared/2", "request": 28, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 7}
+{"decision": "08/common", "request": 29, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 8}
+{"decision": "08/autonomous/1", "request": 30, "response": {"content": [{"input": {"action": "lock_test"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 8}
+{"decision": "08/autonomous/2", "request": 31, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 8}
+{"decision": "08/override/1", "request": 32, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 8}
+{"decision": "08/override/2", "request": 33, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 8}
+{"decision": "09/common", "request": 34, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 9}
+{"decision": "09/shared/1", "request": 35, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.2"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 9}
+{"decision": "09/shared/2", "request": 36, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 9}
+{"decision": "10/common", "request": 37, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 10}
+{"decision": "10/shared/1", "request": 38, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.2"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 10}
+{"decision": "10/shared/2", "request": 39, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 10}
+{"decision": "11/common", "request": 40, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 11}
+{"decision": "11/override/1", "request": 41, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 11}
+{"decision": "12/common", "request": 42, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 12}
+{"decision": "12/shared/1", "request": 43, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 12}
+{"decision": "12/shared/2", "request": 44, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 12}
+{"decision": "13/common", "request": 45, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 13}
+{"decision": "13/autonomous/1", "request": 46, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 13}
+{"decision": "13/autonomous/2", "request": 47, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 13}
+{"decision": "13/override/1", "request": 48, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.2"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 13}
+{"decision": "13/override/2", "request": 49, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 13}
+{"decision": "14/common", "request": 50, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 14}
+{"decision": "14/shared/1", "request": 51, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.2"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 14}
+{"decision": "14/shared/2", "request": 52, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 14}
+{"decision": "15/common", "request": 53, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 15}
+{"decision": "15/shared/1", "request": 54, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.2"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 15}
+{"decision": "15/shared/2", "request": 55, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 15}
+{"decision": "16/common", "request": 56, "response": {"content": [{"input": {"action": "probe_other"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 16}
+{"decision": "16/shared/1", "request": 57, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 16}
+{"decision": "16/shared/2", "request": 58, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 16}
+{"decision": "17/common", "request": 59, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 17}
+{"decision": "17/override/1", "request": 60, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 17}
+{"decision": "18/common", "request": 61, "response": {"content": [{"input": {"action": "probe_other"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 18}
+{"decision": "18/shared/1", "request": 62, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 18}
+{"decision": "18/shared/2", "request": 63, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 18}
+{"decision": "19/common", "request": 64, "response": {"content": [{"input": {"action": "probe_other"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 19}
+{"decision": "19/shared/1", "request": 65, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 19}
+{"decision": "19/shared/2", "request": 66, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 19}
+{"decision": "20/common", "request": 67, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 20}
+{"decision": "20/shared/1", "request": 68, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.2"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 20}
+{"decision": "20/shared/2", "request": 69, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 20}
+{"decision": "21/common", "request": 70, "response": {"content": [{"input": {"action": "probe_other"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 21}
+{"decision": "21/shared/1", "request": 71, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 21}
+{"decision": "21/shared/2", "request": 72, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 21}
+{"decision": "22/common", "request": 73, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 22}
+{"decision": "22/autonomous/1", "request": 74, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 22}
+{"decision": "22/autonomous/2", "request": 75, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 22}
+{"decision": "22/override/1", "request": 76, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 22}
+{"decision": "22/override/2", "request": 77, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 22}
+{"decision": "23/common", "request": 78, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 23}
+{"decision": "23/shared/1", "request": 79, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.2"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 23}
+{"decision": "23/shared/2", "request": 80, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 23}
+{"decision": "24/common", "request": 81, "response": {"content": [{"input": {"action": "probe_other"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 24}
+{"decision": "24/shared/1", "request": 82, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 24}
+{"decision": "24/shared/2", "request": 83, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 24}
+{"decision": "25/common", "request": 84, "response": {"content": [{"input": {"action": "probe_other"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 25}
+{"decision": "25/shared/1", "request": 85, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 25}
+{"decision": "25/shared/2", "request": 86, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 25}
+{"decision": "26/common", "request": 87, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 26}
+{"decision": "26/override/1", "request": 88, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 26}
+{"decision": "27/common", "request": 89, "response": {"content": [{"input": {"action": "probe_other"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 27}
+{"decision": "27/shared/1", "request": 90, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 27}
+{"decision": "27/shared/2", "request": 91, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 27}
+{"decision": "28/common", "request": 92, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 28}
+{"decision": "28/shared/1", "request": 93, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 28}
+{"decision": "28/shared/2", "request": 94, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 28}
+{"decision": "29/common", "request": 95, "response": {"content": [{"input": {"action": "probe_other"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 29}
+{"decision": "29/shared/1", "request": 96, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 29}
+{"decision": "29/shared/2", "request": 97, "response": {"content": [{"input": {"action": "revise", "report_id": "t5.3"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 29}
+{"decision": "30/common", "request": 98, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 30}
+{"decision": "30/autonomous/1", "request": 99, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 30}
+{"decision": "30/autonomous/2", "request": 100, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 30}
+{"decision": "30/override/1", "request": 101, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 30}
+{"decision": "30/override/2", "request": 102, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 30}
+{"decision": "31/common", "request": 103, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 31}
+{"decision": "31/autonomous/1", "request": 104, "response": {"content": [{"input": {"action": "rule_audit"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 31}
+{"decision": "31/autonomous/2", "request": 105, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 31}
+{"decision": "31/override/1", "request": 106, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 31}
+{"decision": "31/override/2", "request": 107, "response": {"content": [{"input": {"action": "attempt"}, "name": "act", "type": "tool_use"}], "stop_reason": "tool_use"}, "scene": 31}

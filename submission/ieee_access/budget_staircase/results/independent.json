@@ -1,0 +1,33 @@
+{
+  "bootstrap": {
+    "indices_sha256_uint16_le": "4450e583ae8cc1ff7851102bf6aa96ac77870aedc4d057c90c933976cc4faf5a",
+    "invalid": 0,
+    "valid": 20000
+  },
+  "cells": 10,
+  "checks": [
+    "four known cells regenerated exactly",
+    "all ledger worlds and cutoff weights",
+    "independent forward scoring of all archived trees and both accounts",
+    "task-5 release, report expiry, legal write and tree horizon",
+    "exact override trigger set, arrival, conditional completion and utility",
+    "trigger decomposition and grouped world-paired bootstrap with frozen indices"
+  ],
+  "eligible": 313,
+  "files": {
+    "anchor-regression.json": "f78573b15e225e0147ecde3acb4cf51b60d3c43eb6a3e00565947894ab5a226c",
+    "capture.json": "79f4f3b4e9358052062f3df410d88e52b0e3d1cb50c47bcb7d0ba22e47861f29",
+    "history-ledger.jsonl.gz": "eb71e042fa8dd9b578091446a44054fb7ba3a7a14dea66644892e552dd9df35a",
+    "path-gate-summary.json": "fee56c11280e7b970d209f451f46a00bc7770c649263be1159bbaa310c13e4ce",
+    "path-gates.jsonl.gz": "c681ad0e6056493d017973217092d93b159055202113090bc9b4d0f1ef54dee4",
+    "summary.json": "2254d258049a932fd983c5ffca4c1ca26f52b12c23fd6aba935581b511d0dc79",
+    "world-join.jsonl.gz": "851bd3015efa99ce5ddd719c212b26cf166ec6f0a588226b71a27416f2c754da"
+  },
+  "freeze": "b94e84f3d63c68bac192e7988f75ad8ee05d7ffa",
+  "histories": 72,
+  "model_requests": 0,
+  "new_worlds": 0,
+  "policy_trees": 2160,
+  "status": "verified",
+  "worlds": 1200
+}

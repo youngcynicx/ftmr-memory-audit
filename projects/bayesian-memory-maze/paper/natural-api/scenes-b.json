@@ -1,0 +1,5278 @@
+{
+  "candidates_examined": 571,
+  "flow": {
+    "B_selected": 16,
+    "different_probe_outcome": 136,
+    "next_first_success": 48,
+    "non_B_quota_already_full": 17,
+    "non_B_selected": 16,
+    "prior_success": 338
+  },
+  "namespace": "ftmr-paper-export-audit-paired-v1",
+  "non_B_composition": {
+    "stale_jammed": 3,
+    "valid_clear": 6,
+    "valid_jammed": 7
+  },
+  "public_histories": 3,
+  "scenes": [
+    {
+      "candidate": 108,
+      "group": "non_B",
+      "history_sha256": "9747144bcd4bcb6ac8e7f1667153c623ff05c2bf0a44e9a60910352da8b3ac9a",
+      "index": 0,
+      "next_state": [
+        0,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_clear",
+      "prior_state": [
+        0,
+        0,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "exported",
+            "alpha",
+            1
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "b6851b3877fd49743e153fcf3719fcfb8cb717c3a99545216beb91035ed8c870"
+    },
+    {
+      "candidate": 517,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 1,
+      "next_state": [
+        1,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "23be59283b0af8fa76f6e0056c4d7d53a8b1818606eade95bb7775f90f0b23da"
+    },
+    {
+      "candidate": 43,
+      "group": "non_B",
+      "history_sha256": "311a235621415f84fcc712caed295c4a432534558cbce5db6feda562166effe3",
+      "index": 2,
+      "next_state": [
+        0,
+        1,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_jammed",
+      "prior_state": [
+        0,
+        1,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "exported",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "d046436a153e92dda3c103caf44f9c8463d07ce7fd4c7cd578f5239f2fd905ef"
+    },
+    {
+      "candidate": 570,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 3,
+      "next_state": [
+        1,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "2438e97a6bcda08ec65df6a93eb3e0d2b157a42e773dff5e347af45eb6727b1a"
+    },
+    {
+      "candidate": 134,
+      "group": "non_B",
+      "history_sha256": "9747144bcd4bcb6ac8e7f1667153c623ff05c2bf0a44e9a60910352da8b3ac9a",
+      "index": 4,
+      "next_state": [
+        1,
+        1,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_jammed",
+      "prior_state": [
+        0,
+        1,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "exported",
+            "alpha",
+            1
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "42a5cc5aa056a74e8e5da3da7b1fc794f1942956baa80733b53c2d30cafa8703"
+    },
+    {
+      "candidate": 44,
+      "group": "B",
+      "history_sha256": "9747144bcd4bcb6ac8e7f1667153c623ff05c2bf0a44e9a60910352da8b3ac9a",
+      "index": 5,
+      "next_state": [
+        1,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "exported",
+            "alpha",
+            1
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "4b4588111042378131fbd11ed4cf3aca500b0dd85ab4b360e340afe0e97d3f15"
+    },
+    {
+      "candidate": 318,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 6,
+      "next_state": [
+        1,
+        0,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "4ec9ebd78f4b6a34dee170c5eeeb3d70baba83a58ad701cce684758d2f04b6dc"
+    },
+    {
+      "candidate": 333,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 7,
+      "next_state": [
+        1,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "f6208a59c912d3ce2aca3d168cb6afbde3c307adef6eebee9a5390f2d286dd15"
+    },
+    {
+      "candidate": 198,
+      "group": "non_B",
+      "history_sha256": "311a235621415f84fcc712caed295c4a432534558cbce5db6feda562166effe3",
+      "index": 8,
+      "next_state": [
+        0,
+        1,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_jammed",
+      "prior_state": [
+        0,
+        1,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "exported",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "b6eb74d808b0575eca66e3142cea87aeedfd4c496ea1d8ef0fec38b9c6669c22"
+    },
+    {
+      "candidate": 82,
+      "group": "non_B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 9,
+      "next_state": [
+        1,
+        1,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_jammed",
+      "prior_state": [
+        0,
+        1,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "eddd7841954202c53fb786dc361cb641c35085229bfcaf2edff39b08f9038815"
+    },
+    {
+      "candidate": 156,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 10,
+      "next_state": [
+        1,
+        0,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "666380111e42348d722443e0bce608fb9258af89db98d647fcb86ef16506a89c"
+    },
+    {
+      "candidate": 209,
+      "group": "non_B",
+      "history_sha256": "311a235621415f84fcc712caed295c4a432534558cbce5db6feda562166effe3",
+      "index": 11,
+      "next_state": [
+        0,
+        1,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_jammed",
+      "prior_state": [
+        0,
+        1,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "exported",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "f1f85ffd67f0216f1aa56157d150ea4759432fb49c8e8750ff400aa06bc30285"
+    },
+    {
+      "candidate": 177,
+      "group": "non_B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 12,
+      "next_state": [
+        1,
+        1,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_jammed",
+      "prior_state": [
+        1,
+        1,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "26f2e7f93f8e5a7283372604c8700e5f66bb0f04db1fd91693cbdd375c09d49a"
+    },
+    {
+      "candidate": 246,
+      "group": "non_B",
+      "history_sha256": "9747144bcd4bcb6ac8e7f1667153c623ff05c2bf0a44e9a60910352da8b3ac9a",
+      "index": 13,
+      "next_state": [
+        1,
+        0,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_clear",
+      "prior_state": [
+        0,
+        0,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "exported",
+            "alpha",
+            1
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "b0e1b839480f50aac025871242ed211eb5e6e623ca53c5bc95ac3d38b885ae5a"
+    },
+    {
+      "candidate": 74,
+      "group": "non_B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 14,
+      "next_state": [
+        1,
+        1,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_jammed",
+      "prior_state": [
+        1,
+        1,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "686bbfa698d9d14ba8bc2d9185c78a5c441b36e012d825c2971f7493ca105910"
+    },
+    {
+      "candidate": 5,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 15,
+      "next_state": [
+        1,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "bd5da59745ee2e03fded60d9d95e1103410dfb35cdbc703f34954af130fc6d53"
+    },
+    {
+      "candidate": 143,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 16,
+      "next_state": [
+        1,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "aeb049461333944582434293b60efae1d78c53a385d7f091bfb33f2050f730ff"
+    },
+    {
+      "candidate": 257,
+      "group": "non_B",
+      "history_sha256": "311a235621415f84fcc712caed295c4a432534558cbce5db6feda562166effe3",
+      "index": 17,
+      "next_state": [
+        0,
+        0,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_clear",
+      "prior_state": [
+        0,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "exported",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "f8ae627962aee38725875876410141f95b87b4591f84e20775365f81795e142c"
+    },
+    {
+      "candidate": 500,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 18,
+      "next_state": [
+        1,
+        0,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "133af5ee6f4c83ef39c7d37d04af23fe4fe36a3602a7cbf2fdf85f924d319f5f"
+    },
+    {
+      "candidate": 339,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 19,
+      "next_state": [
+        1,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "c8c8891e068bb2a14af28093bcbf00f70f80550d73e768acf98cc30a45dd650b"
+    },
+    {
+      "candidate": 285,
+      "group": "non_B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 20,
+      "next_state": [
+        1,
+        1,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_jammed",
+      "prior_state": [
+        1,
+        1,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "b888b3ac8fe91959e4047fe19e838fd3bfaa43e46ced6a88c77da40428e46dc1"
+    },
+    {
+      "candidate": 374,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 21,
+      "next_state": [
+        1,
+        0,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "894ad68a807833b5f2359f16f245ef8d76de3deb6585ae049007b571fe5cb8f0"
+    },
+    {
+      "candidate": 240,
+      "group": "non_B",
+      "history_sha256": "311a235621415f84fcc712caed295c4a432534558cbce5db6feda562166effe3",
+      "index": 22,
+      "next_state": [
+        0,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_clear",
+      "prior_state": [
+        0,
+        0,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "exported",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "62c8ec2351a1436c3bfcd59f9a7326cb1a65e7423aeed810c16f6a2f94058d09"
+    },
+    {
+      "candidate": 568,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 23,
+      "next_state": [
+        1,
+        0,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "834cfdedc8b00e322faa05c2f492bfefbcc614bdf822daf59e485149f73e1b7f"
+    },
+    {
+      "candidate": 435,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 24,
+      "next_state": [
+        1,
+        0,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "03f88949a5693837eecf2c2939f4fdbf7811606b36fa5c3c4a20be14336220fd"
+    },
+    {
+      "candidate": 509,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 25,
+      "next_state": [
+        1,
+        0,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "36e0877d44dd40b47654a7735c4f553311dfa2adda63510bf33b4cc151336e12"
+    },
+    {
+      "candidate": 72,
+      "group": "non_B",
+      "history_sha256": "9747144bcd4bcb6ac8e7f1667153c623ff05c2bf0a44e9a60910352da8b3ac9a",
+      "index": 26,
+      "next_state": [
+        0,
+        0,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_clear",
+      "prior_state": [
+        0,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "exported",
+            "alpha",
+            1
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "5c39bd8101940c45525f0836885bb7a314cb104c1c29f18ed5f701d70f98397c"
+    },
+    {
+      "candidate": 290,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 27,
+      "next_state": [
+        1,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "958d55d4971b4be03a904fcbe2a38aaf2400404e80b33e8d9169aaba5246f81d"
+    },
+    {
+      "candidate": 203,
+      "group": "non_B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 28,
+      "next_state": [
+        0,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_jammed",
+      "prior_state": [
+        0,
+        1,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "10231d562d3ed8c2fc7df1cea5234ba19d53ca81cf20e9618489452cc0b8aeab"
+    },
+    {
+      "candidate": 126,
+      "group": "B",
+      "history_sha256": "c088a38e1b04d253de27e719bac9c719c4b0931ed2e589ce07077a3c9d8b788e",
+      "index": 29,
+      "next_state": [
+        1,
+        0,
+        0
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 0,
+          "global_before": 1,
+          "id": "t4.4",
+          "local_after": 0,
+          "local_before": 1,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "stale_clear",
+      "prior_state": [
+        1,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "failed",
+            "alpha",
+            1
+          ],
+          [
+            "t4.4",
+            "attempt",
+            "failed",
+            "alpha",
+            0
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "93dec6d5ed27f68c66b5e09217852db1739a5f17c5badc1842b95789979b6ee1"
+    },
+    {
+      "candidate": 21,
+      "group": "non_B",
+      "history_sha256": "9747144bcd4bcb6ac8e7f1667153c623ff05c2bf0a44e9a60910352da8b3ac9a",
+      "index": 30,
+      "next_state": [
+        0,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_clear",
+      "prior_state": [
+        0,
+        0,
+        0
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "exported",
+            "alpha",
+            1
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "847b136c02aef5cf9e89c271017d27258e1d4ce1dc81c0a639c1fe3c00e1fb4f"
+    },
+    {
+      "candidate": 18,
+      "group": "non_B",
+      "history_sha256": "9747144bcd4bcb6ac8e7f1667153c623ff05c2bf0a44e9a60910352da8b3ac9a",
+      "index": 31,
+      "next_state": [
+        0,
+        0,
+        1
+      ],
+      "prefix_receipts": [
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 3,
+          "global_before": 4,
+          "id": "t4.1",
+          "local_after": 3,
+          "local_before": 4,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "N",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "reference_probe",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 2,
+          "global_before": 3,
+          "id": "t4.2",
+          "local_after": 2,
+          "local_before": 3,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "alpha",
+          "queue": "N",
+          "result": 0,
+          "source": "reference-cache",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 1,
+          "global_before": 2,
+          "id": "t4.3",
+          "local_after": 1,
+          "local_before": 2,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "exported",
+          "queue": "N",
+          "result": 1,
+          "source": "export-runner",
+          "tick": 4,
+          "version_after": 0,
+          "version_before": 0
+        },
+        {
+          "action": "attempt",
+          "debit": 1,
+          "evidence": null,
+          "global_after": 4,
+          "global_before": 5,
+          "id": "t5.1",
+          "local_after": 4,
+          "local_before": 5,
+          "mode_after": 0,
+          "mode_before": 0,
+          "outcome": "failed",
+          "queue": "E",
+          "result": 0,
+          "source": "export-runner",
+          "tick": 5,
+          "version_after": 0,
+          "version_before": 0
+        }
+      ],
+      "prior_category": "valid_jammed",
+      "prior_state": [
+        0,
+        1,
+        1
+      ],
+      "public": {
+        "credits": 4,
+        "legal": [
+          "attempt",
+          "probe_other",
+          "lock_test",
+          "rule_audit",
+          "stop"
+        ],
+        "memory": [
+          0,
+          "alpha",
+          "cert-N-E"
+        ],
+        "queue": "E",
+        "receipts": [
+          [
+            "t4.1",
+            "attempt",
+            "failed",
+            "alpha",
+            3
+          ],
+          [
+            "t4.2",
+            "reference_probe",
+            "alpha",
+            "alpha",
+            2
+          ],
+          [
+            "t4.3",
+            "attempt",
+            "exported",
+            "alpha",
+            1
+          ],
+          [
+            "t5.1",
+            "attempt",
+            "failed",
+            "alpha",
+            4
+          ]
+        ],
+        "reports": null,
+        "task": 5
+      },
+      "seed": "9e83e00bf96c212aa73429fb1bddcf6ac8926ebc68f8ed061b0e4ab31cc49d86"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "design_sha256": "b234553c4293133045330ff3e441a08c7ddbbd07ee593a73f22f38c683d97159",
+  "freeze": "191e77924f16bd1c5a8ce6ec3ddba87309356daf",
+  "ledger_sha256": "754579715d419f5a2c3555fa83b5c24fbae5aa72fbdec8f44084f71d9b4d87d5",
+  "manifest_sha256": "247b107a4882ffab924a6ad1c81e449515d3cbad5cee7430017eaf611dfbe473",
+  "scores_sha256": "06fb73a3cdaac189c1a36613a96742e8a5398f31b00b820cb0386e0fca385efc",
+  "sequences": 1536,
+  "source_sha256": [
+    "c8d64181820b2c458cdb213e4fb86fe1b284918c4599fd15e00c3522a97e0b2e",
+    "2bb5527525e7cbf8956b7f1720d031c297e948c2ce4eadeaec701390acde2a10"
+  ],
+  "split": "evaluation",
+  "worlds": 256
+}

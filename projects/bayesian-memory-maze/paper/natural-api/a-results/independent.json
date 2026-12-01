@@ -1,0 +1,10 @@
+{
+  "exact_histories": 72,
+  "exact_trees": 216,
+  "freeze": "592dcceb8783c83f8c25364d7a6b21508388cb91",
+  "model_requests": 0,
+  "paired_bootstrap": "verified",
+  "status": "verified",
+  "summary_sha256": "751581a4961ce4524ce59b03aef0b7a99d3fc78a38d4a1057794b9d49743b79d",
+  "worlds": 1200
+}

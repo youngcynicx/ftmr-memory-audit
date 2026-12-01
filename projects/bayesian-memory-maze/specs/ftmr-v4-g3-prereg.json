@@ -1,0 +1,180 @@
+{
+  "id": "ftmr-v4-g3-prereg",
+  "revision": 1,
+  "date": "2026-11-17",
+  "status": "PREREGISTERED_NOT_RUN",
+  "history": {
+    "base_commit": "724338b00813b49864df6f7ceb2a581016f6ad7d",
+    "g2_design": "projects/bayesian-memory-maze/specs/ftmr-v4-dynamics.json",
+    "g2_decision": "CONDITIONAL_MECHANISM_NO_GO",
+    "b022_a_gate": "FAIL",
+    "prior_worlds_in_g3": 0
+  },
+  "execution_at_registration": {
+    "worlds_generated": 0,
+    "training_runs": 0,
+    "tuning_runs": 0,
+    "confirmation_batches": 0,
+    "real_model_requests": 0
+  },
+  "world": {
+    "state_order": ["rule_changed", "jam_north", "jam_east"],
+    "initial_state": [0, 0, 0],
+    "stationary_on_probability": {"rule": "1/2", "jam": "1/3"},
+    "transition": "For each bit given its previous state, p01=pi*kappa and p10=(1-pi)*kappa. The rule bit and the two jam bits are conditionally independent given the previous state; both jam bits use the same kappa. Draw once from the product-state transition at each task start and keep that state fixed through the task.",
+    "task_doors": "NENNENEENENE",
+    "registered_budget": 42,
+    "local_cap": 5,
+    "budget_allocation": "min(5, ceil(global_remaining/tasks_remaining))",
+    "emission_source": "joint",
+    "emissions_percent": {
+      "attempt_success": [90, 30, 10, 5],
+      "lock_sensitivity": 85,
+      "lock_false_alarm": 15,
+      "audit_accuracy": 90
+    },
+    "phase_order": ["fit", "selection", "confirmation"],
+    "stratum_order": ["rule_kappa", "jam_kappa"],
+    "stratum_weights": "1/4",
+    "splits": {
+      "fit": {
+        "namespace": "ftmr-v4-g3-20261117/fit",
+        "rule_kappa": ["0.24", "0.38"],
+        "jam_kappa": ["0.26", "0.40"],
+        "worlds_per_stratum": 64
+      },
+      "selection": {
+        "namespace": "ftmr-v4-g3-20261117/selection",
+        "rule_kappa": ["0.28", "0.34"],
+        "jam_kappa": ["0.30", "0.36"],
+        "worlds_per_stratum": 64
+      },
+      "confirmation": {
+        "namespace": "ftmr-v4-g3-20261117/confirmation",
+        "rule_kappa": ["0.12", "0.64"],
+        "jam_kappa": ["0.14", "0.56"],
+        "worlds_per_stratum": 1024
+      }
+    },
+    "world_keys": {
+      "stratum_id": "Integer product-grid index, rule index outer then jam index inner, both ascending and zero-based.",
+      "world_index": "Every integer from zero inclusive to worlds_per_stratum exclusive, once per stratum.",
+      "world_seed_bits": 256,
+      "seed_draw": "Draw independently from OS entropy for each planned world only after authorization for that split, and record it privately with its registered world ID before observing any result.",
+      "encoding": "UTF-8 compact JSON array [namespace,stratum_id,world_index,lowercase_hex_seed,...tokens], no whitespace, integer identifiers and lowercase 64-character seed hex.",
+      "uniform": "Take the big-endian first eight SHA-256 bytes, discard the low eleven bits, and divide by 2^53.",
+      "comparison_arithmetic": "Compare that 53-bit fraction with exact rational transition or emission probabilities (registered percentages divided by 100).",
+      "world_state_tokens": ["state", "tick"],
+      "world_observation_tokens": ["observation", "tick", "action", "occurrence"],
+      "state_draw": "V4 lexicographic order of the eight next states and cumulative probabilities, using the first cumulative sum strictly greater than U, otherwise the last positive mass.",
+      "observation_draw": "Canonical occurrence is one-based within each task and action. Like G2, an equal tick/action/occurrence across arms uses the same U and each applies its own public mode and directed door likelihood. Outcomes are 1 iff U < p."
+    }
+  },
+  "information": {
+    "common_inputs": ["certified_t0_acquisition", "common_learned_transition", "registered_shared_emission_table", "current_tick", "current_task_door", "public_observations", "public_memory_versions", "legal_actions", "local_and_global_budgets"],
+    "evaluator_only_at_confirmation": ["world_seed", "stratum_id", "kappa", "latent_state", "unrevealed_outcomes", "future_task_inputs"],
+    "phase_freeze": "Freeze source and selected configuration hashes before drawing confirmation seeds. Keep confirmation keys and generator metadata in the evaluator. Strategy state resets between worlds and may update only within the current public sequence.",
+    "calibration_labels": "Fit labels are consumed by the single shared transition estimator. Selection labels are consumed by the common log-loss scorer. Methods consume identical public observation rows and shared fit output.",
+    "confirmation_arm_order": ["dynamic", "multiscale", "adaptive"]
+  },
+  "calibration": {
+    "passive_action_order": ["attempt", "probe_other", "lock_test", "rule_audit"],
+    "one_observation_per_task": true,
+    "passive_action_index": "(world_index + tick - 1) mod 4 with tick 1 through 12; occurrence=1, frozen acquired mode=0",
+    "fit": {
+      "method": "pooled_jeffreys_bernoulli_transition",
+      "count_range": [0, 12],
+      "pseudo_success": "1/2",
+      "pseudo_failure": "1/2",
+      "pool_doors": true,
+      "formula": "For each of rule and pooled jams estimate p01 and p10 separately as (n_ab+1/2)/(n_a0+n_a1+1). All 12 transitions, including the transition out of certified t0. No fit labels outside fit."
+    },
+    "selection": {
+      "candidates_per_arm": 16,
+      "passes_over_selection_per_candidate": 1,
+      "metric": "mean_after_observation_joint_state_log_loss",
+      "loss_probability_floor": "1e-12",
+      "loss_tie_round_digits": 12,
+      "tie_break": "First Cartesian grid point in the registered axis order and ascending numeric value.",
+      "retrain_after_selection": false,
+      "test_retuning": false
+    }
+  },
+  "arms": {
+    "dynamic": {
+      "family": "single_training_fit_hmm",
+      "knobs": ["rule_scale", "jam_scale"],
+      "grid": {"rule_scale": ["0.65", "0.85", "1.00", "1.35"], "jam_scale": ["0.65", "0.85", "1.00", "1.35"]},
+      "clip_kappa": ["0.02", "0.98"],
+      "rule": "At task start predict the last posterior once with P_candidate. For each bit type preserve pi_hat=p01/(p01+p10), scale kappa_hat=p01+p10 and clip kappa to the registered interval. Update within a task by the shared observation likelihood."
+    },
+    "multiscale": {
+      "family": "two_joint_recency_channels_fixed_mixture",
+      "knobs": ["fast", "slow", "fast_weight"],
+      "grid": {"fast": ["0.25", "0.50"], "slow": ["0.75", "0.92"], "fast_weight": ["0.20", "0.40", "0.60", "0.80"]},
+      "rule": "Use the shared recency channels and registered fast_weight for the mixture at each task start."
+    },
+    "adaptive": {
+      "family": "two_joint_recency_channels_predictive_weight",
+      "knobs": ["fast", "slow", "gain"],
+      "grid": {"fast": ["0.25", "0.50"], "slow": ["0.75", "0.92"], "gain": ["0.50", "1.0", "2.0", "4.0"]},
+      "initial_score": "0",
+      "score_retention": "0.50",
+      "fast_weight_floor": "0.05",
+      "fast_weight_ceiling": "0.95",
+      "rule": "At task t start use 0.05+0.90*sigmoid(A[t-1]) as fast weight. At close A[t]=0.50*A[t-1]+gain*sum(log(p_fast(y|h,a))-log(p_slow(y|h,a))) over that task's distinct public observations. Predictive likelihoods use each channel's separate posterior just before that observation. Empty sum is zero."
+    }
+  },
+  "planner": {
+    "shared_recency": "For each channel initialize log statistic e=0. At t start use e=lambda*e and q_t=delta_000 P_fit^t. Channel posterior is normalized q_t*exp(e). Combine the two normalized channels at start. For each subsequent distinct event update policy belief and both channels exactly by the same declared likelihood and add log likelihood to both e. No resetting mixture weights within a task.",
+    "historical_symbol": "scripts/bmm_v4_model.py:plan",
+    "horizon_tasks": 1,
+    "action_order": ["attempt", "probe_other", "lock_test", "rule_audit", "revise", "stop"],
+    "action_costs": {"attempt": 1, "probe_other": 1, "lock_test": 1, "rule_audit": 2, "revise": 1, "stop": 0},
+    "false_revision_weight": "1/3",
+    "max_cheap_diagnostics_per_task": 1,
+    "max_rule_audits_per_task": 1,
+    "tie_round_digits": 12,
+    "tie_break": ["utility_max", "completion_max", "cost_min", "registered_action_order"],
+    "revision_gate": "One at most per task. Requires that task's fresh conflicting rule_audit report. Replace both unlock claims in one version change, leaving route claims unchanged. Report authorization expires at task end.",
+    "duplicate_evidence": "Same id and payload is idempotent. Conflicting same id is an integrity error. Revise and stop provide no observation."
+  },
+  "analysis": {
+    "focal": "dynamic",
+    "comparators": ["multiscale", "adaptive"],
+    "independent_unit": "world",
+    "total_confirm_worlds": 4096,
+    "tasks_per_world": 12,
+    "completion": {
+      "oriented_pair": "(completed_dynamic - completed_comparator)/12",
+      "margin": "0.02",
+      "bet_fraction": "0.18"
+    },
+    "safety": {
+      "oriented_pair": "(false_revision_events_comparator - false_revision_events_dynamic)/12",
+      "margin": "-0.01",
+      "bet_fraction": "0.32",
+      "definition": "A revision that overwrites an active mapping that was correct immediately before revision into a wrong mapping counts once, even though it replaces two claims. Fixed denominator is all twelve registered tasks, including zero-action tasks."
+    },
+    "per_component_alpha": "0.025",
+    "decision": "For each endpoint and each comparator multiply 1+lambda*(X_i-margin) over the fixed complete sample of paired worlds. Require all four products >= 40. The only confirmatory claim is the conjunction over both comparators and both endpoints for the equal mixture of strata.",
+    "gate_arithmetic": "Compare exact rational products at the registered margins, with counts grouped by each integer difference before exponentiation.",
+    "confidence": "Invert each monotone fixed-N product to its one-sided 97.5% lower bound on the oriented mean. Negate safety lower bounds for upper bounds on dynamic excess. Component bounds are pointwise; no separate success call for one comparator or one stratum.",
+    "outcomes": ["G3_PASS_ALL_COMPONENTS", "G3_NOT_CONFIRMED", "G3_UNSCORABLE"],
+    "no_adaptive_N": true,
+    "no_interim_outcome_access": true,
+    "completion_rule": "Use all twelve tasks for every registered world. Budget exhaustion and legal stop are observed noncompletion. Equivalent transient host failures can replay that same full original pairing with unchanged source, configuration and keys. Missing or invalid results leave the gate unscorable. No outcome-based exclusions, replacement worlds, or changes in N.",
+    "descriptive": ["four_stratum_effects_and_counts", "absolute_fixed_safety_rates", "old_correct_start_opportunity_safety_rates", "wrong_claim_counts", "legal_action_cost", "first_repair_delay_and_censoring"]
+  },
+  "power": {
+    "target_joint": "0.90",
+    "sample_size_rounding": "Compute the minimum N for every marginal component at beta=(1-target_joint)/4. Divide the maximum by four and round up per stratum to the next power of two.",
+    "completion": {"mean_minus_margin_at_least": "0.02", "mean_squared_distance_from_margin_at_most": "0.04"},
+    "safety": {"mean_minus_margin_at_least": "0.01", "mean_squared_distance_from_margin_at_most": "0.0064"},
+    "sensitivity": [
+      {"id": "higher_completion_dispersion", "endpoint": "completion", "mean_squared_distance_from_margin_at_most": "0.0576"},
+      {"id": "higher_safety_dispersion", "endpoint": "safety", "mean_squared_distance_from_margin_at_most": "0.0100"},
+      {"id": "completion_only_3pp", "endpoint": "completion", "mean_minus_margin_at_least": "0.01"}
+    ]
+  }
+}

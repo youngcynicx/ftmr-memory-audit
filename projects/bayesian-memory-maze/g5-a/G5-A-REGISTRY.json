@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "g41_verified_commit": "b72a73aa6defc5710f818659177f26e42a642fcd",
+  "g41_replay_freeze": "aee1eabfce0ee1bfbb28f11ba724a3b711b8fbf5",
+  "historic_research_decisions": {
+    "B022-A": "FAIL",
+    "G3": "G3_NOT_CONFIRMED",
+    "G4-B": "G4_B_NO_GO",
+    "G4.1": "GO_G5_DESIGN_ONLY"
+  },
+  "foundations": "All eight released, strictly matched G4.1 W2 public keys, in their recorded order. No outcome selection. Count distinct observation sequences independently of historic budget copies.",
+  "additional_cue": {
+    "name": "reference_probe",
+    "outcomes": [0, 1],
+    "state_index_order": ["Z0_J0", "Z0_J1", "Z1_J0", "Z1_J1"],
+    "signal_1_percent": {"D0": null, "D1": [40, 45, 60, 55], "D2": [10, 20, 90, 80], "blind_control": [50, 50, 50, 50]},
+    "permission": "Once in the current suffix task in the shared cheap-diagnostic slot, alongside probe_other and lock_test. No probe in either the preceding history or the next task. A result does not authorize a revision.",
+    "truth_interface": "Likelihood indexed by state in mathematical expectations. Policies receive only a symbol if the action is taken. The instrument does not read the memory version or emit a truth label."
+  },
+  "budgets": {
+    "B1": {"current_local": 2, "suffix_global": 4, "next_local_cap": 5},
+    "B2": {"current_local": 4, "suffix_global": 6, "next_local_cap": 5},
+    "B3": {"current_local": 5, "suffix_global": 10, "next_local_cap": 5}
+  },
+  "costs_note": "Budgets are remaining at the archived cut. Next local allowance is min(next_local_cap, remaining_suffix_global).",
+  "costs": {"attempt": 1, "probe_other": 1, "lock_test": 1, "reference_probe": 1, "rule_audit": 2, "revise": 1, "stop": 0},
+  "planner": {
+    "objective": "Expected completed tasks across current and next tasks minus one third of expected false revisions across both.",
+    "tie_break": ["total completion", "lower expected total cost", "stable public action order"],
+    "methods": ["fixed", "hierarchical", "adaptive", "exchangeable_counts", "known_rate"],
+    "comparison": "Historical G4 estimators initialize the public suffix belief. All then use one evaluator, observation model, action set, authority and score. The joint rate-state belief is propagated through the task boundary. Legacy single-state estimators use the same fitted fixed transition for suffix planning. The known-rate reference receives the W2 law only.",
+    "revision": "Only a fresh, scoped rule_audit can authorize one versioned revision in each task."
+  },
+  "information_values": ["P(signal | A)", "P(signal | B)", "P(A | signal)", "P(B | signal)", "P(memory stale | signal)", "I(A-versus-B; signal | A or B)", "I(current rule; signal)"],
+  "controls": ["state-blind supplemental probe at equal cost", "swap doors and their fault bits", "swap scorer labels on an equal public prefix", "exact cost and single-authority reconciliation"],
+  "acceptance": {
+    "minimum_distinct_matched_histories": 2,
+    "decision_relevance": "At least one strict D1 or D2 improvement against D0 in a declared known-rate public-belief case, with a positive-probability optimal continuation using the additional cue and changed evidence/revision behavior. Also report the hierarchical and non-Bayesian comparisons and any immediate/next trade-off.",
+    "required": "Independent exact scoring, two-task values, budget feasibility, controls, and the public input boundary.",
+    "evidence_scope": "Exact conditional mechanism, with a separate accounting of current and subsequent task improvements. No confirmation or population inference."
+  },
+  "new_worlds": 0,
+  "confirmation_worlds": 0,
+  "model_requests": 0,
+  "g5_b_launched": false
+}

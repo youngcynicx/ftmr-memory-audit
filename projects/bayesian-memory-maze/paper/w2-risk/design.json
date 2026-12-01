@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "draft": "b07ddd56ba8ca989efc0cf10793be9b701a3f258",
+  "prefix_freeze": "191e77924f16bd1c5a8ce6ec3ddba87309356daf",
+  "audit_seal": "abe952808349bb597371aced756515f0b45f21c3",
+  "taskbook_sha256": "bd02879b9bd1d2dd4e69350aa9b14548f318542806e8a606d87322eb9702575d",
+  "condition": "W2",
+  "namespace": "ftmr-paper-w2-direct-first-failure-risk-v1",
+  "worlds": 1200,
+  "prefix_arm": "H0-R1",
+  "cut_tick": 4,
+  "current_door": "N",
+  "next_door": "E",
+  "current_local": 5,
+  "suffix_global": 10,
+  "next_local_cap": 5,
+  "arms": ["D0", "D2", "audit"],
+  "statistics": {"bootstrap_replicates": 20000, "bootstrap_seed": 421807, "bootstrap_batch": 256,
+                 "family_alpha": 0.05, "frequency_alpha": 0.05}
+}

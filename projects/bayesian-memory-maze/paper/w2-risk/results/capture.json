@@ -1,0 +1,15 @@
+{
+  "artifacts": {
+    "history-ledger.jsonl.gz": "a6b49fd784d22be27ee96c309c5c82432ce7a5877b670a272ef6e5dd84c2bafc",
+    "world-ledger.jsonl.gz": "b08afb47603c1a0d4f426e8a513f209d9f5e931fb9d4c41e176321cbe04a9ecc"
+  },
+  "distinct_histories": 72,
+  "eligible": 313,
+  "model_requests": 0,
+  "provenance": {
+    "design_sha256": "f1432c48fc1537dfd7bb1d02ccfb3eba67f99977977371cd43f1f6b8be84542a",
+    "freeze": "3e4f2ed5d90d65f9fa7af4342dde6333c8b88b05",
+    "manifest_sha256": "7e699f8919c3e7cc7def126eb44d49dabb292b8a52de9ba0f8b02d22c3aead8c"
+  },
+  "worlds": 1200
+}

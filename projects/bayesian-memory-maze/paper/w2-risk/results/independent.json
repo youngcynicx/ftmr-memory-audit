@@ -1,0 +1,11 @@
+{
+  "exact_sign_counts": "verified",
+  "freeze": "3e4f2ed5d90d65f9fa7af4342dde6333c8b88b05",
+  "histories_rescored": 72,
+  "independent_tree_scores": "exact",
+  "paired_intervals": "verified",
+  "status": "verified",
+  "summary_sha256": "ad7287ae926181c5d7a0db3e0e8f590011d3c3572177e02c2db43176d1112392",
+  "world_flow_and_accounting": "verified",
+  "worlds": 1200
+}

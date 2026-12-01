@@ -1,0 +1,12 @@
+{
+  "effective_cells": 6,
+  "files": {
+    "history-ledger.jsonl.gz": "fae3b8afbbee9f569bf5d2248fddab200d76c9ba0993bcb59d31460ee898c2cc",
+    "world-join.jsonl.gz": "851bd3015efa99ce5ddd719c212b26cf166ec6f0a588226b71a27416f2c754da"
+  },
+  "freeze": "0186d48b07fe304c468dcc53cd03cd411f59d2c3",
+  "histories": 72,
+  "model_requests": 0,
+  "new_worlds": 0,
+  "nominal_cells": 8
+}

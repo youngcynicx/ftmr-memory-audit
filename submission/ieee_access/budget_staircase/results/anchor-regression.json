@@ -1,0 +1,13 @@
+{
+  "eligible_occurrences": 313,
+  "exact_history_cells": 288,
+  "exact_trees": 864,
+  "freeze": "b94e84f3d63c68bac192e7988f75ad8ee05d7ffa",
+  "recorded_local_counts": {
+    "3": 4,
+    "4": 309
+  },
+  "source_commit": "9ab40efcce660bc70f1d17aa54ea27c5c654131a",
+  "source_ledger_sha256": "96584a6906918f02b08750e56bbc239018ac0dfbde164b10ce494a51319192c4",
+  "status": "verified"
+}

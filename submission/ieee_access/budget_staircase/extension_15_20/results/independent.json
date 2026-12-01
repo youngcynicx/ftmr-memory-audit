@@ -1,0 +1,32 @@
+{
+  "bootstrap": {
+    "indices_sha256_uint16_le": "4450e583ae8cc1ff7851102bf6aa96ac77870aedc4d057c90c933976cc4faf5a",
+    "invalid": 0,
+    "valid": 20000
+  },
+  "checks": [
+    "same sealed archive and world join",
+    "distinct root accounts and nominal clipping",
+    "exact independent scores, both accounts, releases, authorization, tree horizon",
+    "exact trigger and decomposition",
+    "grouped bootstrap and family-adjusted intervals"
+  ],
+  "effective_cells": 6,
+  "eligible": 313,
+  "files": {
+    "capture.json": "cf5b925f39d88b0a5412296b03b75bdd5dbf8a83345f8a7d0a28c16a713e1ac7",
+    "history-ledger.jsonl.gz": "fae3b8afbbee9f569bf5d2248fddab200d76c9ba0993bcb59d31460ee898c2cc",
+    "path-gate-summary.json": "b5a634c0887fe99dba03bdd6d5a8584d20272befdc58118c6079576f77d3a762",
+    "path-gates.jsonl.gz": "da74a525d6958cf8ea3c7e9c08c8a637dcf083fec657d78e6490338f23903934",
+    "summary.json": "f11cf29de3336badc01ed4362d117503b01a4a0b2b616a51909efdaade31b4f4",
+    "world-join.jsonl.gz": "851bd3015efa99ce5ddd719c212b26cf166ec6f0a588226b71a27416f2c754da"
+  },
+  "freeze": "0186d48b07fe304c468dcc53cd03cd411f59d2c3",
+  "histories": 72,
+  "model_requests": 0,
+  "new_worlds": 0,
+  "nominal_cells": 8,
+  "policy_trees": 1296,
+  "status": "verified",
+  "worlds": 1200
+}

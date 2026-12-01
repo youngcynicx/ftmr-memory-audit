@@ -1,0 +1,17 @@
+{
+  "artifacts": {
+    "natural-trees.jsonl.gz": "0a3939507ee5aff1f22e3ea6974d504faaff0938bcfe33395200bf1d70d12091",
+    "world-join.jsonl.gz": "851bd3015efa99ce5ddd719c212b26cf166ec6f0a588226b71a27416f2c754da"
+  },
+  "distinct_histories": 72,
+  "eligible": 313,
+  "model_requests": 0,
+  "new_worlds": 0,
+  "provenance": {
+    "fixed_history_sha256": "a6b49fd784d22be27ee96c309c5c82432ce7a5877b670a272ef6e5dd84c2bafc",
+    "freeze": "592dcceb8783c83f8c25364d7a6b21508388cb91",
+    "parent": "f062f71729f86dd6f443f985929d2723fd5ce28b",
+    "parent_freeze": "3e4f2ed5d90d65f9fa7af4342dde6333c8b88b05"
+  },
+  "worlds": 1200
+}

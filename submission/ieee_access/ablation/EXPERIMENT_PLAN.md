@@ -1,0 +1,32 @@
+# Prospective analysis plan for the crossed W2 budget comparison
+
+Prepared on 2026-11-18 UTC from manuscript commit `34295467cb1a6b72dcde168c10cff19333efe7cf`. The Git commit that first records this plan, executable and configuration gives the freeze time and code version. The previous fixed and natural results were already known. This plan applies prospectively to the two crossed cells and the four new primary contrasts.
+
+## Cohort, policies, and scores
+
+Use the sealed 1,200 independently drawn W2 world records, their common prefixes and the existing eligibility flags. A world enters at the paid failure of the first north-door attempt in task 4 if at least ten global units remain. Count 313 eligible occurrences and 72 distinct histories. Retain multiplicity, the active memory version, legal action set, the record of actual global and local balances, and the original definition of initial B. B is stale active memory and a clear north door at the task-4 cutoff. The 82 actual latent B worlds are a coverage count. The B estimator uses cutoff posterior mass under the declared W2 scoring law, not the hierarchical policy posterior. No new histories, API calls, or policy candidates enter.
+
+Let $h_i$ be the public cutoff history of eligible world $i$, $w_i=P_{W2}(B\mid h_i)$, and $d_C(h_i)$ the exact conditional policy contrast in scope $C\in\{\mathrm{all},B\}$. Estimate the overall contrast by $\sum_i d_{\mathrm{all}}(h_i)/313$ and the B contrast by $\sum_i w_i d_B(h_i)/\sum_i w_i$. The posterior weights sum to 66.808 at displayed precision. Use the same weights for every policy and cell.
+
+Rebuild the original hierarchical joint state-rate belief from each public prefix. The scoring law uses the true W2 transition parameters and the actual prefix likelihoods. D0-omit removes the supplemental probe and retains the other diagnostics. D2 makes the registered informative probe available in task 4. The prefix uses D0-fair, the same-cost independent fair-bit probe, as does the archived full-sequence comparison. Preserve the action prices, update rule, report expiry, fresh conflicting report requirement, completion-minus-one-third-false-revisions objective, and original tie-break.
+
+For each cell, solve D0-omit and D2 from their public roots. The third policy follows the cell's D2 tree except at the established trigger. Task 4 took D2, observed raw zero, and carried the version forward without rule audit or revision. Immediately after the first task-5 attempt fails, D2 plans a retry, a rule audit is legal, and both balances have at least four units. Replace that retry with a paid audit and optimize the continuation after its result. Keep the forced replacement at the trigger. A legal decline to buy the upstream probe remains part of the D2 policy.
+
+## Factorial accounts
+
+| Current local allowance (L) | Natural global balance and task-5 q1 release | Fixed ten-unit global balance and task-5 cap of five |
+|---|---|---|
+| Recorded 3/4 units | Natural, archived regression | A, crossed cell |
+| Five units | B, crossed cell | Fixed 5/10, archived regression |
+
+All actions debit both accounts. Allocation itself uses no units. The natural remainder setting calls q1 with the branch's residual global balance and eight actual tasks left at the start of task 5. The fixed setting releases the lesser of remaining funds and five units at task 5. Preview only tasks 4 and 5. Five local units replaces the recorded local allowance without a global credit. The increase is one unit on 309 records and two on four records. The intervention is the full observed-to-five contrast. The remainder factor bundles the global account and task-5 release.
+
+## Recording, estimands, and intervals
+
+Archive the world join, exact course of decisions and scores at all 72 histories in each cell, and both scoring weights. Per current or next task record completion, correct revision, false revision, missed revision, audit probability, and action units. Record D2 purchase probability in task 4 and forced override probability in task 5 separately from ordinary audits. Report two-task expected units and utility $U=E[C_4+C_5]-E[F_4+F_5]/3$. Rate outcomes are per eligible world at the stated task, or averaged with the normalized initial-B weights. Cost and utility are two-task totals when unqualified. Estimate and reconcile $P(T)$, $P(B\cap T)$, $P(B\mid T)$, and both subgroup completion differences conditional on trigger $T$. With no trigger mass, conditional quantities are undefined.
+
+For each remainder setting and each scope, the new primary effect is the five-unit minus recorded-local change in the task-5 completion contrast **override minus D2**. The four tests are one family. Use an approximate 95% family of two-sided Bonferroni percentile intervals with tails 0.00625 and 0.99375. These are additional to the archived fixed and natural two-scope families. Resample all 1,200 worlds with replacement, paired across all cells and policies, for 20,000 draws using NumPy PCG64 seed 421807 and batches of 256. For each draw use the original eligibility and recompute both denominators. Use linear quantile interpolation and report the number of invalid draws. Treat intervals spanning zero as unresolved and intervals of zero width from identical contrasts as structural on this sample. Also report each cell's override contrast, using the archived adjusted intervals for the two original cells and marginal 95% intervals for the crossed cells. The factorial interaction and D2 minus D0-omit are descriptive secondary contrasts. No contrast is a performance gate.
+
+## Verification and closure
+
+Hash the exact cohort, original policy ledgers, input protocols and ancestry. At both original cells require equality of regenerated tree structures, W2 B weights and exact recorded scores. Check the new cells for legal actions, both debits, release, expiry, and correct forced splice. Independently score the archived four-cell trees by an unnormalized forward traversal. Require exact agreement at the history level for probabilities and utility. Form aggregate products from the unrounded ledger and compare alternative floating-point reductions with relative tolerance $10^{-11}$ and absolute tolerance $10^{-13}$. Independently rebuild the paired bootstrap with grouped multiplicities of the same world indices. Retain the archived inputs. Report findings after one fixed analysis, with a narrow conclusion when an effect is absent or uncertain.

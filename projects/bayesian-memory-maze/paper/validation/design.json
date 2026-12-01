@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "historical_anchor": "abe952808349bb597371aced756515f0b45f21c3",
+  "task_doors": "NENNENEENENE",
+  "global_budget": 42,
+  "conditions": ["W1", "W2", "W3", "W4"],
+  "worlds_per_condition": {"development": 16, "evaluation": 64},
+  "namespaces": {
+    "development": "ftmr-paper-v1/development",
+    "evaluation": "ftmr-paper-v1/independent-evaluation"
+  },
+  "pilot_indices_per_condition": [0, 1],
+  "signals": {"D0": [50, 50, 50, 50], "D2": [10, 20, 90, 80]},
+  "arms": {
+    "H0-R0": ["hierarchical", 2, "D0", 0],
+    "H2-R0": ["hierarchical", 2, "D2", 0],
+    "H0-R1": ["hierarchical", 2, "D0", 1],
+    "H2-R1": ["hierarchical", 2, "D2", 1],
+    "A2-R1": ["adaptive", 2, "D2", 1],
+    "S2-R1": ["hierarchical", 1, "D2", 1]
+  },
+  "primary": {
+    "diagnosis_q1": {"H2-R1": 1, "H0-R1": -1},
+    "diagnosis_by_release": {"H2-R1": 1, "H0-R1": -1, "H2-R0": -1, "H0-R0": 1}
+  },
+  "component": {
+    "hierarchy_over_adaptive": {"H2-R1": 1, "A2-R1": -1},
+    "two_over_one_task": {"H2-R1": 1, "S2-R1": -1}
+  },
+  "statistics": {"bootstrap_replicates": 20000, "bootstrap_seed": 483019, "family_alpha": 0.05, "stratum_weight": "1/4"},
+  "compute_budget_seconds": 14400
+}

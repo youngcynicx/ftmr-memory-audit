@@ -1,0 +1,158 @@
+{
+  "fixed_10_cap_5_L10": {
+    "B": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.0,
+      "insufficient_funds": 0.004143670176603326,
+      "no_first_failure": 0.0009483377929947065,
+      "no_probe": 0.6585730526552979,
+      "other_action": 0.0,
+      "raw_one": 0.30626280307922377,
+      "raw_zero_audited_or_changed": 0.027900198826388063,
+      "raw_zero_clean": 0.007263945439090311,
+      "replaceable_retry": 0.0021719374694922785
+    },
+    "overall": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.0,
+      "insufficient_funds": 0.0057470180959562096,
+      "no_first_failure": 0.03677239465162113,
+      "no_probe": 0.8185886783449337,
+      "other_action": 0.0,
+      "raw_one": 0.09789224147853083,
+      "raw_zero_audited_or_changed": 0.02332037620265406,
+      "raw_zero_clean": 0.06019870397388139,
+      "replaceable_retry": 0.017679291226304045
+    }
+  },
+  "fixed_15_cap_5_L15": {
+    "B": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.0,
+      "insufficient_funds": 0.0,
+      "no_first_failure": 0.0,
+      "no_probe": 0.7998081639815922,
+      "other_action": 0.0,
+      "raw_one": 0.16777335153331702,
+      "raw_zero_audited_or_changed": 0.032418484485090895,
+      "raw_zero_clean": 0.0,
+      "replaceable_retry": 0.0
+    },
+    "overall": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.0,
+      "insufficient_funds": 0.0,
+      "no_first_failure": 0.0,
+      "no_probe": 0.9309896307533038,
+      "other_action": 0.0,
+      "raw_one": 0.04668765483431135,
+      "raw_zero_audited_or_changed": 0.02232271441238488,
+      "raw_zero_clean": 0.0,
+      "replaceable_retry": 0.0
+    }
+  },
+  "fixed_20_cap_5_L15": {
+    "B": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.0,
+      "insufficient_funds": 0.0,
+      "no_first_failure": 7.806494847726919e-06,
+      "no_probe": 0.7672551364131404,
+      "other_action": 0.0,
+      "raw_one": 0.19707107634492366,
+      "raw_zero_audited_or_changed": 0.03561235766997064,
+      "raw_zero_clean": 6.142957196543988e-05,
+      "replaceable_retry": 5.362307711771296e-05
+    },
+    "overall": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.0,
+      "insufficient_funds": 0.0,
+      "no_first_failure": 0.0004858851216962224,
+      "no_probe": 0.9187438531274771,
+      "other_action": 0.0,
+      "raw_one": 0.05479041263785769,
+      "raw_zero_audited_or_changed": 0.02564864615455538,
+      "raw_zero_clean": 0.000817088080109846,
+      "replaceable_retry": 0.00033120295841362375
+    }
+  },
+  "fixed_20_cap_5_L20": {
+    "B": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.0,
+      "insufficient_funds": 0.0,
+      "no_first_failure": 0.0003583441296319471,
+      "no_probe": 0.6847171769680678,
+      "other_action": 0.0,
+      "raw_one": 0.271355239845489,
+      "raw_zero_audited_or_changed": 0.04115471720007104,
+      "raw_zero_clean": 0.0027728659863722935,
+      "replaceable_retry": 0.0024145218567403464
+    },
+    "overall": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.0,
+      "insufficient_funds": 0.0,
+      "no_first_failure": 0.044041619656369976,
+      "no_probe": 0.6139762129969829,
+      "other_action": 0.0,
+      "raw_one": 0.12524373146873044,
+      "raw_zero_audited_or_changed": 0.1903513437604411,
+      "raw_zero_clean": 0.0704287117738456,
+      "replaceable_retry": 0.026387092117475627
+    }
+  },
+  "natural_q1_L15": {
+    "B": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.0,
+      "insufficient_funds": 0.0,
+      "no_first_failure": 0.0,
+      "no_probe": 0.7233522417634036,
+      "other_action": 0.0,
+      "raw_one": 0.2228015862195272,
+      "raw_zero_audited_or_changed": 0.0538461720170692,
+      "raw_zero_clean": 0.0,
+      "replaceable_retry": 0.0
+    },
+    "overall": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.0,
+      "insufficient_funds": 0.0,
+      "no_first_failure": 0.0,
+      "no_probe": 0.8347627162697763,
+      "other_action": 0.0,
+      "raw_one": 0.07564203797833784,
+      "raw_zero_audited_or_changed": 0.08959524575188584,
+      "raw_zero_clean": 0.0,
+      "replaceable_retry": 0.0
+    }
+  },
+  "natural_q1_L20": {
+    "B": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.00023892366743116602,
+      "insufficient_funds": 0.0005490615530793588,
+      "no_first_failure": 0.00021823325696927146,
+      "no_probe": 0.6659543041650571,
+      "other_action": 0.0,
+      "raw_one": 0.2597723710867114,
+      "raw_zero_audited_or_changed": 0.07255626055609857,
+      "raw_zero_clean": 0.0017170641921330275,
+      "replaceable_retry": 0.000710845714653231
+    },
+    "overall": {
+      "audit_unavailable": 0.0,
+      "chooses_audit": 0.00099859737979316,
+      "insufficient_funds": 0.0016552434651294797,
+      "no_first_failure": 0.0156712584032172,
+      "no_probe": 0.7371475872409552,
+      "other_action": 0.0,
+      "raw_one": 0.11221654715124535,
+      "raw_zero_audited_or_changed": 0.1249118666133938,
+      "raw_zero_clean": 0.02572399899440558,
+      "replaceable_retry": 0.007398899746265737
+    }
+  }
+}

@@ -1,0 +1,2057 @@
+{
+  "elapsed_seconds": 128.09299999999348,
+  "freeze": "191e77924f16bd1c5a8ce6ec3ddba87309356daf",
+  "sequences": 1536,
+  "status": "verified",
+  "timings": [
+    {
+      "capture": 0.5779999999795109,
+      "replay": 0.5939999999827705,
+      "world": {
+        "condition": "W1",
+        "index": 0
+      }
+    },
+    {
+      "capture": 0.5459999999729916,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W1",
+        "index": 1
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W1",
+        "index": 2
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5469999999622814,
+      "world": {
+        "condition": "W1",
+        "index": 3
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W1",
+        "index": 4
+      }
+    },
+    {
+      "capture": 0.5619999999762513,
+      "replay": 0.5619999999762513,
+      "world": {
+        "condition": "W1",
+        "index": 5
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5320000000065193,
+      "world": {
+        "condition": "W1",
+        "index": 6
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W1",
+        "index": 7
+      }
+    },
+    {
+      "capture": 0.5309999999590218,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W1",
+        "index": 8
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5469999999622814,
+      "world": {
+        "condition": "W1",
+        "index": 9
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5630000000237487,
+      "world": {
+        "condition": "W1",
+        "index": 10
+      }
+    },
+    {
+      "capture": 0.5469999999622814,
+      "replay": 0.5459999999729916,
+      "world": {
+        "condition": "W1",
+        "index": 11
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5630000000237487,
+      "world": {
+        "condition": "W1",
+        "index": 12
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5779999999795109,
+      "world": {
+        "condition": "W1",
+        "index": 13
+      }
+    },
+    {
+      "capture": 0.5309999999590218,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W1",
+        "index": 14
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W1",
+        "index": 15
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5469999999622814,
+      "world": {
+        "condition": "W1",
+        "index": 16
+      }
+    },
+    {
+      "capture": 0.5459999999729916,
+      "replay": 0.5630000000237487,
+      "world": {
+        "condition": "W1",
+        "index": 17
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5459999999729916,
+      "world": {
+        "condition": "W1",
+        "index": 18
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5630000000237487,
+      "world": {
+        "condition": "W1",
+        "index": 19
+      }
+    },
+    {
+      "capture": 0.5309999999590218,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W1",
+        "index": 20
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5619999999762513,
+      "world": {
+        "condition": "W1",
+        "index": 21
+      }
+    },
+    {
+      "capture": 0.5619999999762513,
+      "replay": 0.5630000000237487,
+      "world": {
+        "condition": "W1",
+        "index": 22
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W1",
+        "index": 23
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W1",
+        "index": 24
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W1",
+        "index": 25
+      }
+    },
+    {
+      "capture": 0.5469999999622814,
+      "replay": 0.5619999999762513,
+      "world": {
+        "condition": "W1",
+        "index": 26
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W1",
+        "index": 27
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W1",
+        "index": 28
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5619999999762513,
+      "world": {
+        "condition": "W1",
+        "index": 29
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5320000000065193,
+      "world": {
+        "condition": "W1",
+        "index": 30
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W1",
+        "index": 31
+      }
+    },
+    {
+      "capture": 0.46899999998277053,
+      "replay": 0.46799999999348074,
+      "world": {
+        "condition": "W1",
+        "index": 32
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W1",
+        "index": 33
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W1",
+        "index": 34
+      }
+    },
+    {
+      "capture": 0.5469999999622814,
+      "replay": 0.5469999999622814,
+      "world": {
+        "condition": "W1",
+        "index": 35
+      }
+    },
+    {
+      "capture": 0.43700000003445894,
+      "replay": 0.4380000000237487,
+      "world": {
+        "condition": "W1",
+        "index": 36
+      }
+    },
+    {
+      "capture": 0.5149999999557622,
+      "replay": 0.5469999999622814,
+      "world": {
+        "condition": "W1",
+        "index": 37
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W1",
+        "index": 38
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W1",
+        "index": 39
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5619999999762513,
+      "world": {
+        "condition": "W1",
+        "index": 40
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W1",
+        "index": 41
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W1",
+        "index": 42
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5309999999590218,
+      "world": {
+        "condition": "W1",
+        "index": 43
+      }
+    },
+    {
+      "capture": 0.4529999999795109,
+      "replay": 0.4690000000409782,
+      "world": {
+        "condition": "W1",
+        "index": 44
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W1",
+        "index": 45
+      }
+    },
+    {
+      "capture": 0.5150000000139698,
+      "replay": 0.5320000000065193,
+      "world": {
+        "condition": "W1",
+        "index": 46
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W1",
+        "index": 47
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W1",
+        "index": 48
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5309999999590218,
+      "world": {
+        "condition": "W1",
+        "index": 49
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W1",
+        "index": 50
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W1",
+        "index": 51
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5469999999622814,
+      "world": {
+        "condition": "W1",
+        "index": 52
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5620000000344589,
+      "world": {
+        "condition": "W1",
+        "index": 53
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.48499999998603016,
+      "world": {
+        "condition": "W1",
+        "index": 54
+      }
+    },
+    {
+      "capture": 0.5149999999557622,
+      "replay": 0.5,
+      "world": {
+        "condition": "W1",
+        "index": 55
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W1",
+        "index": 56
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W1",
+        "index": 57
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W1",
+        "index": 58
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W1",
+        "index": 59
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W1",
+        "index": 60
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W1",
+        "index": 61
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W1",
+        "index": 62
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W1",
+        "index": 63
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W2",
+        "index": 0
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W2",
+        "index": 1
+      }
+    },
+    {
+      "capture": 0.48499999998603016,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 2
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W2",
+        "index": 3
+      }
+    },
+    {
+      "capture": 0.5150000000139698,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 4
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W2",
+        "index": 5
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W2",
+        "index": 6
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5149999999557622,
+      "world": {
+        "condition": "W2",
+        "index": 7
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 8
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W2",
+        "index": 9
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W2",
+        "index": 10
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 11
+      }
+    },
+    {
+      "capture": 0.4850000000442378,
+      "replay": 0.4690000000409782,
+      "world": {
+        "condition": "W2",
+        "index": 12
+      }
+    },
+    {
+      "capture": 0.5469999999622814,
+      "replay": 0.5309999999590218,
+      "world": {
+        "condition": "W2",
+        "index": 13
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W2",
+        "index": 14
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5320000000065193,
+      "world": {
+        "condition": "W2",
+        "index": 15
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 16
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W2",
+        "index": 17
+      }
+    },
+    {
+      "capture": 0.5309999999590218,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W2",
+        "index": 18
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5320000000065193,
+      "world": {
+        "condition": "W2",
+        "index": 19
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W2",
+        "index": 20
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5309999999590218,
+      "world": {
+        "condition": "W2",
+        "index": 21
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W2",
+        "index": 22
+      }
+    },
+    {
+      "capture": 0.5150000000139698,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W2",
+        "index": 23
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 24
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 25
+      }
+    },
+    {
+      "capture": 0.46799999999348074,
+      "replay": 0.4529999999795109,
+      "world": {
+        "condition": "W2",
+        "index": 26
+      }
+    },
+    {
+      "capture": 0.46899999998277053,
+      "replay": 0.4690000000409782,
+      "world": {
+        "condition": "W2",
+        "index": 27
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 28
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 29
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 30
+      }
+    },
+    {
+      "capture": 0.46899999998277053,
+      "replay": 0.4529999999795109,
+      "world": {
+        "condition": "W2",
+        "index": 31
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 32
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 33
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W2",
+        "index": 34
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W2",
+        "index": 35
+      }
+    },
+    {
+      "capture": 0.48499999998603016,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W2",
+        "index": 36
+      }
+    },
+    {
+      "capture": 0.5309999999590218,
+      "replay": 0.5320000000065193,
+      "world": {
+        "condition": "W2",
+        "index": 37
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W2",
+        "index": 38
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5149999999557622,
+      "world": {
+        "condition": "W2",
+        "index": 39
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W2",
+        "index": 40
+      }
+    },
+    {
+      "capture": 0.42199999996228144,
+      "replay": 0.40700000000651926,
+      "world": {
+        "condition": "W2",
+        "index": 41
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W2",
+        "index": 42
+      }
+    },
+    {
+      "capture": 0.4850000000442378,
+      "replay": 0.48499999998603016,
+      "world": {
+        "condition": "W2",
+        "index": 43
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W2",
+        "index": 44
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.4690000000409782,
+      "world": {
+        "condition": "W2",
+        "index": 45
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48499999998603016,
+      "world": {
+        "condition": "W2",
+        "index": 46
+      }
+    },
+    {
+      "capture": 0.5469999999622814,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W2",
+        "index": 47
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5469999999622814,
+      "world": {
+        "condition": "W2",
+        "index": 48
+      }
+    },
+    {
+      "capture": 0.4369999999762513,
+      "replay": 0.43700000003445894,
+      "world": {
+        "condition": "W2",
+        "index": 49
+      }
+    },
+    {
+      "capture": 0.5150000000139698,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 50
+      }
+    },
+    {
+      "capture": 0.4380000000237487,
+      "replay": 0.42199999996228144,
+      "world": {
+        "condition": "W2",
+        "index": 51
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W2",
+        "index": 52
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W2",
+        "index": 53
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5320000000065193,
+      "world": {
+        "condition": "W2",
+        "index": 54
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W2",
+        "index": 55
+      }
+    },
+    {
+      "capture": 0.5150000000139698,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 56
+      }
+    },
+    {
+      "capture": 0.4380000000237487,
+      "replay": 0.43799999996554106,
+      "world": {
+        "condition": "W2",
+        "index": 57
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W2",
+        "index": 58
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5,
+      "world": {
+        "condition": "W2",
+        "index": 59
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W2",
+        "index": 60
+      }
+    },
+    {
+      "capture": 0.5309999999590218,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W2",
+        "index": 61
+      }
+    },
+    {
+      "capture": 0.45300000003771856,
+      "replay": 0.4369999999762513,
+      "world": {
+        "condition": "W2",
+        "index": 62
+      }
+    },
+    {
+      "capture": 0.5309999999590218,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W2",
+        "index": 63
+      }
+    },
+    {
+      "capture": 0.43700000003445894,
+      "replay": 0.4380000000237487,
+      "world": {
+        "condition": "W3",
+        "index": 0
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W3",
+        "index": 1
+      }
+    },
+    {
+      "capture": 0.48499999998603016,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W3",
+        "index": 2
+      }
+    },
+    {
+      "capture": 0.42099999997299165,
+      "replay": 0.4220000000204891,
+      "world": {
+        "condition": "W3",
+        "index": 3
+      }
+    },
+    {
+      "capture": 0.3440000000409782,
+      "replay": 0.34399999998277053,
+      "world": {
+        "condition": "W3",
+        "index": 4
+      }
+    },
+    {
+      "capture": 0.4850000000442378,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W3",
+        "index": 5
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W3",
+        "index": 6
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W3",
+        "index": 7
+      }
+    },
+    {
+      "capture": 0.34399999998277053,
+      "replay": 0.34399999998277053,
+      "world": {
+        "condition": "W3",
+        "index": 8
+      }
+    },
+    {
+      "capture": 0.45300000003771856,
+      "replay": 0.4369999999762513,
+      "world": {
+        "condition": "W3",
+        "index": 9
+      }
+    },
+    {
+      "capture": 0.4369999999762513,
+      "replay": 0.45400000002700835,
+      "world": {
+        "condition": "W3",
+        "index": 10
+      }
+    },
+    {
+      "capture": 0.46899999998277053,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W3",
+        "index": 11
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W3",
+        "index": 12
+      }
+    },
+    {
+      "capture": 0.4529999999795109,
+      "replay": 0.4529999999795109,
+      "world": {
+        "condition": "W3",
+        "index": 13
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5,
+      "world": {
+        "condition": "W3",
+        "index": 14
+      }
+    },
+    {
+      "capture": 0.42099999997299165,
+      "replay": 0.4220000000204891,
+      "world": {
+        "condition": "W3",
+        "index": 15
+      }
+    },
+    {
+      "capture": 0.4220000000204891,
+      "replay": 0.4369999999762513,
+      "world": {
+        "condition": "W3",
+        "index": 16
+      }
+    },
+    {
+      "capture": 0.4529999999795109,
+      "replay": 0.4380000000237487,
+      "world": {
+        "condition": "W3",
+        "index": 17
+      }
+    },
+    {
+      "capture": 0.4220000000204891,
+      "replay": 0.4059999999590218,
+      "world": {
+        "condition": "W3",
+        "index": 18
+      }
+    },
+    {
+      "capture": 0.4369999999762513,
+      "replay": 0.4380000000237487,
+      "world": {
+        "condition": "W3",
+        "index": 19
+      }
+    },
+    {
+      "capture": 0.45300000003771856,
+      "replay": 0.375,
+      "world": {
+        "condition": "W3",
+        "index": 20
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W3",
+        "index": 21
+      }
+    },
+    {
+      "capture": 0.4850000000442378,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W3",
+        "index": 22
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5,
+      "world": {
+        "condition": "W3",
+        "index": 23
+      }
+    },
+    {
+      "capture": 0.4690000000409782,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W3",
+        "index": 24
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W3",
+        "index": 25
+      }
+    },
+    {
+      "capture": 0.4380000000237487,
+      "replay": 0.4220000000204891,
+      "world": {
+        "condition": "W3",
+        "index": 26
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W3",
+        "index": 27
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W3",
+        "index": 28
+      }
+    },
+    {
+      "capture": 0.4529999999795109,
+      "replay": 0.4529999999795109,
+      "world": {
+        "condition": "W3",
+        "index": 29
+      }
+    },
+    {
+      "capture": 0.46899999998277053,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W3",
+        "index": 30
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W3",
+        "index": 31
+      }
+    },
+    {
+      "capture": 0.46899999998277053,
+      "replay": 0.4690000000409782,
+      "world": {
+        "condition": "W3",
+        "index": 32
+      }
+    },
+    {
+      "capture": 0.5630000000237487,
+      "replay": 0.5469999999622814,
+      "world": {
+        "condition": "W3",
+        "index": 33
+      }
+    },
+    {
+      "capture": 0.46899999998277053,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W3",
+        "index": 34
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.5,
+      "world": {
+        "condition": "W3",
+        "index": 35
+      }
+    },
+    {
+      "capture": 0.34399999998277053,
+      "replay": 0.3279999999795109,
+      "world": {
+        "condition": "W3",
+        "index": 36
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W3",
+        "index": 37
+      }
+    },
+    {
+      "capture": 0.4529999999795109,
+      "replay": 0.4529999999795109,
+      "world": {
+        "condition": "W3",
+        "index": 38
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.4850000000442378,
+      "world": {
+        "condition": "W3",
+        "index": 39
+      }
+    },
+    {
+      "capture": 0.4690000000409782,
+      "replay": 0.4529999999795109,
+      "world": {
+        "condition": "W3",
+        "index": 40
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W3",
+        "index": 41
+      }
+    },
+    {
+      "capture": 0.5149999999557622,
+      "replay": 0.5,
+      "world": {
+        "condition": "W3",
+        "index": 42
+      }
+    },
+    {
+      "capture": 0.4850000000442378,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W3",
+        "index": 43
+      }
+    },
+    {
+      "capture": 0.4690000000409782,
+      "replay": 0.4529999999795109,
+      "world": {
+        "condition": "W3",
+        "index": 44
+      }
+    },
+    {
+      "capture": 0.5309999999590218,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W3",
+        "index": 45
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W3",
+        "index": 46
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W3",
+        "index": 47
+      }
+    },
+    {
+      "capture": 0.4220000000204891,
+      "replay": 0.40600000001722947,
+      "world": {
+        "condition": "W3",
+        "index": 48
+      }
+    },
+    {
+      "capture": 0.5459999999729916,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W3",
+        "index": 49
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5,
+      "world": {
+        "condition": "W3",
+        "index": 50
+      }
+    },
+    {
+      "capture": 0.4690000000409782,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W3",
+        "index": 51
+      }
+    },
+    {
+      "capture": 0.5149999999557622,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W3",
+        "index": 52
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5,
+      "world": {
+        "condition": "W3",
+        "index": 53
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5309999999590218,
+      "world": {
+        "condition": "W3",
+        "index": 54
+      }
+    },
+    {
+      "capture": 0.4529999999795109,
+      "replay": 0.45400000002700835,
+      "world": {
+        "condition": "W3",
+        "index": 55
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W3",
+        "index": 56
+      }
+    },
+    {
+      "capture": 0.46799999999348074,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W3",
+        "index": 57
+      }
+    },
+    {
+      "capture": 0.35899999999674037,
+      "replay": 0.35899999999674037,
+      "world": {
+        "condition": "W3",
+        "index": 58
+      }
+    },
+    {
+      "capture": 0.4690000000409782,
+      "replay": 0.4690000000409782,
+      "world": {
+        "condition": "W3",
+        "index": 59
+      }
+    },
+    {
+      "capture": 0.4529999999795109,
+      "replay": 0.4529999999795109,
+      "world": {
+        "condition": "W3",
+        "index": 60
+      }
+    },
+    {
+      "capture": 0.40600000001722947,
+      "replay": 0.40600000001722947,
+      "world": {
+        "condition": "W3",
+        "index": 61
+      }
+    },
+    {
+      "capture": 0.4850000000442378,
+      "replay": 0.48499999998603016,
+      "world": {
+        "condition": "W3",
+        "index": 62
+      }
+    },
+    {
+      "capture": 0.5309999999590218,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W3",
+        "index": 63
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 0
+      }
+    },
+    {
+      "capture": 0.48499999998603016,
+      "replay": 0.48499999998603016,
+      "world": {
+        "condition": "W4",
+        "index": 1
+      }
+    },
+    {
+      "capture": 0.48499999998603016,
+      "replay": 0.46799999999348074,
+      "world": {
+        "condition": "W4",
+        "index": 2
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 3
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W4",
+        "index": 4
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 5
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 6
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 7
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W4",
+        "index": 8
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W4",
+        "index": 9
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5310000000172295,
+      "world": {
+        "condition": "W4",
+        "index": 10
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 11
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48499999998603016,
+      "world": {
+        "condition": "W4",
+        "index": 12
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 13
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 14
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 15
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 16
+      }
+    },
+    {
+      "capture": 0.48499999998603016,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W4",
+        "index": 17
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 18
+      }
+    },
+    {
+      "capture": 0.5469999999622814,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W4",
+        "index": 19
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 20
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5309999999590218,
+      "world": {
+        "condition": "W4",
+        "index": 21
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.4850000000442378,
+      "world": {
+        "condition": "W4",
+        "index": 22
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W4",
+        "index": 23
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 24
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 25
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 26
+      }
+    },
+    {
+      "capture": 0.4529999999795109,
+      "replay": 0.4369999999762513,
+      "world": {
+        "condition": "W4",
+        "index": 27
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 28
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.4850000000442378,
+      "world": {
+        "condition": "W4",
+        "index": 29
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 30
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 31
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.4850000000442378,
+      "world": {
+        "condition": "W4",
+        "index": 32
+      }
+    },
+    {
+      "capture": 0.5309999999590218,
+      "replay": 0.5149999999557622,
+      "world": {
+        "condition": "W4",
+        "index": 33
+      }
+    },
+    {
+      "capture": 0.5160000000032596,
+      "replay": 0.4850000000442378,
+      "world": {
+        "condition": "W4",
+        "index": 34
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5309999999590218,
+      "world": {
+        "condition": "W4",
+        "index": 35
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W4",
+        "index": 36
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 37
+      }
+    },
+    {
+      "capture": 0.5309999999590218,
+      "replay": 0.5150000000139698,
+      "world": {
+        "condition": "W4",
+        "index": 38
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 39
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W4",
+        "index": 40
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 41
+      }
+    },
+    {
+      "capture": 0.46799999999348074,
+      "replay": 0.46799999999348074,
+      "world": {
+        "condition": "W4",
+        "index": 42
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.4850000000442378,
+      "world": {
+        "condition": "W4",
+        "index": 43
+      }
+    },
+    {
+      "capture": 0.4529999999795109,
+      "replay": 0.4369999999762513,
+      "world": {
+        "condition": "W4",
+        "index": 44
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W4",
+        "index": 45
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 46
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.5160000000032596,
+      "world": {
+        "condition": "W4",
+        "index": 47
+      }
+    },
+    {
+      "capture": 0.5150000000139698,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 48
+      }
+    },
+    {
+      "capture": 0.5320000000065193,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 49
+      }
+    },
+    {
+      "capture": 0.46899999998277053,
+      "replay": 0.45300000003771856,
+      "world": {
+        "condition": "W4",
+        "index": 50
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48499999998603016,
+      "world": {
+        "condition": "W4",
+        "index": 51
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 52
+      }
+    },
+    {
+      "capture": 0.4529999999795109,
+      "replay": 0.4529999999795109,
+      "world": {
+        "condition": "W4",
+        "index": 53
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 54
+      }
+    },
+    {
+      "capture": 0.46899999998277053,
+      "replay": 0.4690000000409782,
+      "world": {
+        "condition": "W4",
+        "index": 55
+      }
+    },
+    {
+      "capture": 0.46899999998277053,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W4",
+        "index": 56
+      }
+    },
+    {
+      "capture": 0.46899999998277053,
+      "replay": 0.46899999998277053,
+      "world": {
+        "condition": "W4",
+        "index": 57
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.45300000003771856,
+      "world": {
+        "condition": "W4",
+        "index": 58
+      }
+    },
+    {
+      "capture": 0.5310000000172295,
+      "replay": 0.5,
+      "world": {
+        "condition": "W4",
+        "index": 59
+      }
+    },
+    {
+      "capture": 0.48399999999674037,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 60
+      }
+    },
+    {
+      "capture": 0.5,
+      "replay": 0.48399999999674037,
+      "world": {
+        "condition": "W4",
+        "index": 61
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5309999999590218,
+      "world": {
+        "condition": "W4",
+        "index": 62
+      }
+    },
+    {
+      "capture": 0.5470000000204891,
+      "replay": 0.5470000000204891,
+      "world": {
+        "condition": "W4",
+        "index": 63
+      }
+    }
+  ],
+  "worlds": 256
+}

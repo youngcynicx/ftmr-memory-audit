@@ -1,0 +1,58 @@
+{
+  "cohort": {
+    "actual_B": 82,
+    "eligible": 313,
+    "histories": 72,
+    "scoring_B_mass": 66.80790350987984,
+    "worlds": 1200
+  },
+  "fixed_trigger": {
+    "B_contribution_to_overall": 0.001749240727853242,
+    "B_weight_sum": 66.80790350987984,
+    "P_B_and_T": 0.004880819194229056,
+    "P_B_given_T": 0.046400293615745984,
+    "P_T": 0.10518940321043024,
+    "P_T_given_B": 0.022867001171018222,
+    "completion_delta_B": 0.008195322994039116,
+    "completion_delta_given_B_and_T": 0.3583908065927735,
+    "completion_delta_given_nonB_and_T": -0.08734080664248063,
+    "completion_delta_overall": -0.007011791913286809,
+    "nonB_contribution_to_overall": -0.008761032641140051
+  },
+  "inputs": {
+    "commits": {
+      "FTMR-NATURAL-A": "0104cdcc63c623fd9c3677d53188309f1ac027ff",
+      "FTMR-PAPER-VALIDATION": "b6eb363d4700ce6691eb7596a01e89415946c7fa",
+      "FTMR-TOOL-API-B": "c3f4a3c097225a6b7951be6ec04b885a9c2f6742",
+      "FTMR-W2-RISK": "80a0b24d29c9e5403ea8a7550dba7b8b096988e9"
+    },
+    "sha256": {
+      "projects/bayesian-memory-maze/paper/natural-api/a-results/capture.json": "296eeb4ba5ba807e6fc8fe4a2ee41541c52ed28e6c3752607dfb575f45ccb68a",
+      "projects/bayesian-memory-maze/paper/natural-api/a-results/independent.json": "07d7a8883772326ca1e8a4e9e71a78a3381c419520a432a7a32f0822369a1172",
+      "projects/bayesian-memory-maze/paper/natural-api/a-results/natural-trees.jsonl.gz": "0a3939507ee5aff1f22e3ea6974d504faaff0938bcfe33395200bf1d70d12091",
+      "projects/bayesian-memory-maze/paper/natural-api/a-results/summary.json": "751581a4961ce4524ce59b03aef0b7a99d3fc78a38d4a1057794b9d49743b79d",
+      "projects/bayesian-memory-maze/paper/natural-api/a-results/world-join.jsonl.gz": "851bd3015efa99ce5ddd719c212b26cf166ec6f0a588226b71a27416f2c754da",
+      "projects/bayesian-memory-maze/paper/natural-api/b-results/end.json": "39e5ec8a6a869e2c473c02f5fe0b1fa9f0ef68796d41d3581edaa297fc197fa6",
+      "projects/bayesian-memory-maze/paper/natural-api/b-results/pairs.jsonl.gz": "f0948a0eb5f2f32d4ebe59fe4936b78798851edfcabdae1a74c56c9d36488c2a",
+      "projects/bayesian-memory-maze/paper/natural-api/b-results/requests.jsonl.gz": "2d9515289eba79b85ab46b5040acb38f717dca866dcc3cb1323bc99994a932bd",
+      "projects/bayesian-memory-maze/paper/natural-api/b-results/summary.json": "b9c22bd08bc3d84da60b5e2e64cd9c06dcd344179316044405d88e0ddc94b57f",
+      "projects/bayesian-memory-maze/paper/natural-api/scenes-b.json": "a0e5e7455ee8821ce42c8bb3d19d4752cba7067c1f0ef926ec62e856f57332ee",
+      "projects/bayesian-memory-maze/paper/validation/results/analysis.json": "9a800c2a415dfb067ee96f8c487c16e8c2bb04b0c9595079a09fbeb16abab9d7",
+      "projects/bayesian-memory-maze/paper/validation/results/capture.json": "2b2a394daa6e4b1cd67804fcedfc519177077f0edf4c18426c49e4a2ceec11ea",
+      "projects/bayesian-memory-maze/paper/validation/results/ledger.jsonl.gz": "754579715d419f5a2c3555fa83b5c24fbae5aa72fbdec8f44084f71d9b4d87d5",
+      "projects/bayesian-memory-maze/paper/validation/results/replay.json": "9e128a7ffdd4d4d39eef85e665ff9b785ead0169d8bf3b5393bf02d493e362f4",
+      "projects/bayesian-memory-maze/paper/validation/results/world-scores.json": "06fb73a3cdaac189c1a36613a96742e8a5398f31b00b820cb0386e0fca385efc",
+      "projects/bayesian-memory-maze/paper/w2-risk/design.json": "f1432c48fc1537dfd7bb1d02ccfb3eba67f99977977371cd43f1f6b8be84542a",
+      "projects/bayesian-memory-maze/paper/w2-risk/results/capture.json": "7d7255ec661e60c5cdaed60ec2099c1fc6395a0aa5630f0c866621dbbd135fd1",
+      "projects/bayesian-memory-maze/paper/w2-risk/results/history-ledger.jsonl.gz": "a6b49fd784d22be27ee96c309c5c82432ce7a5877b670a272ef6e5dd84c2bafc",
+      "projects/bayesian-memory-maze/paper/w2-risk/results/independent.json": "51eff8c757c4d938be2c4fc7237ac7b47249f7a02e19a200327952ecf5589925",
+      "projects/bayesian-memory-maze/paper/w2-risk/results/summary.json": "ad7287ae926181c5d7a0db3e0e8f590011d3c3572177e02c2db43176d1112392",
+      "projects/bayesian-memory-maze/paper/w2-risk/results/world-ledger.jsonl.gz": "b08afb47603c1a0d4f426e8a513f209d9f5e931fb9d4c41e176321cbe04a9ecc",
+      "projects/bayesian-memory-maze/paper/w2-risk/worlds.json": "7e699f8919c3e7cc7def126eb44d49dabb292b8a52de9ba0f8b02d22c3aead8c"
+    }
+  },
+  "model_requests": 0,
+  "natural_identical_trees": 72,
+  "source": "34295467cb1a6b72dcde168c10cff19333efe7cf",
+  "status": "verified"
+}

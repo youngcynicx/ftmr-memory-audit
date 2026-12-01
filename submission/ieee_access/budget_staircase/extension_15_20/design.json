@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "staircase_freeze": "b94e84f3d63c68bac192e7988f75ad8ee05d7ffa",
+  "staircase_evidence": "d7161da78d785a9c46ee27e3c94350cc9e2c7421",
+  "staircase_close": "6e31f7dbc4a69110fb52ea2035edcbf3fd5f9ceb",
+  "locals": [15, 20],
+  "reference_local": 7,
+  "schedules": {
+    "natural_q1": null,
+    "fixed_10_cap_5": 10,
+    "fixed_15_cap_5": 15,
+    "fixed_20_cap_5": 20
+  },
+  "primary_pairs_high_minus_low": {
+    "natural_L20_minus_L15": ["natural_q1_L20", "natural_q1_L15"],
+    "fixed_G20_minus_G15_at_L15": ["fixed_20_cap_5_L15", "fixed_15_cap_5_L15"]
+  },
+  "natural_global_range": [26, 35],
+  "fixed_task5_cap": 5,
+  "primary_family_size": 6,
+  "new_worlds": 0,
+  "model_requests": 0
+}

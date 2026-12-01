@@ -1,0 +1,12 @@
+{
+  "cells": 10,
+  "files": {
+    "anchor-regression.json": "f78573b15e225e0147ecde3acb4cf51b60d3c43eb6a3e00565947894ab5a226c",
+    "history-ledger.jsonl.gz": "eb71e042fa8dd9b578091446a44054fb7ba3a7a14dea66644892e552dd9df35a",
+    "world-join.jsonl.gz": "851bd3015efa99ce5ddd719c212b26cf166ec6f0a588226b71a27416f2c754da"
+  },
+  "freeze": "b94e84f3d63c68bac192e7988f75ad8ee05d7ffa",
+  "histories": 72,
+  "model_requests": 0,
+  "new_worlds": 0
+}

@@ -1,0 +1,449 @@
+{
+  "distinct_decision_responses": {
+    "legal": 107
+  },
+  "end_sha256": "39e5ec8a6a869e2c473c02f5fe0b1fa9f0ef68796d41d3581edaa297fc197fa6",
+  "freeze": "b13f31f463180381b1641c804cb481f3ec4bba1f",
+  "groups": {
+    "B": {
+      "all_pairs": {
+        "completion_discordance": {
+          "both_succeed": 4,
+          "neither": 12
+        },
+        "metrics": {
+          "completed": {
+            "all_scene_difference_bounds": [
+              0.0,
+              0.0
+            ],
+            "autonomous_known": 16,
+            "autonomous_sum": 4,
+            "override_known": 16,
+            "override_sum": 4,
+            "paired_known": 16,
+            "paired_mean": 0.0
+          },
+          "correct_revision": {
+            "autonomous_known": 16,
+            "autonomous_sum": 15,
+            "override_known": 16,
+            "override_sum": 15,
+            "paired_known": 16,
+            "paired_mean": 0.0
+          },
+          "cost": {
+            "autonomous_known": 16,
+            "autonomous_sum": 64,
+            "override_known": 16,
+            "override_sum": 64,
+            "paired_known": 16,
+            "paired_mean": 0.0
+          },
+          "false_revision": {
+            "autonomous_known": 16,
+            "autonomous_sum": 0,
+            "override_known": 16,
+            "override_sum": 0,
+            "paired_known": 16,
+            "paired_mean": 0.0
+          },
+          "missed_revision": {
+            "autonomous_known": 16,
+            "autonomous_sum": 1,
+            "override_known": 16,
+            "override_sum": 1,
+            "paired_known": 16,
+            "paired_mean": 0.0
+          }
+        },
+        "scenes": 16
+      },
+      "common_choices": {
+        "audit": 5,
+        "invalid": 0,
+        "other": 10,
+        "retry": 1,
+        "stop": 0,
+        "unavailable": 0
+      },
+      "forked_pairs": {
+        "completion_discordance": {
+          "neither": 1
+        },
+        "metrics": {
+          "completed": {
+            "all_scene_difference_bounds": [
+              0.0,
+              0.0
+            ],
+            "autonomous_known": 1,
+            "autonomous_sum": 0,
+            "override_known": 1,
+            "override_sum": 0,
+            "paired_known": 1,
+            "paired_mean": 0.0
+          },
+          "correct_revision": {
+            "autonomous_known": 1,
+            "autonomous_sum": 1,
+            "override_known": 1,
+            "override_sum": 1,
+            "paired_known": 1,
+            "paired_mean": 0.0
+          },
+          "cost": {
+            "autonomous_known": 1,
+            "autonomous_sum": 4,
+            "override_known": 1,
+            "override_sum": 4,
+            "paired_known": 1,
+            "paired_mean": 0.0
+          },
+          "false_revision": {
+            "autonomous_known": 1,
+            "autonomous_sum": 0,
+            "override_known": 1,
+            "override_sum": 0,
+            "paired_known": 1,
+            "paired_mean": 0.0
+          },
+          "missed_revision": {
+            "autonomous_known": 1,
+            "autonomous_sum": 0,
+            "override_known": 1,
+            "override_sum": 0,
+            "paired_known": 1,
+            "paired_mean": 0.0
+          }
+        },
+        "scenes": 1
+      },
+      "override_report_use": {
+        "conflicting": 1,
+        "correct_revision_from_override_report": 1,
+        "false_revision_from_override_report": 0,
+        "reports": 1,
+        "revision_from_override_report": 1
+      },
+      "retry_share_bounds": [
+        0.0625,
+        0.0625
+      ],
+      "retry_wilson95": [
+        0.011119344764642547,
+        0.28328737570298934
+      ],
+      "subsequent_decisions_by_arm": {
+        "autonomous:legal": 32,
+        "override:legal": 32
+      }
+    },
+    "all": {
+      "all_pairs": {
+        "completion_discordance": {
+          "both_succeed": 11,
+          "neither": 19,
+          "only_override": 2
+        },
+        "metrics": {
+          "completed": {
+            "all_scene_difference_bounds": [
+              0.0625,
+              0.0625
+            ],
+            "autonomous_known": 32,
+            "autonomous_sum": 11,
+            "override_known": 32,
+            "override_sum": 13,
+            "paired_known": 32,
+            "paired_mean": 0.0625
+          },
+          "correct_revision": {
+            "autonomous_known": 32,
+            "autonomous_sum": 19,
+            "override_known": 32,
+            "override_sum": 20,
+            "paired_known": 32,
+            "paired_mean": 0.03125
+          },
+          "cost": {
+            "autonomous_known": 32,
+            "autonomous_sum": 119,
+            "override_known": 32,
+            "override_sum": 125,
+            "paired_known": 32,
+            "paired_mean": 0.1875
+          },
+          "false_revision": {
+            "autonomous_known": 32,
+            "autonomous_sum": 0,
+            "override_known": 32,
+            "override_sum": 0,
+            "paired_known": 32,
+            "paired_mean": 0.0
+          },
+          "missed_revision": {
+            "autonomous_known": 32,
+            "autonomous_sum": 3,
+            "override_known": 32,
+            "override_sum": 2,
+            "paired_known": 32,
+            "paired_mean": -0.03125
+          }
+        },
+        "scenes": 32
+      },
+      "common_choices": {
+        "audit": 10,
+        "invalid": 0,
+        "other": 12,
+        "retry": 10,
+        "stop": 0,
+        "unavailable": 0
+      },
+      "forked_pairs": {
+        "completion_discordance": {
+          "both_succeed": 5,
+          "neither": 3,
+          "only_override": 2
+        },
+        "metrics": {
+          "completed": {
+            "all_scene_difference_bounds": [
+              0.2,
+              0.2
+            ],
+            "autonomous_known": 10,
+            "autonomous_sum": 5,
+            "override_known": 10,
+            "override_sum": 7,
+            "paired_known": 10,
+            "paired_mean": 0.2
+          },
+          "correct_revision": {
+            "autonomous_known": 10,
+            "autonomous_sum": 2,
+            "override_known": 10,
+            "override_sum": 3,
+            "paired_known": 10,
+            "paired_mean": 0.1
+          },
+          "cost": {
+            "autonomous_known": 10,
+            "autonomous_sum": 31,
+            "override_known": 10,
+            "override_sum": 37,
+            "paired_known": 10,
+            "paired_mean": 0.6
+          },
+          "false_revision": {
+            "autonomous_known": 10,
+            "autonomous_sum": 0,
+            "override_known": 10,
+            "override_sum": 0,
+            "paired_known": 10,
+            "paired_mean": 0.0
+          },
+          "missed_revision": {
+            "autonomous_known": 10,
+            "autonomous_sum": 1,
+            "override_known": 10,
+            "override_sum": 0,
+            "paired_known": 10,
+            "paired_mean": -0.1
+          }
+        },
+        "scenes": 10
+      },
+      "override_report_use": {
+        "conflicting": 3,
+        "correct_revision_from_override_report": 3,
+        "false_revision_from_override_report": 0,
+        "reports": 10,
+        "revision_from_override_report": 3
+      },
+      "retry_share_bounds": [
+        0.3125,
+        0.3125
+      ],
+      "retry_wilson95": [
+        0.17952541633609737,
+        0.48566678300955407
+      ],
+      "subsequent_decisions_by_arm": {
+        "autonomous:legal": 58,
+        "override:legal": 61
+      }
+    },
+    "non_B": {
+      "all_pairs": {
+        "completion_discordance": {
+          "both_succeed": 7,
+          "neither": 7,
+          "only_override": 2
+        },
+        "metrics": {
+          "completed": {
+            "all_scene_difference_bounds": [
+              0.125,
+              0.125
+            ],
+            "autonomous_known": 16,
+            "autonomous_sum": 7,
+            "override_known": 16,
+            "override_sum": 9,
+            "paired_known": 16,
+            "paired_mean": 0.125
+          },
+          "correct_revision": {
+            "autonomous_known": 16,
+            "autonomous_sum": 4,
+            "override_known": 16,
+            "override_sum": 5,
+            "paired_known": 16,
+            "paired_mean": 0.0625
+          },
+          "cost": {
+            "autonomous_known": 16,
+            "autonomous_sum": 55,
+            "override_known": 16,
+            "override_sum": 61,
+            "paired_known": 16,
+            "paired_mean": 0.375
+          },
+          "false_revision": {
+            "autonomous_known": 16,
+            "autonomous_sum": 0,
+            "override_known": 16,
+            "override_sum": 0,
+            "paired_known": 16,
+            "paired_mean": 0.0
+          },
+          "missed_revision": {
+            "autonomous_known": 16,
+            "autonomous_sum": 2,
+            "override_known": 16,
+            "override_sum": 1,
+            "paired_known": 16,
+            "paired_mean": -0.0625
+          }
+        },
+        "scenes": 16
+      },
+      "common_choices": {
+        "audit": 5,
+        "invalid": 0,
+        "other": 2,
+        "retry": 9,
+        "stop": 0,
+        "unavailable": 0
+      },
+      "forked_pairs": {
+        "completion_discordance": {
+          "both_succeed": 5,
+          "neither": 2,
+          "only_override": 2
+        },
+        "metrics": {
+          "completed": {
+            "all_scene_difference_bounds": [
+              0.2222222222222222,
+              0.2222222222222222
+            ],
+            "autonomous_known": 9,
+            "autonomous_sum": 5,
+            "override_known": 9,
+            "override_sum": 7,
+            "paired_known": 9,
+            "paired_mean": 0.2222222222222222
+          },
+          "correct_revision": {
+            "autonomous_known": 9,
+            "autonomous_sum": 1,
+            "override_known": 9,
+            "override_sum": 2,
+            "paired_known": 9,
+            "paired_mean": 0.1111111111111111
+          },
+          "cost": {
+            "autonomous_known": 9,
+            "autonomous_sum": 27,
+            "override_known": 9,
+            "override_sum": 33,
+            "paired_known": 9,
+            "paired_mean": 0.6666666666666666
+          },
+          "false_revision": {
+            "autonomous_known": 9,
+            "autonomous_sum": 0,
+            "override_known": 9,
+            "override_sum": 0,
+            "paired_known": 9,
+            "paired_mean": 0.0
+          },
+          "missed_revision": {
+            "autonomous_known": 9,
+            "autonomous_sum": 1,
+            "override_known": 9,
+            "override_sum": 0,
+            "paired_known": 9,
+            "paired_mean": -0.1111111111111111
+          }
+        },
+        "scenes": 9
+      },
+      "override_report_use": {
+        "conflicting": 2,
+        "correct_revision_from_override_report": 2,
+        "false_revision_from_override_report": 0,
+        "reports": 9,
+        "revision_from_override_report": 2
+      },
+      "retry_share_bounds": [
+        0.5625,
+        0.5625
+      ],
+      "retry_wilson95": [
+        0.33178556398811904,
+        0.7690134759450764
+      ],
+      "subsequent_decisions_by_arm": {
+        "autonomous:legal": 26,
+        "override:legal": 29
+      }
+    }
+  },
+  "meter": {
+    "charged_upper_usd": "0.011163924",
+    "documented_usage_cost_usd": "0.005581962",
+    "firsts": 107,
+    "including_catalogue_requests": 108,
+    "request_statuses": {
+      "ok": 107
+    },
+    "requests": 107,
+    "response_aliases": {
+      "deepseek-flash": 107
+    },
+    "tokens": {
+      "cached": 51054,
+      "max_input": 691,
+      "max_output": 52,
+      "output": 3900,
+      "uncached": 20592
+    },
+    "transport_retries": 0,
+    "unknown_reservation_usd": "0"
+  },
+  "model_requests_for_replay": 0,
+  "non_B_composition": {
+    "stale_jammed": 3,
+    "valid_clear": 6,
+    "valid_jammed": 7
+  },
+  "public_histories": 3,
+  "scenes": 32,
+  "status": "verified",
+  "stop_reason": "fixed_roster_complete"
+}

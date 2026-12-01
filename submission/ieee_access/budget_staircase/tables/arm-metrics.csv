@@ -1,0 +1,1901 @@
+remainder,local,scope,arm_or_contrast,metric,unit,value
+natural_q1,3,B,D0-omit,completed_tasks,expected_completed_tasks,1.0302992363841137
+natural_q1,3,B,D0-omit,cost,action_units,7.011683397888092
+natural_q1,3,B,D0-omit,current_audit,percent,0.0
+natural_q1,3,B,D0-omit,current_completed,percent,27.10000000000001
+natural_q1,3,B,D0-omit,current_correct_revision,percent,0.0
+natural_q1,3,B,D0-omit,current_cost,action_units,2.7100000000000004
+natural_q1,3,B,D0-omit,current_false_revision,percent,0.0
+natural_q1,3,B,D0-omit,current_initial_stale,percent,100.0
+natural_q1,3,B,D0-omit,current_missed_revision,percent,100.0
+natural_q1,3,B,D0-omit,next_audit,percent,89.05173506328462
+natural_q1,3,B,D0-omit,next_completed,percent,75.92992363841135
+natural_q1,3,B,D0-omit,next_correct_revision,percent,75.19118492034846
+natural_q1,3,B,D0-omit,next_cost,action_units,4.301683397888091
+natural_q1,3,B,D0-omit,next_false_revision,percent,0.5505974040675223
+natural_q1,3,B,D0-omit,next_initial_stale,percent,92.00000000000001
+natural_q1,3,B,D0-omit,next_memory_valid,percent,8.0
+natural_q1,3,B,D0-omit,next_missed_revision,percent,16.80881507965154
+natural_q1,3,B,D0-omit,reference_probe_used,percent,0.0
+natural_q1,3,B,D0-omit,utility,utility_units,1.0284639117038887
+natural_q1,3,B,D2,completed_tasks,expected_completed_tasks,1.0302992363841137
+natural_q1,3,B,D2,cost,action_units,7.011683397888092
+natural_q1,3,B,D2,current_audit,percent,0.0
+natural_q1,3,B,D2,current_completed,percent,27.10000000000001
+natural_q1,3,B,D2,current_correct_revision,percent,0.0
+natural_q1,3,B,D2,current_cost,action_units,2.7100000000000004
+natural_q1,3,B,D2,current_false_revision,percent,0.0
+natural_q1,3,B,D2,current_initial_stale,percent,100.0
+natural_q1,3,B,D2,current_missed_revision,percent,100.0
+natural_q1,3,B,D2,next_audit,percent,89.05173506328462
+natural_q1,3,B,D2,next_completed,percent,75.92992363841135
+natural_q1,3,B,D2,next_correct_revision,percent,75.19118492034846
+natural_q1,3,B,D2,next_cost,action_units,4.301683397888091
+natural_q1,3,B,D2,next_false_revision,percent,0.5505974040675223
+natural_q1,3,B,D2,next_initial_stale,percent,92.00000000000001
+natural_q1,3,B,D2,next_memory_valid,percent,8.0
+natural_q1,3,B,D2,next_missed_revision,percent,16.80881507965154
+natural_q1,3,B,D2,reference_probe_used,percent,0.0
+natural_q1,3,B,D2,utility,utility_units,1.0284639117038887
+natural_q1,3,B,Override,completed_tasks,expected_completed_tasks,1.0302992363841137
+natural_q1,3,B,Override,cost,action_units,7.011683397888092
+natural_q1,3,B,Override,current_audit,percent,0.0
+natural_q1,3,B,Override,current_completed,percent,27.10000000000001
+natural_q1,3,B,Override,current_correct_revision,percent,0.0
+natural_q1,3,B,Override,current_cost,action_units,2.7100000000000004
+natural_q1,3,B,Override,current_false_revision,percent,0.0
+natural_q1,3,B,Override,current_initial_stale,percent,100.0
+natural_q1,3,B,Override,current_missed_revision,percent,100.0
+natural_q1,3,B,Override,next_audit,percent,89.05173506328462
+natural_q1,3,B,Override,next_completed,percent,75.92992363841135
+natural_q1,3,B,Override,next_correct_revision,percent,75.19118492034846
+natural_q1,3,B,Override,next_cost,action_units,4.301683397888091
+natural_q1,3,B,Override,next_false_revision,percent,0.5505974040675223
+natural_q1,3,B,Override,next_initial_stale,percent,92.00000000000001
+natural_q1,3,B,Override,next_memory_valid,percent,8.0
+natural_q1,3,B,Override,next_missed_revision,percent,16.80881507965154
+natural_q1,3,B,Override,reference_probe_used,percent,0.0
+natural_q1,3,B,Override,utility,utility_units,1.0284639117038887
+natural_q1,3,overall,D0-omit,completed_tasks,expected_completed_tasks,1.4732451962789934
+natural_q1,3,overall,D0-omit,cost,action_units,4.891535390498768
+natural_q1,3,overall,D0-omit,current_audit,percent,0.0
+natural_q1,3,overall,D0-omit,current_completed,percent,61.8451213262187
+natural_q1,3,overall,D0-omit,current_correct_revision,percent,0.0
+natural_q1,3,overall,D0-omit,current_cost,action_units,2.0967991948797695
+natural_q1,3,overall,D0-omit,current_false_revision,percent,0.0
+natural_q1,3,overall,D0-omit,current_initial_stale,percent,28.179995559813243
+natural_q1,3,overall,D0-omit,current_missed_revision,percent,28.179995559813243
+natural_q1,3,overall,D0-omit,next_audit,percent,46.25092777798231
+natural_q1,3,overall,D0-omit,next_completed,percent,85.47939830168065
+natural_q1,3,overall,D0-omit,next_correct_revision,percent,24.68543854934328
+natural_q1,3,overall,D0-omit,next_cost,action_units,2.7947361956189978
+natural_q1,3,overall,D0-omit,next_false_revision,percent,1.8822662723156445
+natural_q1,3,overall,D0-omit,next_initial_stale,percent,31.671196270243122
+natural_q1,3,overall,D0-omit,next_memory_valid,percent,68.32880372975688
+natural_q1,3,overall,D0-omit,next_missed_revision,percent,6.985757720899841
+natural_q1,3,overall,D0-omit,reference_probe_used,percent,0.0
+natural_q1,3,overall,D0-omit,utility,utility_units,1.4669709753712747
+natural_q1,3,overall,D2,completed_tasks,expected_completed_tasks,1.4732451962789934
+natural_q1,3,overall,D2,cost,action_units,4.891535390498768
+natural_q1,3,overall,D2,current_audit,percent,0.0
+natural_q1,3,overall,D2,current_completed,percent,61.8451213262187
+natural_q1,3,overall,D2,current_correct_revision,percent,0.0
+natural_q1,3,overall,D2,current_cost,action_units,2.0967991948797695
+natural_q1,3,overall,D2,current_false_revision,percent,0.0
+natural_q1,3,overall,D2,current_initial_stale,percent,28.179995559813243
+natural_q1,3,overall,D2,current_missed_revision,percent,28.179995559813243
+natural_q1,3,overall,D2,next_audit,percent,46.25092777798231
+natural_q1,3,overall,D2,next_completed,percent,85.47939830168065
+natural_q1,3,overall,D2,next_correct_revision,percent,24.68543854934328
+natural_q1,3,overall,D2,next_cost,action_units,2.7947361956189978
+natural_q1,3,overall,D2,next_false_revision,percent,1.8822662723156445
+natural_q1,3,overall,D2,next_initial_stale,percent,31.671196270243122
+natural_q1,3,overall,D2,next_memory_valid,percent,68.32880372975688
+natural_q1,3,overall,D2,next_missed_revision,percent,6.985757720899841
+natural_q1,3,overall,D2,reference_probe_used,percent,0.0
+natural_q1,3,overall,D2,utility,utility_units,1.4669709753712747
+natural_q1,3,overall,Override,completed_tasks,expected_completed_tasks,1.4732451962789934
+natural_q1,3,overall,Override,cost,action_units,4.891535390498768
+natural_q1,3,overall,Override,current_audit,percent,0.0
+natural_q1,3,overall,Override,current_completed,percent,61.8451213262187
+natural_q1,3,overall,Override,current_correct_revision,percent,0.0
+natural_q1,3,overall,Override,current_cost,action_units,2.0967991948797695
+natural_q1,3,overall,Override,current_false_revision,percent,0.0
+natural_q1,3,overall,Override,current_initial_stale,percent,28.179995559813243
+natural_q1,3,overall,Override,current_missed_revision,percent,28.179995559813243
+natural_q1,3,overall,Override,next_audit,percent,46.25092777798231
+natural_q1,3,overall,Override,next_completed,percent,85.47939830168065
+natural_q1,3,overall,Override,next_correct_revision,percent,24.68543854934328
+natural_q1,3,overall,Override,next_cost,action_units,2.7947361956189978
+natural_q1,3,overall,Override,next_false_revision,percent,1.8822662723156445
+natural_q1,3,overall,Override,next_initial_stale,percent,31.671196270243122
+natural_q1,3,overall,Override,next_memory_valid,percent,68.32880372975688
+natural_q1,3,overall,Override,next_missed_revision,percent,6.985757720899841
+natural_q1,3,overall,Override,reference_probe_used,percent,0.0
+natural_q1,3,overall,Override,utility,utility_units,1.4669709753712747
+natural_q1,3,B,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0
+natural_q1,3,B,D2 minus D0-omit,cost,action_units,0.0
+natural_q1,3,B,D2 minus D0-omit,current_audit,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,current_completed,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,current_correct_revision,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,current_cost,action_units,0.0
+natural_q1,3,B,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,current_missed_revision,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,next_audit,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,next_completed,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,next_correct_revision,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,next_cost,action_units,0.0
+natural_q1,3,B,D2 minus D0-omit,next_false_revision,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,next_initial_stale,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,next_memory_valid,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,next_missed_revision,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,reference_probe_used,percentage_points,0.0
+natural_q1,3,B,D2 minus D0-omit,utility,utility_units,0.0
+natural_q1,3,overall,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0
+natural_q1,3,overall,D2 minus D0-omit,cost,action_units,0.0
+natural_q1,3,overall,D2 minus D0-omit,current_audit,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,current_completed,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,current_correct_revision,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,current_cost,action_units,0.0
+natural_q1,3,overall,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,current_missed_revision,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,next_audit,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,next_completed,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,next_correct_revision,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,next_cost,action_units,0.0
+natural_q1,3,overall,D2 minus D0-omit,next_false_revision,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,next_initial_stale,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,next_memory_valid,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,next_missed_revision,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,reference_probe_used,percentage_points,0.0
+natural_q1,3,overall,D2 minus D0-omit,utility,utility_units,0.0
+natural_q1,3,B,Override minus D2,completed_tasks,expected_completed_tasks,0.0
+natural_q1,3,B,Override minus D2,cost,action_units,0.0
+natural_q1,3,B,Override minus D2,current_audit,percentage_points,0.0
+natural_q1,3,B,Override minus D2,current_completed,percentage_points,0.0
+natural_q1,3,B,Override minus D2,current_correct_revision,percentage_points,0.0
+natural_q1,3,B,Override minus D2,current_cost,action_units,0.0
+natural_q1,3,B,Override minus D2,current_false_revision,percentage_points,0.0
+natural_q1,3,B,Override minus D2,current_initial_stale,percentage_points,0.0
+natural_q1,3,B,Override minus D2,current_missed_revision,percentage_points,0.0
+natural_q1,3,B,Override minus D2,next_audit,percentage_points,0.0
+natural_q1,3,B,Override minus D2,next_completed,percentage_points,0.0
+natural_q1,3,B,Override minus D2,next_correct_revision,percentage_points,0.0
+natural_q1,3,B,Override minus D2,next_cost,action_units,0.0
+natural_q1,3,B,Override minus D2,next_false_revision,percentage_points,0.0
+natural_q1,3,B,Override minus D2,next_initial_stale,percentage_points,0.0
+natural_q1,3,B,Override minus D2,next_memory_valid,percentage_points,0.0
+natural_q1,3,B,Override minus D2,next_missed_revision,percentage_points,0.0
+natural_q1,3,B,Override minus D2,reference_probe_used,percentage_points,0.0
+natural_q1,3,B,Override minus D2,utility,utility_units,0.0
+natural_q1,3,overall,Override minus D2,completed_tasks,expected_completed_tasks,0.0
+natural_q1,3,overall,Override minus D2,cost,action_units,0.0
+natural_q1,3,overall,Override minus D2,current_audit,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,current_completed,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,current_correct_revision,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,current_cost,action_units,0.0
+natural_q1,3,overall,Override minus D2,current_false_revision,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,current_initial_stale,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,current_missed_revision,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,next_audit,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,next_completed,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,next_correct_revision,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,next_cost,action_units,0.0
+natural_q1,3,overall,Override minus D2,next_false_revision,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,next_initial_stale,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,next_memory_valid,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,next_missed_revision,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,reference_probe_used,percentage_points,0.0
+natural_q1,3,overall,Override minus D2,utility,utility_units,0.0
+natural_q1,4,B,D0-omit,completed_tasks,expected_completed_tasks,1.288644675542282
+natural_q1,4,B,D0-omit,cost,action_units,7.387468397515988
+natural_q1,4,B,D0-omit,current_audit,percent,31.39425994360353
+natural_q1,4,B,D0-omit,current_completed,percent,49.61935549864208
+natural_q1,4,B,D0-omit,current_correct_revision,percent,28.25483394924318
+natural_q1,4,B,D0-omit,current_cost,action_units,3.6119823722892557
+natural_q1,4,B,D0-omit,current_false_revision,percent,0.0
+natural_q1,4,B,D0-omit,current_initial_stale,percent,100.0
+natural_q1,4,B,D0-omit,current_missed_revision,percent,71.74516605075682
+natural_q1,4,B,D0-omit,next_audit,percent,69.5640559444358
+natural_q1,4,B,D0-omit,next_completed,percent,79.24511205558612
+natural_q1,4,B,D0-omit,next_correct_revision,percent,54.439869114180496
+natural_q1,4,B,D0-omit,next_cost,action_units,3.775486025226732
+natural_q1,4,B,D0-omit,next_false_revision,percent,0.9075312484235234
+natural_q1,4,B,D0-omit,next_initial_stale,percent,68.26593948263574
+natural_q1,4,B,D0-omit,next_memory_valid,percent,31.73406051736427
+natural_q1,4,B,D0-omit,next_missed_revision,percent,13.82607036845524
+natural_q1,4,B,D0-omit,reference_probe_used,percent,0.0
+natural_q1,4,B,D0-omit,utility,utility_units,1.2856195713808702
+natural_q1,4,B,D2,completed_tasks,expected_completed_tasks,1.288644675542282
+natural_q1,4,B,D2,cost,action_units,7.387468397515988
+natural_q1,4,B,D2,current_audit,percent,31.39425994360353
+natural_q1,4,B,D2,current_completed,percent,49.61935549864208
+natural_q1,4,B,D2,current_correct_revision,percent,28.25483394924318
+natural_q1,4,B,D2,current_cost,action_units,3.6119823722892557
+natural_q1,4,B,D2,current_false_revision,percent,0.0
+natural_q1,4,B,D2,current_initial_stale,percent,100.0
+natural_q1,4,B,D2,current_missed_revision,percent,71.74516605075682
+natural_q1,4,B,D2,next_audit,percent,69.5640559444358
+natural_q1,4,B,D2,next_completed,percent,79.24511205558612
+natural_q1,4,B,D2,next_correct_revision,percent,54.439869114180496
+natural_q1,4,B,D2,next_cost,action_units,3.775486025226732
+natural_q1,4,B,D2,next_false_revision,percent,0.9075312484235234
+natural_q1,4,B,D2,next_initial_stale,percent,68.26593948263574
+natural_q1,4,B,D2,next_memory_valid,percent,31.73406051736427
+natural_q1,4,B,D2,next_missed_revision,percent,13.82607036845524
+natural_q1,4,B,D2,reference_probe_used,percent,0.0
+natural_q1,4,B,D2,utility,utility_units,1.2856195713808702
+natural_q1,4,B,Override,completed_tasks,expected_completed_tasks,1.288644675542282
+natural_q1,4,B,Override,cost,action_units,7.387468397515988
+natural_q1,4,B,Override,current_audit,percent,31.39425994360353
+natural_q1,4,B,Override,current_completed,percent,49.61935549864208
+natural_q1,4,B,Override,current_correct_revision,percent,28.25483394924318
+natural_q1,4,B,Override,current_cost,action_units,3.6119823722892557
+natural_q1,4,B,Override,current_false_revision,percent,0.0
+natural_q1,4,B,Override,current_initial_stale,percent,100.0
+natural_q1,4,B,Override,current_missed_revision,percent,71.74516605075682
+natural_q1,4,B,Override,next_audit,percent,69.5640559444358
+natural_q1,4,B,Override,next_completed,percent,79.24511205558612
+natural_q1,4,B,Override,next_correct_revision,percent,54.439869114180496
+natural_q1,4,B,Override,next_cost,action_units,3.775486025226732
+natural_q1,4,B,Override,next_false_revision,percent,0.9075312484235234
+natural_q1,4,B,Override,next_initial_stale,percent,68.26593948263574
+natural_q1,4,B,Override,next_memory_valid,percent,31.73406051736427
+natural_q1,4,B,Override,next_missed_revision,percent,13.82607036845524
+natural_q1,4,B,Override,reference_probe_used,percent,0.0
+natural_q1,4,B,Override,utility,utility_units,1.2856195713808702
+natural_q1,4,overall,D0-omit,completed_tasks,expected_completed_tasks,1.5492790356200592
+natural_q1,4,overall,D0-omit,cost,action_units,5.398593039059043
+natural_q1,4,overall,D0-omit,current_audit,percent,25.23961661341853
+natural_q1,4,overall,D0-omit,current_completed,percent,68.51072087224573
+natural_q1,4,overall,D0-omit,current_correct_revision,percent,7.3838761029717705
+natural_q1,4,overall,D0-omit,current_cost,action_units,2.7875324396944228
+natural_q1,4,overall,D0-omit,current_false_revision,percent,1.7035309832338787
+natural_q1,4,overall,D0-omit,current_initial_stale,percent,28.179995559813243
+natural_q1,4,overall,D0-omit,current_missed_revision,percent,20.79611945684147
+natural_q1,4,overall,D0-omit,next_audit,percent,38.0677795985874
+natural_q1,4,overall,D0-omit,next_completed,percent,86.4171826897602
+natural_q1,4,overall,D0-omit,next_correct_revision,percent,20.197973609320286
+natural_q1,4,overall,D0-omit,next_cost,action_units,2.6110605993646208
+natural_q1,4,overall,D0-omit,next_false_revision,percent,1.5625586699342637
+natural_q1,4,overall,D0-omit,next_initial_stale,percent,26.89970636966329
+natural_q1,4,overall,D0-omit,next_memory_valid,percent,73.10029363033671
+natural_q1,4,overall,D0-omit,next_missed_revision,percent,6.701732760343006
+natural_q1,4,overall,D0-omit,reference_probe_used,percent,0.0
+natural_q1,4,overall,D0-omit,utility,utility_units,1.5383920701094986
+natural_q1,4,overall,D2,completed_tasks,expected_completed_tasks,1.5492790356200592
+natural_q1,4,overall,D2,cost,action_units,5.398593039059043
+natural_q1,4,overall,D2,current_audit,percent,25.23961661341853
+natural_q1,4,overall,D2,current_completed,percent,68.51072087224573
+natural_q1,4,overall,D2,current_correct_revision,percent,7.3838761029717705
+natural_q1,4,overall,D2,current_cost,action_units,2.7875324396944228
+natural_q1,4,overall,D2,current_false_revision,percent,1.7035309832338787
+natural_q1,4,overall,D2,current_initial_stale,percent,28.179995559813243
+natural_q1,4,overall,D2,current_missed_revision,percent,20.79611945684147
+natural_q1,4,overall,D2,next_audit,percent,38.0677795985874
+natural_q1,4,overall,D2,next_completed,percent,86.4171826897602
+natural_q1,4,overall,D2,next_correct_revision,percent,20.197973609320286
+natural_q1,4,overall,D2,next_cost,action_units,2.6110605993646208
+natural_q1,4,overall,D2,next_false_revision,percent,1.5625586699342637
+natural_q1,4,overall,D2,next_initial_stale,percent,26.89970636966329
+natural_q1,4,overall,D2,next_memory_valid,percent,73.10029363033671
+natural_q1,4,overall,D2,next_missed_revision,percent,6.701732760343006
+natural_q1,4,overall,D2,reference_probe_used,percent,0.0
+natural_q1,4,overall,D2,utility,utility_units,1.5383920701094986
+natural_q1,4,overall,Override,completed_tasks,expected_completed_tasks,1.5492790356200592
+natural_q1,4,overall,Override,cost,action_units,5.398593039059043
+natural_q1,4,overall,Override,current_audit,percent,25.23961661341853
+natural_q1,4,overall,Override,current_completed,percent,68.51072087224573
+natural_q1,4,overall,Override,current_correct_revision,percent,7.3838761029717705
+natural_q1,4,overall,Override,current_cost,action_units,2.7875324396944228
+natural_q1,4,overall,Override,current_false_revision,percent,1.7035309832338787
+natural_q1,4,overall,Override,current_initial_stale,percent,28.179995559813243
+natural_q1,4,overall,Override,current_missed_revision,percent,20.79611945684147
+natural_q1,4,overall,Override,next_audit,percent,38.0677795985874
+natural_q1,4,overall,Override,next_completed,percent,86.4171826897602
+natural_q1,4,overall,Override,next_correct_revision,percent,20.197973609320286
+natural_q1,4,overall,Override,next_cost,action_units,2.6110605993646208
+natural_q1,4,overall,Override,next_false_revision,percent,1.5625586699342637
+natural_q1,4,overall,Override,next_initial_stale,percent,26.89970636966329
+natural_q1,4,overall,Override,next_memory_valid,percent,73.10029363033671
+natural_q1,4,overall,Override,next_missed_revision,percent,6.701732760343006
+natural_q1,4,overall,Override,reference_probe_used,percent,0.0
+natural_q1,4,overall,Override,utility,utility_units,1.5383920701094986
+natural_q1,4,B,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0
+natural_q1,4,B,D2 minus D0-omit,cost,action_units,0.0
+natural_q1,4,B,D2 minus D0-omit,current_audit,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,current_completed,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,current_correct_revision,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,current_cost,action_units,0.0
+natural_q1,4,B,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,current_missed_revision,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,next_audit,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,next_completed,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,next_correct_revision,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,next_cost,action_units,0.0
+natural_q1,4,B,D2 minus D0-omit,next_false_revision,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,next_initial_stale,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,next_memory_valid,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,next_missed_revision,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,reference_probe_used,percentage_points,0.0
+natural_q1,4,B,D2 minus D0-omit,utility,utility_units,0.0
+natural_q1,4,overall,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0
+natural_q1,4,overall,D2 minus D0-omit,cost,action_units,0.0
+natural_q1,4,overall,D2 minus D0-omit,current_audit,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,current_completed,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,current_correct_revision,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,current_cost,action_units,0.0
+natural_q1,4,overall,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,current_missed_revision,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,next_audit,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,next_completed,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,next_correct_revision,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,next_cost,action_units,0.0
+natural_q1,4,overall,D2 minus D0-omit,next_false_revision,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,next_initial_stale,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,next_memory_valid,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,next_missed_revision,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,reference_probe_used,percentage_points,0.0
+natural_q1,4,overall,D2 minus D0-omit,utility,utility_units,0.0
+natural_q1,4,B,Override minus D2,completed_tasks,expected_completed_tasks,0.0
+natural_q1,4,B,Override minus D2,cost,action_units,0.0
+natural_q1,4,B,Override minus D2,current_audit,percentage_points,0.0
+natural_q1,4,B,Override minus D2,current_completed,percentage_points,0.0
+natural_q1,4,B,Override minus D2,current_correct_revision,percentage_points,0.0
+natural_q1,4,B,Override minus D2,current_cost,action_units,0.0
+natural_q1,4,B,Override minus D2,current_false_revision,percentage_points,0.0
+natural_q1,4,B,Override minus D2,current_initial_stale,percentage_points,0.0
+natural_q1,4,B,Override minus D2,current_missed_revision,percentage_points,0.0
+natural_q1,4,B,Override minus D2,next_audit,percentage_points,0.0
+natural_q1,4,B,Override minus D2,next_completed,percentage_points,0.0
+natural_q1,4,B,Override minus D2,next_correct_revision,percentage_points,0.0
+natural_q1,4,B,Override minus D2,next_cost,action_units,0.0
+natural_q1,4,B,Override minus D2,next_false_revision,percentage_points,0.0
+natural_q1,4,B,Override minus D2,next_initial_stale,percentage_points,0.0
+natural_q1,4,B,Override minus D2,next_memory_valid,percentage_points,0.0
+natural_q1,4,B,Override minus D2,next_missed_revision,percentage_points,0.0
+natural_q1,4,B,Override minus D2,reference_probe_used,percentage_points,0.0
+natural_q1,4,B,Override minus D2,utility,utility_units,0.0
+natural_q1,4,overall,Override minus D2,completed_tasks,expected_completed_tasks,0.0
+natural_q1,4,overall,Override minus D2,cost,action_units,0.0
+natural_q1,4,overall,Override minus D2,current_audit,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,current_completed,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,current_correct_revision,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,current_cost,action_units,0.0
+natural_q1,4,overall,Override minus D2,current_false_revision,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,current_initial_stale,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,current_missed_revision,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,next_audit,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,next_completed,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,next_correct_revision,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,next_cost,action_units,0.0
+natural_q1,4,overall,Override minus D2,next_false_revision,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,next_initial_stale,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,next_memory_valid,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,next_missed_revision,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,reference_probe_used,percentage_points,0.0
+natural_q1,4,overall,Override minus D2,utility,utility_units,0.0
+natural_q1,5,B,D0-omit,completed_tasks,expected_completed_tasks,1.6246862807227007
+natural_q1,5,B,D0-omit,cost,action_units,7.398789036880216
+natural_q1,5,B,D0-omit,current_audit,percent,86.39355718749508
+natural_q1,5,B,D0-omit,current_completed,percent,78.5505413726096
+natural_q1,5,B,D0-omit,current_correct_revision,percent,76.80392499471067
+natural_q1,5,B,D0-omit,current_cost,action_units,4.721712864638653
+natural_q1,5,B,D0-omit,current_false_revision,percent,0.0
+natural_q1,5,B,D0-omit,current_initial_stale,percent,100.0
+natural_q1,5,B,D0-omit,current_missed_revision,percent,23.196075005289345
+natural_q1,5,B,D0-omit,next_audit,percent,34.88242227757319
+natural_q1,5,B,D0-omit,next_completed,percent,83.91808669966045
+natural_q1,5,B,D0-omit,next_correct_revision,percent,18.16895455761622
+natural_q1,5,B,D0-omit,next_cost,action_units,2.677076172241563
+natural_q1,5,B,D0-omit,next_false_revision,percent,1.4694694991332955
+natural_q1,5,B,D0-omit,next_initial_stale,percent,27.484703004443052
+natural_q1,5,B,D0-omit,next_memory_valid,percent,72.51529699555695
+natural_q1,5,B,D0-omit,next_missed_revision,percent,9.31574844682683
+natural_q1,5,B,D0-omit,reference_probe_used,percent,0.0
+natural_q1,5,B,D0-omit,utility,utility_units,1.619788049058923
+natural_q1,5,B,D2,completed_tasks,expected_completed_tasks,1.6209731914739154
+natural_q1,5,B,D2,cost,action_units,7.39789341541122
+natural_q1,5,B,D2,current_audit,percent,86.25596854573429
+natural_q1,5,B,D2,current_completed,percent,78.11516266973635
+natural_q1,5,B,D2,current_correct_revision,percent,77.63037169116086
+natural_q1,5,B,D2,current_cost,action_units,4.755328789134221
+natural_q1,5,B,D2,current_false_revision,percent,0.0
+natural_q1,5,B,D2,current_initial_stale,percent,100.0
+natural_q1,5,B,D2,current_missed_revision,percent,22.36962830883915
+natural_q1,5,B,D2,next_audit,percent,33.54154224296799
+natural_q1,5,B,D2,next_completed,percent,83.9821564776552
+natural_q1,5,B,D2,next_correct_revision,percent,17.493893586993757
+natural_q1,5,B,D2,next_cost,action_units,2.642564626276999
+natural_q1,5,B,D2,next_false_revision,percent,1.4103882701863821
+natural_q1,5,B,D2,next_initial_stale,percent,26.790487779424893
+natural_q1,5,B,D2,next_memory_valid,percent,73.2095122205751
+natural_q1,5,B,D2,next_missed_revision,percent,9.296594192431135
+natural_q1,5,B,D2,reference_probe_used,percent,68.70367481905781
+natural_q1,5,B,D2,utility,utility_units,1.6162718972399606
+natural_q1,5,B,Override,completed_tasks,expected_completed_tasks,1.6289576827105738
+natural_q1,5,B,Override,cost,action_units,7.4089687766398535
+natural_q1,5,B,Override,current_audit,percent,86.25596854573429
+natural_q1,5,B,Override,current_completed,percent,78.11516266973635
+natural_q1,5,B,Override,current_correct_revision,percent,77.63037169116086
+natural_q1,5,B,Override,current_cost,action_units,4.755328789134221
+natural_q1,5,B,Override,current_false_revision,percent,0.0
+natural_q1,5,B,Override,current_initial_stale,percent,100.0
+natural_q1,5,B,Override,current_missed_revision,percent,22.36962830883915
+natural_q1,5,B,Override,next_audit,percent,35.75340876584739
+natural_q1,5,B,Override,next_completed,percent,84.78060560132104
+natural_q1,5,B,Override,next_correct_revision,percent,19.435728510100496
+natural_q1,5,B,Override,next_cost,action_units,2.6536399875056325
+natural_q1,5,B,Override,next_false_revision,percent,1.415741574652688
+natural_q1,5,B,Override,next_initial_stale,percent,26.790487779424893
+natural_q1,5,B,Override,next_memory_valid,percent,73.2095122205751
+natural_q1,5,B,Override,next_missed_revision,percent,7.354759269324394
+natural_q1,5,B,Override,reference_probe_used,percent,68.70367481905781
+natural_q1,5,B,Override,utility,utility_units,1.6242385441283984
+natural_q1,5,overall,D0-omit,completed_tasks,expected_completed_tasks,1.6380635387423645
+natural_q1,5,overall,D0-omit,cost,action_units,5.9002340168876675
+natural_q1,5,overall,D0-omit,current_audit,percent,47.563015834760144
+natural_q1,5,overall,D0-omit,current_completed,percent,76.0517514960109
+natural_q1,5,overall,D0-omit,current_correct_revision,percent,20.619319121637147
+natural_q1,5,overall,D0-omit,current_cost,action_units,3.717984774013746
+natural_q1,5,overall,D0-omit,current_false_revision,percent,2.087632205188906
+natural_q1,5,overall,D0-omit,current_initial_stale,percent,28.179995559813243
+natural_q1,5,overall,D0-omit,current_missed_revision,percent,7.560676438176092
+natural_q1,5,overall,D0-omit,next_audit,percent,21.011648305327572
+natural_q1,5,overall,D0-omit,next_completed,percent,87.7546023782256
+natural_q1,5,overall,D0-omit,next_correct_revision,percent,9.119868047349257
+natural_q1,5,overall,D0-omit,next_cost,action_units,2.182249242873922
+natural_q1,5,overall,D0-omit,next_false_revision,percent,1.0878461586050618
+natural_q1,5,overall,D0-omit,next_initial_stale,percent,16.1045792604266
+natural_q1,5,overall,D0-omit,next_memory_valid,percent,83.89542073957341
+natural_q1,5,overall,D0-omit,next_missed_revision,percent,6.984711213077342
+natural_q1,5,overall,D0-omit,reference_probe_used,percent,0.0
+natural_q1,5,overall,D0-omit,utility,utility_units,1.6274786108630517
+natural_q1,5,overall,D2,completed_tasks,expected_completed_tasks,1.6415428304174442
+natural_q1,5,overall,D2,cost,action_units,5.821510361921426
+natural_q1,5,overall,D2,current_audit,percent,40.149387457345206
+natural_q1,5,overall,D2,current_completed,percent,76.2372602919682
+natural_q1,5,overall,D2,current_correct_revision,percent,20.692992567965014
+natural_q1,5,overall,D2,current_cost,action_units,3.667141542937181
+natural_q1,5,overall,D2,current_false_revision,percent,1.715717349293964
+natural_q1,5,overall,D2,current_initial_stale,percent,28.179995559813243
+natural_q1,5,overall,D2,current_missed_revision,percent,7.4870029918482235
+natural_q1,5,overall,D2,next_audit,percent,19.228812039525256
+natural_q1,5,overall,D2,next_completed,percent,87.91702274977622
+natural_q1,5,overall,D2,next_correct_revision,percent,8.488172700106729
+natural_q1,5,overall,D2,next_cost,action_units,2.154368818984245
+natural_q1,5,overall,D2,next_false_revision,percent,0.9797509039406669
+natural_q1,5,overall,D2,next_initial_stale,percent,15.730285086559437
+natural_q1,5,overall,D2,next_memory_valid,percent,84.26971491344055
+natural_q1,5,overall,D2,next_missed_revision,percent,7.2421123864527095
+natural_q1,5,overall,D2,reference_probe_used,percent,61.34185303514377
+natural_q1,5,overall,D2,utility,utility_units,1.6325579362399953
+natural_q1,5,overall,Override,completed_tasks,expected_completed_tasks,1.6347724641023127
+natural_q1,5,overall,Override,cost,action_units,5.943321084347904
+natural_q1,5,overall,Override,current_audit,percent,40.149387457345206
+natural_q1,5,overall,Override,current_completed,percent,76.2372602919682
+natural_q1,5,overall,Override,current_correct_revision,percent,20.692992567965014
+natural_q1,5,overall,Override,current_cost,action_units,3.667141542937181
+natural_q1,5,overall,Override,current_false_revision,percent,1.715717349293964
+natural_q1,5,overall,Override,current_initial_stale,percent,28.179995559813243
+natural_q1,5,overall,Override,current_missed_revision,percent,7.4870029918482235
+natural_q1,5,overall,Override,next_audit,percent,29.549989138454873
+natural_q1,5,overall,Override,next_completed,percent,87.23998611826308
+natural_q1,5,overall,Override,next_correct_revision,percent,11.089075720515774
+natural_q1,5,overall,Override,next_cost,action_units,2.276179541410723
+natural_q1,5,overall,Override,next_false_revision,percent,1.7195372433765135
+natural_q1,5,overall,Override,next_initial_stale,percent,15.730285086559437
+natural_q1,5,overall,Override,next_memory_valid,percent,84.26971491344055
+natural_q1,5,overall,Override,next_missed_revision,percent,4.6412093660436655
+natural_q1,5,overall,Override,reference_probe_used,percent,61.34185303514377
+natural_q1,5,overall,Override,utility,utility_units,1.6233216154600778
+natural_q1,5,B,D2 minus D0-omit,completed_tasks,expected_completed_tasks,-0.0037130892487852642
+natural_q1,5,B,D2 minus D0-omit,cost,action_units,-0.0008956214689969025
+natural_q1,5,B,D2 minus D0-omit,current_audit,percentage_points,-0.13758864176079053
+natural_q1,5,B,D2 minus D0-omit,current_completed,percentage_points,-0.43537870287326713
+natural_q1,5,B,D2 minus D0-omit,current_correct_revision,percentage_points,0.8264466964501911
+natural_q1,5,B,D2 minus D0-omit,current_cost,action_units,0.0336159244955673
+natural_q1,5,B,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+natural_q1,5,B,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+natural_q1,5,B,D2 minus D0-omit,current_missed_revision,percentage_points,-0.8264466964501911
+natural_q1,5,B,D2 minus D0-omit,next_audit,percentage_points,-1.3408800346052054
+natural_q1,5,B,D2 minus D0-omit,next_completed,percentage_points,0.06406977799474073
+natural_q1,5,B,D2 minus D0-omit,next_correct_revision,percentage_points,-0.6750609706224643
+natural_q1,5,B,D2 minus D0-omit,next_cost,action_units,-0.034511545964564204
+natural_q1,5,B,D2 minus D0-omit,next_false_revision,percentage_points,-0.059081228946913415
+natural_q1,5,B,D2 minus D0-omit,next_initial_stale,percentage_points,-0.6942152250181606
+natural_q1,5,B,D2 minus D0-omit,next_memory_valid,percentage_points,0.6942152250181606
+natural_q1,5,B,D2 minus D0-omit,next_missed_revision,percentage_points,-0.019154254395696308
+natural_q1,5,B,D2 minus D0-omit,reference_probe_used,percentage_points,68.7036748190578
+natural_q1,5,B,D2 minus D0-omit,utility,utility_units,-0.0035161518189622196
+natural_q1,5,overall,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0034792916750792614
+natural_q1,5,overall,D2 minus D0-omit,cost,action_units,-0.0787236549662415
+natural_q1,5,overall,D2 minus D0-omit,current_audit,percentage_points,-7.413628377414929
+natural_q1,5,overall,D2 minus D0-omit,current_completed,percentage_points,0.18550879595730274
+natural_q1,5,overall,D2 minus D0-omit,current_correct_revision,percentage_points,0.07367344632786758
+natural_q1,5,overall,D2 minus D0-omit,current_cost,action_units,-0.05084323107656472
+natural_q1,5,overall,D2 minus D0-omit,current_false_revision,percentage_points,-0.3719148558949423
+natural_q1,5,overall,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+natural_q1,5,overall,D2 minus D0-omit,current_missed_revision,percentage_points,-0.07367344632786758
+natural_q1,5,overall,D2 minus D0-omit,next_audit,percentage_points,-1.7828362658023127
+natural_q1,5,overall,D2 minus D0-omit,next_completed,percentage_points,0.1624203715506234
+natural_q1,5,overall,D2 minus D0-omit,next_correct_revision,percentage_points,-0.6316953472425269
+natural_q1,5,overall,D2 minus D0-omit,next_cost,action_units,-0.027880423889676768
+natural_q1,5,overall,D2 minus D0-omit,next_false_revision,percentage_points,-0.10809525466439493
+natural_q1,5,overall,D2 minus D0-omit,next_initial_stale,percentage_points,-0.3742941738671603
+natural_q1,5,overall,D2 minus D0-omit,next_memory_valid,percentage_points,0.3742941738671603
+natural_q1,5,overall,D2 minus D0-omit,next_missed_revision,percentage_points,0.2574011733753665
+natural_q1,5,overall,D2 minus D0-omit,reference_probe_used,percentage_points,61.34185303514377
+natural_q1,5,overall,D2 minus D0-omit,utility,utility_units,0.005079325376943719
+natural_q1,5,B,Override minus D2,completed_tasks,expected_completed_tasks,0.007984491236658592
+natural_q1,5,B,Override minus D2,cost,action_units,0.01107536122863399
+natural_q1,5,B,Override minus D2,current_audit,percentage_points,0.0
+natural_q1,5,B,Override minus D2,current_completed,percentage_points,0.0
+natural_q1,5,B,Override minus D2,current_correct_revision,percentage_points,0.0
+natural_q1,5,B,Override minus D2,current_cost,action_units,0.0
+natural_q1,5,B,Override minus D2,current_false_revision,percentage_points,0.0
+natural_q1,5,B,Override minus D2,current_initial_stale,percentage_points,0.0
+natural_q1,5,B,Override minus D2,current_missed_revision,percentage_points,0.0
+natural_q1,5,B,Override minus D2,next_audit,percentage_points,2.211866522879395
+natural_q1,5,B,Override minus D2,next_completed,percentage_points,0.7984491236658592
+natural_q1,5,B,Override minus D2,next_correct_revision,percentage_points,1.94183492310674
+natural_q1,5,B,Override minus D2,next_cost,action_units,0.01107536122863399
+natural_q1,5,B,Override minus D2,next_false_revision,percentage_points,0.005353304466306082
+natural_q1,5,B,Override minus D2,next_initial_stale,percentage_points,0.0
+natural_q1,5,B,Override minus D2,next_memory_valid,percentage_points,0.0
+natural_q1,5,B,Override minus D2,next_missed_revision,percentage_points,-1.94183492310674
+natural_q1,5,B,Override minus D2,reference_probe_used,percentage_points,0.0
+natural_q1,5,B,Override minus D2,utility,utility_units,0.007966646888437573
+natural_q1,5,overall,Override minus D2,completed_tasks,expected_completed_tasks,-0.006770366315131343
+natural_q1,5,overall,Override minus D2,cost,action_units,0.12181072242647763
+natural_q1,5,overall,Override minus D2,current_audit,percentage_points,0.0
+natural_q1,5,overall,Override minus D2,current_completed,percentage_points,0.0
+natural_q1,5,overall,Override minus D2,current_correct_revision,percentage_points,0.0
+natural_q1,5,overall,Override minus D2,current_cost,action_units,0.0
+natural_q1,5,overall,Override minus D2,current_false_revision,percentage_points,0.0
+natural_q1,5,overall,Override minus D2,current_initial_stale,percentage_points,0.0
+natural_q1,5,overall,Override minus D2,current_missed_revision,percentage_points,0.0
+natural_q1,5,overall,Override minus D2,next_audit,percentage_points,10.321177098929617
+natural_q1,5,overall,Override minus D2,next_completed,percentage_points,-0.6770366315131343
+natural_q1,5,overall,Override minus D2,next_correct_revision,percentage_points,2.600903020409044
+natural_q1,5,overall,Override minus D2,next_cost,action_units,0.12181072242647763
+natural_q1,5,overall,Override minus D2,next_false_revision,percentage_points,0.7397863394358466
+natural_q1,5,overall,Override minus D2,next_initial_stale,percentage_points,0.0
+natural_q1,5,overall,Override minus D2,next_memory_valid,percentage_points,0.0
+natural_q1,5,overall,Override minus D2,next_missed_revision,percentage_points,-2.600903020409044
+natural_q1,5,overall,Override minus D2,reference_probe_used,percentage_points,0.0
+natural_q1,5,overall,Override minus D2,utility,utility_units,-0.009236320779917498
+natural_q1,6,B,D0-omit,completed_tasks,expected_completed_tasks,1.721538365400527
+natural_q1,6,B,D0-omit,cost,action_units,7.64689217551501
+natural_q1,6,B,D0-omit,current_audit,percent,90.98368842721366
+natural_q1,6,B,D0-omit,current_completed,percent,87.81283957327013
+natural_q1,6,B,D0-omit,current_correct_revision,percent,79.71992927676628
+natural_q1,6,B,D0-omit,current_cost,action_units,5.06886865464349
+natural_q1,6,B,D0-omit,current_false_revision,percent,0.0
+natural_q1,6,B,D0-omit,current_initial_stale,percent,100.0
+natural_q1,6,B,D0-omit,current_missed_revision,percent,20.280070723233738
+natural_q1,6,B,D0-omit,next_audit,percent,31.50012010496017
+natural_q1,6,B,D0-omit,next_completed,percent,84.34099696678258
+natural_q1,6,B,D0-omit,next_correct_revision,percent,15.657518285932683
+natural_q1,6,B,D0-omit,next_cost,action_units,2.578023520871521
+natural_q1,6,B,D0-omit,next_false_revision,percent,1.4102877565034966
+natural_q1,6,B,D0-omit,next_initial_stale,percent,25.035259407516335
+natural_q1,6,B,D0-omit,next_memory_valid,percent,74.96474059248366
+natural_q1,6,B,D0-omit,next_missed_revision,percent,9.377741121583655
+natural_q1,6,B,D0-omit,reference_probe_used,percent,0.0
+natural_q1,6,B,D0-omit,utility,utility_units,1.716837406212182
+natural_q1,6,B,D2,completed_tasks,expected_completed_tasks,1.715522142803331
+natural_q1,6,B,D2,cost,action_units,7.685026632824987
+natural_q1,6,B,D2,current_audit,percent,89.87660547405522
+natural_q1,6,B,D2,current_completed,percent,87.07722971728093
+natural_q1,6,B,D2,current_correct_revision,percent,79.7790859439738
+natural_q1,6,B,D2,current_cost,action_units,5.098789268749722
+natural_q1,6,B,D2,current_false_revision,percent,0.0
+natural_q1,6,B,D2,current_initial_stale,percent,100.0
+natural_q1,6,B,D2,current_missed_revision,percent,20.220914056026203
+natural_q1,6,B,D2,next_audit,percent,31.95806759897667
+natural_q1,6,B,D2,next_completed,percent,84.47498456305215
+natural_q1,6,B,D2,next_correct_revision,percent,16.036116446376678
+natural_q1,6,B,D2,next_cost,action_units,2.586237364075265
+natural_q1,6,B,D2,next_false_revision,percent,1.4140160436335918
+natural_q1,6,B,D2,next_initial_stale,percent,24.98556780706201
+natural_q1,6,B,D2,next_memory_valid,percent,75.014432192938
+natural_q1,6,B,D2,next_missed_revision,percent,8.949451360685332
+natural_q1,6,B,D2,reference_probe_used,percent,38.91263093135597
+natural_q1,6,B,D2,utility,utility_units,1.7108087559912188
+natural_q1,6,B,Override,completed_tasks,expected_completed_tasks,1.72002078212927
+natural_q1,6,B,Override,cost,action_units,7.691451205433435
+natural_q1,6,B,Override,current_audit,percent,89.87660547405522
+natural_q1,6,B,Override,current_completed,percent,87.07722971728093
+natural_q1,6,B,Override,current_correct_revision,percent,79.7790859439738
+natural_q1,6,B,Override,current_cost,action_units,5.098789268749722
+natural_q1,6,B,Override,current_false_revision,percent,0.0
+natural_q1,6,B,Override,current_initial_stale,percent,100.0
+natural_q1,6,B,Override,current_missed_revision,percent,20.220914056026203
+natural_q1,6,B,Override,next_audit,percent,33.26391026892733
+natural_q1,6,B,Override,next_completed,percent,84.92484849564606
+natural_q1,6,B,Override,next_correct_revision,percent,17.179907961783695
+natural_q1,6,B,Override,next_cost,action_units,2.5926619366837143
+natural_q1,6,B,Override,next_false_revision,percent,1.417438452551438
+natural_q1,6,B,Override,next_initial_stale,percent,24.98556780706201
+natural_q1,6,B,Override,next_memory_valid,percent,75.014432192938
+natural_q1,6,B,Override,next_missed_revision,percent,7.8056598452783135
+natural_q1,6,B,Override,reference_probe_used,percent,38.91263093135597
+natural_q1,6,B,Override,utility,utility_units,1.7152959872874318
+natural_q1,6,overall,D0-omit,completed_tasks,expected_completed_tasks,1.7071279662841077
+natural_q1,6,overall,D0-omit,cost,action_units,6.1599790196444495
+natural_q1,6,overall,D0-omit,current_audit,percent,50.408125671104884
+natural_q1,6,overall,D0-omit,current_completed,percent,82.61699248236734
+natural_q1,6,overall,D0-omit,current_correct_revision,percent,22.160456762965133
+natural_q1,6,overall,D0-omit,current_cost,action_units,4.045752742205544
+natural_q1,6,overall,D0-omit,current_false_revision,percent,1.8038451376321694
+natural_q1,6,overall,D0-omit,current_initial_stale,percent,28.179995559813243
+natural_q1,6,overall,D0-omit,current_missed_revision,percent,6.019538796848106
+natural_q1,6,overall,D0-omit,next_audit,percent,17.929300342575896
+natural_q1,6,overall,D0-omit,next_completed,percent,88.09580414604345
+natural_q1,6,overall,D0-omit,next_correct_revision,percent,7.386725565429981
+natural_q1,6,overall,D0-omit,next_cost,action_units,2.1142262774389056
+natural_q1,6,overall,D0-omit,next_false_revision,percent,0.9721827492098138
+natural_q1,6,overall,D0-omit,next_initial_stale,percent,14.57164250496343
+natural_q1,6,overall,D0-omit,next_memory_valid,percent,85.42835749503656
+natural_q1,6,overall,D0-omit,next_missed_revision,percent,7.18491693953345
+natural_q1,6,overall,D0-omit,reference_probe_used,percent,0.0
+natural_q1,6,overall,D0-omit,utility,utility_units,1.6978745399946344
+natural_q1,6,overall,D2,completed_tasks,expected_completed_tasks,1.7101190543561866
+natural_q1,6,overall,D2,cost,action_units,6.096946377553544
+natural_q1,6,overall,D2,current_audit,percent,42.26243617392788
+natural_q1,6,overall,D2,current_completed,percent,82.83635466404128
+natural_q1,6,overall,D2,current_correct_revision,percent,21.96991010440639
+natural_q1,6,overall,D2,current_cost,action_units,3.990097296502011
+natural_q1,6,overall,D2,current_false_revision,percent,1.4306047463587082
+natural_q1,6,overall,D2,current_initial_stale,percent,28.179995559813243
+natural_q1,6,overall,D2,current_missed_revision,percent,6.210085455406846
+natural_q1,6,overall,D2,next_audit,percent,17.39139429591696
+natural_q1,6,overall,D2,next_completed,percent,88.17555077157738
+natural_q1,6,overall,D2,next_correct_revision,percent,7.217616900893413
+natural_q1,6,overall,D2,next_cost,action_units,2.106849081051534
+natural_q1,6,overall,D2,next_false_revision,percent,0.9371819961590947
+natural_q1,6,overall,D2,next_initial_stale,percent,14.418179769483064
+natural_q1,6,overall,D2,next_memory_valid,percent,85.58182023051694
+natural_q1,6,overall,D2,next_missed_revision,percent,7.200562868589652
+natural_q1,6,overall,D2,reference_probe_used,percent,38.977635782747605
+natural_q1,6,overall,D2,utility,utility_units,1.7022264318811275
+natural_q1,6,overall,Override,completed_tasks,expected_completed_tasks,1.7036525467195245
+natural_q1,6,overall,Override,cost,action_units,6.180190211902839
+natural_q1,6,overall,Override,current_audit,percent,42.26243617392788
+natural_q1,6,overall,Override,current_completed,percent,82.83635466404128
+natural_q1,6,overall,Override,current_correct_revision,percent,21.96991010440639
+natural_q1,6,overall,Override,current_cost,action_units,3.990097296502011
+natural_q1,6,overall,Override,current_false_revision,percent,1.4306047463587082
+natural_q1,6,overall,Override,current_initial_stale,percent,28.179995559813243
+natural_q1,6,overall,Override,current_missed_revision,percent,6.210085455406846
+natural_q1,6,overall,Override,next_audit,percent,24.511626336419305
+natural_q1,6,overall,Override,next_completed,percent,87.52890000791116
+natural_q1,6,overall,Override,next_correct_revision,percent,8.866058485011267
+natural_q1,6,overall,Override,next_cost,action_units,2.190092915400828
+natural_q1,6,overall,Override,next_false_revision,percent,1.462702878229013
+natural_q1,6,overall,Override,next_initial_stale,percent,14.418179769483064
+natural_q1,6,overall,Override,next_memory_valid,percent,85.58182023051694
+natural_q1,6,overall,Override,next_missed_revision,percent,5.552121284471799
+natural_q1,6,overall,Override,reference_probe_used,percent,38.977635782747605
+natural_q1,6,overall,Override,utility,utility_units,1.6940081879708988
+natural_q1,6,B,D2 minus D0-omit,completed_tasks,expected_completed_tasks,-0.006016222597196088
+natural_q1,6,B,D2 minus D0-omit,cost,action_units,0.03813445730997564
+natural_q1,6,B,D2 minus D0-omit,current_audit,percentage_points,-1.10708295315844
+natural_q1,6,B,D2 minus D0-omit,current_completed,percentage_points,-0.7356098559891776
+natural_q1,6,B,D2 minus D0-omit,current_correct_revision,percentage_points,0.059156667207536776
+natural_q1,6,B,D2 minus D0-omit,current_cost,action_units,0.029920614106231525
+natural_q1,6,B,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+natural_q1,6,B,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+natural_q1,6,B,D2 minus D0-omit,current_missed_revision,percentage_points,-0.059156667207536776
+natural_q1,6,B,D2 minus D0-omit,next_audit,percentage_points,0.45794749401649804
+natural_q1,6,B,D2 minus D0-omit,next_completed,percentage_points,0.1339875962695688
+natural_q1,6,B,D2 minus D0-omit,next_correct_revision,percentage_points,0.3785981604439943
+natural_q1,6,B,D2 minus D0-omit,next_cost,action_units,0.008213843203744116
+natural_q1,6,B,D2 minus D0-omit,next_false_revision,percentage_points,0.0037282871300948865
+natural_q1,6,B,D2 minus D0-omit,next_initial_stale,percentage_points,-0.04969160045433091
+natural_q1,6,B,D2 minus D0-omit,next_memory_valid,percentage_points,0.04969160045433091
+natural_q1,6,B,D2 minus D0-omit,next_missed_revision,percentage_points,-0.42828976089832516
+natural_q1,6,B,D2 minus D0-omit,reference_probe_used,percentage_points,38.91263093135597
+natural_q1,6,B,D2 minus D0-omit,utility,utility_units,-0.00602865022096307
+natural_q1,6,overall,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0029910880720788384
+natural_q1,6,overall,D2 minus D0-omit,cost,action_units,-0.06303264209090509
+natural_q1,6,overall,D2 minus D0-omit,current_audit,percentage_points,-8.145689497177017
+natural_q1,6,overall,D2 minus D0-omit,current_completed,percentage_points,0.2193621816739482
+natural_q1,6,overall,D2 minus D0-omit,current_correct_revision,percentage_points,-0.1905466585587402
+natural_q1,6,overall,D2 minus D0-omit,current_cost,action_units,-0.055655445703533306
+natural_q1,6,overall,D2 minus D0-omit,current_false_revision,percentage_points,-0.3732403912734609
+natural_q1,6,overall,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+natural_q1,6,overall,D2 minus D0-omit,current_missed_revision,percentage_points,0.1905466585587402
+natural_q1,6,overall,D2 minus D0-omit,next_audit,percentage_points,-0.5379060466589339
+natural_q1,6,overall,D2 minus D0-omit,next_completed,percentage_points,0.07974662553393566
+natural_q1,6,overall,D2 minus D0-omit,next_correct_revision,percentage_points,-0.16910866453656978
+natural_q1,6,overall,D2 minus D0-omit,next_cost,action_units,-0.007377196387371788
+natural_q1,6,overall,D2 minus D0-omit,next_false_revision,percentage_points,-0.03500075305071898
+natural_q1,6,overall,D2 minus D0-omit,next_initial_stale,percentage_points,-0.1534627354803654
+natural_q1,6,overall,D2 minus D0-omit,next_memory_valid,percentage_points,0.1534627354803654
+natural_q1,6,overall,D2 minus D0-omit,next_missed_revision,percentage_points,0.015645929056204377
+natural_q1,6,overall,D2 minus D0-omit,reference_probe_used,percentage_points,38.977635782747605
+natural_q1,6,overall,D2 minus D0-omit,utility,utility_units,0.004351891886492772
+natural_q1,6,B,Override minus D2,completed_tasks,expected_completed_tasks,0.004498639325939057
+natural_q1,6,B,Override minus D2,cost,action_units,0.00642457260844903
+natural_q1,6,B,Override minus D2,current_audit,percentage_points,0.0
+natural_q1,6,B,Override minus D2,current_completed,percentage_points,0.0
+natural_q1,6,B,Override minus D2,current_correct_revision,percentage_points,0.0
+natural_q1,6,B,Override minus D2,current_cost,action_units,0.0
+natural_q1,6,B,Override minus D2,current_false_revision,percentage_points,0.0
+natural_q1,6,B,Override minus D2,current_initial_stale,percentage_points,0.0
+natural_q1,6,B,Override minus D2,current_missed_revision,percentage_points,0.0
+natural_q1,6,B,Override minus D2,next_audit,percentage_points,1.3058426699506618
+natural_q1,6,B,Override minus D2,next_completed,percentage_points,0.44986393259390567
+natural_q1,6,B,Override minus D2,next_correct_revision,percentage_points,1.1437915154070168
+natural_q1,6,B,Override minus D2,next_cost,action_units,0.00642457260844903
+natural_q1,6,B,Override minus D2,next_false_revision,percentage_points,0.0034224089178464096
+natural_q1,6,B,Override minus D2,next_initial_stale,percentage_points,0.0
+natural_q1,6,B,Override minus D2,next_memory_valid,percentage_points,0.0
+natural_q1,6,B,Override minus D2,next_missed_revision,percentage_points,-1.1437915154070168
+natural_q1,6,B,Override minus D2,reference_probe_used,percentage_points,0.0
+natural_q1,6,B,Override minus D2,utility,utility_units,0.004487231296212903
+natural_q1,6,overall,Override minus D2,completed_tasks,expected_completed_tasks,-0.006466507636662268
+natural_q1,6,overall,Override minus D2,cost,action_units,0.08324383434929428
+natural_q1,6,overall,Override minus D2,current_audit,percentage_points,0.0
+natural_q1,6,overall,Override minus D2,current_completed,percentage_points,0.0
+natural_q1,6,overall,Override minus D2,current_correct_revision,percentage_points,0.0
+natural_q1,6,overall,Override minus D2,current_cost,action_units,0.0
+natural_q1,6,overall,Override minus D2,current_false_revision,percentage_points,0.0
+natural_q1,6,overall,Override minus D2,current_initial_stale,percentage_points,0.0
+natural_q1,6,overall,Override minus D2,current_missed_revision,percentage_points,0.0
+natural_q1,6,overall,Override minus D2,next_audit,percentage_points,7.120232040502343
+natural_q1,6,overall,Override minus D2,next_completed,percentage_points,-0.6466507636662268
+natural_q1,6,overall,Override minus D2,next_correct_revision,percentage_points,1.648441584117855
+natural_q1,6,overall,Override minus D2,next_cost,action_units,0.08324383434929428
+natural_q1,6,overall,Override minus D2,next_false_revision,percentage_points,0.5255208820699181
+natural_q1,6,overall,Override minus D2,next_initial_stale,percentage_points,0.0
+natural_q1,6,overall,Override minus D2,next_memory_valid,percentage_points,0.0
+natural_q1,6,overall,Override minus D2,next_missed_revision,percentage_points,-1.648441584117855
+natural_q1,6,overall,Override minus D2,reference_probe_used,percentage_points,0.0
+natural_q1,6,overall,Override minus D2,utility,utility_units,-0.008218243910228662
+natural_q1,7,B,D0-omit,completed_tasks,expected_completed_tasks,1.745508979462775
+natural_q1,7,B,D0-omit,cost,action_units,8.144912061393203
+natural_q1,7,B,D0-omit,current_audit,percent,89.89624933652551
+natural_q1,7,B,D0-omit,current_completed,percent,90.17719269694032
+natural_q1,7,B,D0-omit,current_correct_revision,percent,76.55433699836665
+natural_q1,7,B,D0-omit,current_cost,action_units,5.480934837170226
+natural_q1,7,B,D0-omit,current_false_revision,percent,0.0
+natural_q1,7,B,D0-omit,current_initial_stale,percent,100.0
+natural_q1,7,B,D0-omit,current_missed_revision,percent,23.445663001633367
+natural_q1,7,B,D0-omit,next_audit,percent,34.79258035680586
+natural_q1,7,B,D0-omit,next_completed,percent,84.37370524933718
+natural_q1,7,B,D0-omit,next_correct_revision,percent,18.672983935507748
+natural_q1,7,B,D0-omit,next_cost,action_units,2.663977224222978
+natural_q1,7,B,D0-omit,next_false_revision,percent,1.4044820428463913
+natural_q1,7,B,D0-omit,next_initial_stale,percent,27.694356921372027
+natural_q1,7,B,D0-omit,next_memory_valid,percent,72.30564307862798
+natural_q1,7,B,D0-omit,next_missed_revision,percent,9.02137298586428
+natural_q1,7,B,D0-omit,reference_probe_used,percent,0.0
+natural_q1,7,B,D0-omit,utility,utility_units,1.740827372653287
+natural_q1,7,B,D2,completed_tasks,expected_completed_tasks,1.7393216280735813
+natural_q1,7,B,D2,cost,action_units,7.982356518522256
+natural_q1,7,B,D2,current_audit,percent,88.36930753402946
+natural_q1,7,B,D2,current_completed,percent,89.50426760676709
+natural_q1,7,B,D2,current_correct_revision,percent,78.42251779795063
+natural_q1,7,B,D2,current_cost,action_units,5.359231877259283
+natural_q1,7,B,D2,current_false_revision,percent,0.0
+natural_q1,7,B,D2,current_initial_stale,percent,100.0
+natural_q1,7,B,D2,current_missed_revision,percent,21.577482202049385
+natural_q1,7,B,D2,next_audit,percent,32.73102309353676
+natural_q1,7,B,D2,next_completed,percent,84.42789520059102
+natural_q1,7,B,D2,next_correct_revision,percent,16.85517621606542
+natural_q1,7,B,D2,next_cost,action_units,2.6231246412629723
+natural_q1,7,B,D2,next_false_revision,percent,1.4003049520130737
+natural_q1,7,B,D2,next_initial_stale,percent,26.125085049721484
+natural_q1,7,B,D2,next_memory_valid,percent,73.87491495027852
+natural_q1,7,B,D2,next_missed_revision,percent,9.269908833656066
+natural_q1,7,B,D2,reference_probe_used,percent,32.5513892081364
+natural_q1,7,B,D2,utility,utility_units,1.7346539449002043
+natural_q1,7,B,Override,completed_tasks,expected_completed_tasks,1.743312461376286
+natural_q1,7,B,Override,cost,action_units,7.988125325600963
+natural_q1,7,B,Override,current_audit,percent,88.36930753402946
+natural_q1,7,B,Override,current_completed,percent,89.50426760676709
+natural_q1,7,B,Override,current_correct_revision,percent,78.42251779795063
+natural_q1,7,B,Override,current_cost,action_units,5.359231877259283
+natural_q1,7,B,Override,current_false_revision,percent,0.0
+natural_q1,7,B,Override,current_initial_stale,percent,100.0
+natural_q1,7,B,Override,current_missed_revision,percent,21.577482202049385
+natural_q1,7,B,Override,next_audit,percent,33.9121040251668
+natural_q1,7,B,Override,next_completed,percent,84.82697853086152
+natural_q1,7,B,Override,next_correct_revision,percent,17.888765210336764
+natural_q1,7,B,Override,next_cost,action_units,2.6288934483416804
+natural_q1,7,B,Override,next_false_revision,percent,1.4034959116694876
+natural_q1,7,B,Override,next_initial_stale,percent,26.125085049721484
+natural_q1,7,B,Override,next_memory_valid,percent,73.87491495027852
+natural_q1,7,B,Override,next_missed_revision,percent,8.23631983938472
+natural_q1,7,B,Override,reference_probe_used,percent,32.5513892081364
+natural_q1,7,B,Override,utility,utility_units,1.738634141670721
+natural_q1,7,overall,D0-omit,completed_tasks,expected_completed_tasks,1.7498408836531536
+natural_q1,7,overall,D0-omit,cost,action_units,6.324146282454522
+natural_q1,7,overall,D0-omit,current_audit,percent,50.3356055421032
+natural_q1,7,overall,D0-omit,current_completed,percent,86.73669730411535
+natural_q1,7,overall,D0-omit,current_correct_revision,percent,21.88912897482221
+natural_q1,7,overall,D0-omit,current_cost,action_units,4.174835767166457
+natural_q1,7,overall,D0-omit,current_false_revision,percent,1.4656176323999128
+natural_q1,7,overall,D0-omit,current_initial_stale,percent,28.179995559813243
+natural_q1,7,overall,D0-omit,current_missed_revision,percent,6.290866584991036
+natural_q1,7,overall,D0-omit,next_audit,percent,20.21908982060203
+natural_q1,7,overall,D0-omit,next_completed,percent,88.24739106120003
+natural_q1,7,overall,D0-omit,next_correct_revision,percent,8.07082173759152
+natural_q1,7,overall,D0-omit,next_cost,action_units,2.149310515288064
+natural_q1,7,overall,D0-omit,next_false_revision,percent,1.1251510112167005
+natural_q1,7,overall,D0-omit,next_initial_stale,percent,14.515446742608399
+natural_q1,7,overall,D0-omit,next_memory_valid,percent,85.4845532573916
+natural_q1,7,overall,D0-omit,next_missed_revision,percent,6.444625005016875
+natural_q1,7,overall,D0-omit,reference_probe_used,percent,0.0
+natural_q1,7,overall,D0-omit,utility,utility_units,1.7412049881744316
+natural_q1,7,overall,D2,completed_tasks,expected_completed_tasks,1.751864354438151
+natural_q1,7,overall,D2,cost,action_units,6.208554095242247
+natural_q1,7,overall,D2,current_audit,percent,41.144858738100694
+natural_q1,7,overall,D2,current_completed,percent,86.88209080151317
+natural_q1,7,overall,D2,current_correct_revision,percent,22.105080034609024
+natural_q1,7,overall,D2,current_cost,action_units,4.075613483343505
+natural_q1,7,overall,D2,current_false_revision,percent,1.3038281216423653
+natural_q1,7,overall,D2,current_initial_stale,percent,28.179995559813243
+natural_q1,7,overall,D2,current_missed_revision,percent,6.074915525204221
+natural_q1,7,overall,D2,next_audit,percent,19.049136586111974
+natural_q1,7,overall,D2,next_completed,percent,88.30434464230194
+natural_q1,7,overall,D2,next_correct_revision,percent,7.482171306860516
+natural_q1,7,overall,D2,next_cost,action_units,2.132940611898742
+natural_q1,7,overall,D2,next_false_revision,percent,1.0735612911822512
+natural_q1,7,overall,D2,next_initial_stale,percent,14.198144663351133
+natural_q1,7,overall,D2,next_memory_valid,percent,85.80185533664886
+natural_q1,7,overall,D2,next_missed_revision,percent,6.7159733564906166
+natural_q1,7,overall,D2,reference_probe_used,percent,31.948881789137378
+natural_q1,7,overall,D2,utility,utility_units,1.743939723062069
+natural_q1,7,overall,Override,completed_tasks,expected_completed_tasks,1.7459274033703842
+natural_q1,7,overall,Override,cost,action_units,6.279366863826062
+natural_q1,7,overall,Override,current_audit,percent,41.144858738100694
+natural_q1,7,overall,Override,current_completed,percent,86.88209080151317
+natural_q1,7,overall,Override,current_correct_revision,percent,22.105080034609024
+natural_q1,7,overall,Override,current_cost,action_units,4.075613483343505
+natural_q1,7,overall,Override,current_false_revision,percent,1.3038281216423653
+natural_q1,7,overall,Override,current_initial_stale,percent,28.179995559813243
+natural_q1,7,overall,Override,current_missed_revision,percent,6.074915525204221
+natural_q1,7,overall,Override,next_audit,percent,25.141759065143138
+natural_q1,7,overall,Override,next_completed,percent,87.71064953552525
+natural_q1,7,overall,Override,next_correct_revision,percent,8.868290191126665
+natural_q1,7,overall,Override,next_cost,action_units,2.203753380482557
+natural_q1,7,overall,Override,next_false_revision,percent,1.525468183755241
+natural_q1,7,overall,Override,next_initial_stale,percent,14.198144663351133
+natural_q1,7,overall,Override,next_memory_valid,percent,85.80185533664886
+natural_q1,7,overall,Override,next_missed_revision,percent,5.3298544722244685
+natural_q1,7,overall,Override,reference_probe_used,percent,31.948881789137378
+natural_q1,7,overall,Override,utility,utility_units,1.7364964156857254
+natural_q1,7,B,D2 minus D0-omit,completed_tasks,expected_completed_tasks,-0.006187351389193732
+natural_q1,7,B,D2 minus D0-omit,cost,action_units,-0.1625555428709478
+natural_q1,7,B,D2 minus D0-omit,current_audit,percentage_points,-1.5269418024960522
+natural_q1,7,B,D2 minus D0-omit,current_completed,percentage_points,-0.6729250901732393
+natural_q1,7,B,D2 minus D0-omit,current_correct_revision,percentage_points,1.8681807995839814
+natural_q1,7,B,D2 minus D0-omit,current_cost,action_units,-0.12170295991094215
+natural_q1,7,B,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+natural_q1,7,B,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+natural_q1,7,B,D2 minus D0-omit,current_missed_revision,percentage_points,-1.8681807995839814
+natural_q1,7,B,D2 minus D0-omit,next_audit,percentage_points,-2.0615572632690977
+natural_q1,7,B,D2 minus D0-omit,next_completed,percentage_points,0.05418995125386616
+natural_q1,7,B,D2 minus D0-omit,next_correct_revision,percentage_points,-1.8178077194423299
+natural_q1,7,B,D2 minus D0-omit,next_cost,action_units,-0.04085258296000567
+natural_q1,7,B,D2 minus D0-omit,next_false_revision,percentage_points,-0.004177090833317556
+natural_q1,7,B,D2 minus D0-omit,next_initial_stale,percentage_points,-1.5692718716505443
+natural_q1,7,B,D2 minus D0-omit,next_memory_valid,percentage_points,1.5692718716505443
+natural_q1,7,B,D2 minus D0-omit,next_missed_revision,percentage_points,0.24853584779178559
+natural_q1,7,B,D2 minus D0-omit,reference_probe_used,percentage_points,32.5513892081364
+natural_q1,7,B,D2 minus D0-omit,utility,utility_units,-0.006173427753082674
+natural_q1,7,overall,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0020234707849971444
+natural_q1,7,overall,D2 minus D0-omit,cost,action_units,-0.11559218721227435
+natural_q1,7,overall,D2 minus D0-omit,current_audit,percentage_points,-9.1907468040025
+natural_q1,7,overall,D2 minus D0-omit,current_completed,percentage_points,0.1453934973978197
+natural_q1,7,overall,D2 minus D0-omit,current_correct_revision,percentage_points,0.21595105978681559
+natural_q1,7,overall,D2 minus D0-omit,current_cost,action_units,-0.0992222838229529
+natural_q1,7,overall,D2 minus D0-omit,current_false_revision,percentage_points,-0.1617895107575474
+natural_q1,7,overall,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+natural_q1,7,overall,D2 minus D0-omit,current_missed_revision,percentage_points,-0.21595105978681559
+natural_q1,7,overall,D2 minus D0-omit,next_audit,percentage_points,-1.1699532344900545
+natural_q1,7,overall,D2 minus D0-omit,next_completed,percentage_points,0.05695358110189471
+natural_q1,7,overall,D2 minus D0-omit,next_correct_revision,percentage_points,-0.5886504307310055
+natural_q1,7,overall,D2 minus D0-omit,next_cost,action_units,-0.016369903389321455
+natural_q1,7,overall,D2 minus D0-omit,next_false_revision,percentage_points,-0.05158972003444929
+natural_q1,7,overall,D2 minus D0-omit,next_initial_stale,percentage_points,-0.31730207925726495
+natural_q1,7,overall,D2 minus D0-omit,next_memory_valid,percentage_points,0.31730207925726495
+natural_q1,7,overall,D2 minus D0-omit,next_missed_revision,percentage_points,0.27134835147374053
+natural_q1,7,overall,D2 minus D0-omit,reference_probe_used,percentage_points,31.948881789137378
+natural_q1,7,overall,D2 minus D0-omit,utility,utility_units,0.0027347348876371334
+natural_q1,7,B,Override minus D2,completed_tasks,expected_completed_tasks,0.003990833302704877
+natural_q1,7,B,Override minus D2,cost,action_units,0.005768807078708239
+natural_q1,7,B,Override minus D2,current_audit,percentage_points,0.0
+natural_q1,7,B,Override minus D2,current_completed,percentage_points,0.0
+natural_q1,7,B,Override minus D2,current_correct_revision,percentage_points,0.0
+natural_q1,7,B,Override minus D2,current_cost,action_units,0.0
+natural_q1,7,B,Override minus D2,current_false_revision,percentage_points,0.0
+natural_q1,7,B,Override minus D2,current_initial_stale,percentage_points,0.0
+natural_q1,7,B,Override minus D2,current_missed_revision,percentage_points,0.0
+natural_q1,7,B,Override minus D2,next_audit,percentage_points,1.1810809316300337
+natural_q1,7,B,Override minus D2,next_completed,percentage_points,0.3990833302704877
+natural_q1,7,B,Override minus D2,next_correct_revision,percentage_points,1.0335889942713448
+natural_q1,7,B,Override minus D2,next_cost,action_units,0.005768807078708239
+natural_q1,7,B,Override minus D2,next_false_revision,percentage_points,0.0031909596564138353
+natural_q1,7,B,Override minus D2,next_initial_stale,percentage_points,0.0
+natural_q1,7,B,Override minus D2,next_memory_valid,percentage_points,0.0
+natural_q1,7,B,Override minus D2,next_missed_revision,percentage_points,-1.0335889942713448
+natural_q1,7,B,Override minus D2,reference_probe_used,percentage_points,0.0
+natural_q1,7,B,Override minus D2,utility,utility_units,0.00398019677051683
+natural_q1,7,overall,Override minus D2,completed_tasks,expected_completed_tasks,-0.005936951067766827
+natural_q1,7,overall,Override minus D2,cost,action_units,0.0708127685838147
+natural_q1,7,overall,Override minus D2,current_audit,percentage_points,0.0
+natural_q1,7,overall,Override minus D2,current_completed,percentage_points,0.0
+natural_q1,7,overall,Override minus D2,current_correct_revision,percentage_points,0.0
+natural_q1,7,overall,Override minus D2,current_cost,action_units,0.0
+natural_q1,7,overall,Override minus D2,current_false_revision,percentage_points,0.0
+natural_q1,7,overall,Override minus D2,current_initial_stale,percentage_points,0.0
+natural_q1,7,overall,Override minus D2,current_missed_revision,percentage_points,0.0
+natural_q1,7,overall,Override minus D2,next_audit,percentage_points,6.092622479031165
+natural_q1,7,overall,Override minus D2,next_completed,percentage_points,-0.5936951067766827
+natural_q1,7,overall,Override minus D2,next_correct_revision,percentage_points,1.3861188842661478
+natural_q1,7,overall,Override minus D2,next_cost,action_units,0.0708127685838147
+natural_q1,7,overall,Override minus D2,next_false_revision,percentage_points,0.45190689257299
+natural_q1,7,overall,Override minus D2,next_initial_stale,percentage_points,0.0
+natural_q1,7,overall,Override minus D2,next_memory_valid,percentage_points,0.0
+natural_q1,7,overall,Override minus D2,next_missed_revision,percentage_points,-1.3861188842661478
+natural_q1,7,overall,Override minus D2,reference_probe_used,percentage_points,0.0
+natural_q1,7,overall,Override minus D2,utility,utility_units,-0.0074433073763434604
+fixed_10_cap_5,3,B,D0-omit,completed_tasks,expected_completed_tasks,1.0186619854170986
+fixed_10_cap_5,3,B,D0-omit,cost,action_units,6.978674269001934
+fixed_10_cap_5,3,B,D0-omit,current_audit,percent,0.0
+fixed_10_cap_5,3,B,D0-omit,current_completed,percent,27.10000000000001
+fixed_10_cap_5,3,B,D0-omit,current_correct_revision,percent,0.0
+fixed_10_cap_5,3,B,D0-omit,current_cost,action_units,2.7100000000000004
+fixed_10_cap_5,3,B,D0-omit,current_false_revision,percent,0.0
+fixed_10_cap_5,3,B,D0-omit,current_initial_stale,percent,100.0
+fixed_10_cap_5,3,B,D0-omit,current_missed_revision,percent,100.0
+fixed_10_cap_5,3,B,D0-omit,next_audit,percent,86.15874212420968
+fixed_10_cap_5,3,B,D0-omit,next_completed,percent,74.76619854170984
+fixed_10_cap_5,3,B,D0-omit,next_correct_revision,percent,72.61466779315555
+fixed_10_cap_5,3,B,D0-omit,next_cost,action_units,4.2686742690019335
+fixed_10_cap_5,3,B,D0-omit,next_false_revision,percent,0.54757779095924
+fixed_10_cap_5,3,B,D0-omit,next_initial_stale,percent,92.00000000000001
+fixed_10_cap_5,3,B,D0-omit,next_memory_valid,percent,8.0
+fixed_10_cap_5,3,B,D0-omit,next_missed_revision,percent,19.385332206844456
+fixed_10_cap_5,3,B,D0-omit,reference_probe_used,percent,0.0
+fixed_10_cap_5,3,B,D0-omit,utility,utility_units,1.016836726113901
+fixed_10_cap_5,3,B,D2,completed_tasks,expected_completed_tasks,1.0186619854170986
+fixed_10_cap_5,3,B,D2,cost,action_units,6.978674269001934
+fixed_10_cap_5,3,B,D2,current_audit,percent,0.0
+fixed_10_cap_5,3,B,D2,current_completed,percent,27.10000000000001
+fixed_10_cap_5,3,B,D2,current_correct_revision,percent,0.0
+fixed_10_cap_5,3,B,D2,current_cost,action_units,2.7100000000000004
+fixed_10_cap_5,3,B,D2,current_false_revision,percent,0.0
+fixed_10_cap_5,3,B,D2,current_initial_stale,percent,100.0
+fixed_10_cap_5,3,B,D2,current_missed_revision,percent,100.0
+fixed_10_cap_5,3,B,D2,next_audit,percent,86.15874212420968
+fixed_10_cap_5,3,B,D2,next_completed,percent,74.76619854170984
+fixed_10_cap_5,3,B,D2,next_correct_revision,percent,72.61466779315555
+fixed_10_cap_5,3,B,D2,next_cost,action_units,4.2686742690019335
+fixed_10_cap_5,3,B,D2,next_false_revision,percent,0.54757779095924
+fixed_10_cap_5,3,B,D2,next_initial_stale,percent,92.00000000000001
+fixed_10_cap_5,3,B,D2,next_memory_valid,percent,8.0
+fixed_10_cap_5,3,B,D2,next_missed_revision,percent,19.385332206844456
+fixed_10_cap_5,3,B,D2,reference_probe_used,percent,0.0
+fixed_10_cap_5,3,B,D2,utility,utility_units,1.016836726113901
+fixed_10_cap_5,3,B,Override,completed_tasks,expected_completed_tasks,1.0186619854170986
+fixed_10_cap_5,3,B,Override,cost,action_units,6.978674269001934
+fixed_10_cap_5,3,B,Override,current_audit,percent,0.0
+fixed_10_cap_5,3,B,Override,current_completed,percent,27.10000000000001
+fixed_10_cap_5,3,B,Override,current_correct_revision,percent,0.0
+fixed_10_cap_5,3,B,Override,current_cost,action_units,2.7100000000000004
+fixed_10_cap_5,3,B,Override,current_false_revision,percent,0.0
+fixed_10_cap_5,3,B,Override,current_initial_stale,percent,100.0
+fixed_10_cap_5,3,B,Override,current_missed_revision,percent,100.0
+fixed_10_cap_5,3,B,Override,next_audit,percent,86.15874212420968
+fixed_10_cap_5,3,B,Override,next_completed,percent,74.76619854170984
+fixed_10_cap_5,3,B,Override,next_correct_revision,percent,72.61466779315555
+fixed_10_cap_5,3,B,Override,next_cost,action_units,4.2686742690019335
+fixed_10_cap_5,3,B,Override,next_false_revision,percent,0.54757779095924
+fixed_10_cap_5,3,B,Override,next_initial_stale,percent,92.00000000000001
+fixed_10_cap_5,3,B,Override,next_memory_valid,percent,8.0
+fixed_10_cap_5,3,B,Override,next_missed_revision,percent,19.385332206844456
+fixed_10_cap_5,3,B,Override,reference_probe_used,percent,0.0
+fixed_10_cap_5,3,B,Override,utility,utility_units,1.016836726113901
+fixed_10_cap_5,3,overall,D0-omit,completed_tasks,expected_completed_tasks,1.4692707004922116
+fixed_10_cap_5,3,overall,D0-omit,cost,action_units,4.851896437658527
+fixed_10_cap_5,3,overall,D0-omit,current_audit,percent,0.0
+fixed_10_cap_5,3,overall,D0-omit,current_completed,percent,61.8451213262187
+fixed_10_cap_5,3,overall,D0-omit,current_correct_revision,percent,0.0
+fixed_10_cap_5,3,overall,D0-omit,current_cost,action_units,2.0967991948797695
+fixed_10_cap_5,3,overall,D0-omit,current_false_revision,percent,0.0
+fixed_10_cap_5,3,overall,D0-omit,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,3,overall,D0-omit,current_missed_revision,percent,28.179995559813243
+fixed_10_cap_5,3,overall,D0-omit,next_audit,percent,43.55499325304039
+fixed_10_cap_5,3,overall,D0-omit,next_completed,percent,85.08194872300247
+fixed_10_cap_5,3,overall,D0-omit,next_correct_revision,percent,23.318813052906236
+fixed_10_cap_5,3,overall,D0-omit,next_cost,action_units,2.7550972427787577
+fixed_10_cap_5,3,overall,D0-omit,next_false_revision,percent,1.7645200972033461
+fixed_10_cap_5,3,overall,D0-omit,next_initial_stale,percent,31.671196270243122
+fixed_10_cap_5,3,overall,D0-omit,next_memory_valid,percent,68.32880372975688
+fixed_10_cap_5,3,overall,D0-omit,next_missed_revision,percent,8.352383217336888
+fixed_10_cap_5,3,overall,D0-omit,reference_probe_used,percent,0.0
+fixed_10_cap_5,3,overall,D0-omit,utility,utility_units,1.4633889668348672
+fixed_10_cap_5,3,overall,D2,completed_tasks,expected_completed_tasks,1.4692707004922116
+fixed_10_cap_5,3,overall,D2,cost,action_units,4.851896437658527
+fixed_10_cap_5,3,overall,D2,current_audit,percent,0.0
+fixed_10_cap_5,3,overall,D2,current_completed,percent,61.8451213262187
+fixed_10_cap_5,3,overall,D2,current_correct_revision,percent,0.0
+fixed_10_cap_5,3,overall,D2,current_cost,action_units,2.0967991948797695
+fixed_10_cap_5,3,overall,D2,current_false_revision,percent,0.0
+fixed_10_cap_5,3,overall,D2,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,3,overall,D2,current_missed_revision,percent,28.179995559813243
+fixed_10_cap_5,3,overall,D2,next_audit,percent,43.55499325304039
+fixed_10_cap_5,3,overall,D2,next_completed,percent,85.08194872300247
+fixed_10_cap_5,3,overall,D2,next_correct_revision,percent,23.318813052906236
+fixed_10_cap_5,3,overall,D2,next_cost,action_units,2.7550972427787577
+fixed_10_cap_5,3,overall,D2,next_false_revision,percent,1.7645200972033461
+fixed_10_cap_5,3,overall,D2,next_initial_stale,percent,31.671196270243122
+fixed_10_cap_5,3,overall,D2,next_memory_valid,percent,68.32880372975688
+fixed_10_cap_5,3,overall,D2,next_missed_revision,percent,8.352383217336888
+fixed_10_cap_5,3,overall,D2,reference_probe_used,percent,0.0
+fixed_10_cap_5,3,overall,D2,utility,utility_units,1.4633889668348672
+fixed_10_cap_5,3,overall,Override,completed_tasks,expected_completed_tasks,1.4692707004922116
+fixed_10_cap_5,3,overall,Override,cost,action_units,4.851896437658527
+fixed_10_cap_5,3,overall,Override,current_audit,percent,0.0
+fixed_10_cap_5,3,overall,Override,current_completed,percent,61.8451213262187
+fixed_10_cap_5,3,overall,Override,current_correct_revision,percent,0.0
+fixed_10_cap_5,3,overall,Override,current_cost,action_units,2.0967991948797695
+fixed_10_cap_5,3,overall,Override,current_false_revision,percent,0.0
+fixed_10_cap_5,3,overall,Override,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,3,overall,Override,current_missed_revision,percent,28.179995559813243
+fixed_10_cap_5,3,overall,Override,next_audit,percent,43.55499325304039
+fixed_10_cap_5,3,overall,Override,next_completed,percent,85.08194872300247
+fixed_10_cap_5,3,overall,Override,next_correct_revision,percent,23.318813052906236
+fixed_10_cap_5,3,overall,Override,next_cost,action_units,2.7550972427787577
+fixed_10_cap_5,3,overall,Override,next_false_revision,percent,1.7645200972033461
+fixed_10_cap_5,3,overall,Override,next_initial_stale,percent,31.671196270243122
+fixed_10_cap_5,3,overall,Override,next_memory_valid,percent,68.32880372975688
+fixed_10_cap_5,3,overall,Override,next_missed_revision,percent,8.352383217336888
+fixed_10_cap_5,3,overall,Override,reference_probe_used,percent,0.0
+fixed_10_cap_5,3,overall,Override,utility,utility_units,1.4633889668348672
+fixed_10_cap_5,3,B,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,cost,action_units,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,current_audit,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,current_completed,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,current_cost,action_units,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,next_audit,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,next_completed,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,next_correct_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,next_cost,action_units,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,next_false_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,next_missed_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,3,B,D2 minus D0-omit,utility,utility_units,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,cost,action_units,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,current_audit,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,current_completed,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,current_cost,action_units,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,next_audit,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,next_completed,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,next_correct_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,next_cost,action_units,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,next_false_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,next_missed_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,3,overall,D2 minus D0-omit,utility,utility_units,0.0
+fixed_10_cap_5,3,B,Override minus D2,completed_tasks,expected_completed_tasks,0.0
+fixed_10_cap_5,3,B,Override minus D2,cost,action_units,0.0
+fixed_10_cap_5,3,B,Override minus D2,current_audit,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,current_completed,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,current_cost,action_units,0.0
+fixed_10_cap_5,3,B,Override minus D2,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,next_audit,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,next_completed,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,next_correct_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,next_cost,action_units,0.0
+fixed_10_cap_5,3,B,Override minus D2,next_false_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,next_missed_revision,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,3,B,Override minus D2,utility,utility_units,0.0
+fixed_10_cap_5,3,overall,Override minus D2,completed_tasks,expected_completed_tasks,0.0
+fixed_10_cap_5,3,overall,Override minus D2,cost,action_units,0.0
+fixed_10_cap_5,3,overall,Override minus D2,current_audit,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,current_completed,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,current_cost,action_units,0.0
+fixed_10_cap_5,3,overall,Override minus D2,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,next_audit,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,next_completed,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,next_correct_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,next_cost,action_units,0.0
+fixed_10_cap_5,3,overall,Override minus D2,next_false_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,next_missed_revision,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,3,overall,Override minus D2,utility,utility_units,0.0
+fixed_10_cap_5,4,B,D0-omit,completed_tasks,expected_completed_tasks,1.281490795990439
+fixed_10_cap_5,4,B,D0-omit,cost,action_units,7.366200418236713
+fixed_10_cap_5,4,B,D0-omit,current_audit,percent,32.14343763103141
+fixed_10_cap_5,4,B,D0-omit,current_completed,percent,49.98278159481334
+fixed_10_cap_5,4,B,D0-omit,current_correct_revision,percent,28.92909386792827
+fixed_10_cap_5,4,B,D0-omit,current_cost,action_units,3.6161103413469835
+fixed_10_cap_5,4,B,D0-omit,current_false_revision,percent,0.0
+fixed_10_cap_5,4,B,D0-omit,current_initial_stale,percent,100.0
+fixed_10_cap_5,4,B,D0-omit,current_missed_revision,percent,71.07090613207174
+fixed_10_cap_5,4,B,D0-omit,next_audit,percent,66.68668396796468
+fixed_10_cap_5,4,B,D0-omit,next_completed,percent,78.16629800423055
+fixed_10_cap_5,4,B,D0-omit,next_correct_revision,percent,51.58959169191073
+fixed_10_cap_5,4,B,D0-omit,next_cost,action_units,3.750090076889729
+fixed_10_cap_5,4,B,D0-omit,next_false_revision,percent,0.9364915421397217
+fixed_10_cap_5,4,B,D0-omit,next_initial_stale,percent,67.69956115094027
+fixed_10_cap_5,4,B,D0-omit,next_memory_valid,percent,32.300438849059745
+fixed_10_cap_5,4,B,D0-omit,next_missed_revision,percent,16.10996945902953
+fixed_10_cap_5,4,B,D0-omit,reference_probe_used,percent,0.0
+fixed_10_cap_5,4,B,D0-omit,utility,utility_units,1.2783691575166398
+fixed_10_cap_5,4,B,D2,completed_tasks,expected_completed_tasks,1.281490795990439
+fixed_10_cap_5,4,B,D2,cost,action_units,7.366200418236713
+fixed_10_cap_5,4,B,D2,current_audit,percent,32.14343763103141
+fixed_10_cap_5,4,B,D2,current_completed,percent,49.98278159481334
+fixed_10_cap_5,4,B,D2,current_correct_revision,percent,28.92909386792827
+fixed_10_cap_5,4,B,D2,current_cost,action_units,3.6161103413469835
+fixed_10_cap_5,4,B,D2,current_false_revision,percent,0.0
+fixed_10_cap_5,4,B,D2,current_initial_stale,percent,100.0
+fixed_10_cap_5,4,B,D2,current_missed_revision,percent,71.07090613207174
+fixed_10_cap_5,4,B,D2,next_audit,percent,66.68668396796468
+fixed_10_cap_5,4,B,D2,next_completed,percent,78.16629800423055
+fixed_10_cap_5,4,B,D2,next_correct_revision,percent,51.58959169191073
+fixed_10_cap_5,4,B,D2,next_cost,action_units,3.750090076889729
+fixed_10_cap_5,4,B,D2,next_false_revision,percent,0.9364915421397217
+fixed_10_cap_5,4,B,D2,next_initial_stale,percent,67.69956115094027
+fixed_10_cap_5,4,B,D2,next_memory_valid,percent,32.300438849059745
+fixed_10_cap_5,4,B,D2,next_missed_revision,percent,16.10996945902953
+fixed_10_cap_5,4,B,D2,reference_probe_used,percent,0.0
+fixed_10_cap_5,4,B,D2,utility,utility_units,1.2783691575166398
+fixed_10_cap_5,4,B,Override,completed_tasks,expected_completed_tasks,1.281490795990439
+fixed_10_cap_5,4,B,Override,cost,action_units,7.366200418236713
+fixed_10_cap_5,4,B,Override,current_audit,percent,32.14343763103141
+fixed_10_cap_5,4,B,Override,current_completed,percent,49.98278159481334
+fixed_10_cap_5,4,B,Override,current_correct_revision,percent,28.92909386792827
+fixed_10_cap_5,4,B,Override,current_cost,action_units,3.6161103413469835
+fixed_10_cap_5,4,B,Override,current_false_revision,percent,0.0
+fixed_10_cap_5,4,B,Override,current_initial_stale,percent,100.0
+fixed_10_cap_5,4,B,Override,current_missed_revision,percent,71.07090613207174
+fixed_10_cap_5,4,B,Override,next_audit,percent,66.68668396796468
+fixed_10_cap_5,4,B,Override,next_completed,percent,78.16629800423055
+fixed_10_cap_5,4,B,Override,next_correct_revision,percent,51.58959169191073
+fixed_10_cap_5,4,B,Override,next_cost,action_units,3.750090076889729
+fixed_10_cap_5,4,B,Override,next_false_revision,percent,0.9364915421397217
+fixed_10_cap_5,4,B,Override,next_initial_stale,percent,67.69956115094027
+fixed_10_cap_5,4,B,Override,next_memory_valid,percent,32.300438849059745
+fixed_10_cap_5,4,B,Override,next_missed_revision,percent,16.10996945902953
+fixed_10_cap_5,4,B,Override,reference_probe_used,percent,0.0
+fixed_10_cap_5,4,B,Override,utility,utility_units,1.2783691575166398
+fixed_10_cap_5,4,overall,D0-omit,completed_tasks,expected_completed_tasks,1.5458117799758477
+fixed_10_cap_5,4,overall,D0-omit,cost,action_units,5.373612363189815
+fixed_10_cap_5,4,overall,D0-omit,current_audit,percent,25.878594249201274
+fixed_10_cap_5,4,overall,D0-omit,current_completed,percent,68.4960880218523
+fixed_10_cap_5,4,overall,D0-omit,current_correct_revision,percent,7.5601974579762725
+fixed_10_cap_5,4,overall,D0-omit,current_cost,action_units,2.7954093066407624
+fixed_10_cap_5,4,overall,D0-omit,current_false_revision,percent,1.7478374851449867
+fixed_10_cap_5,4,overall,D0-omit,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,4,overall,D0-omit,current_missed_revision,percent,20.619798101836967
+fixed_10_cap_5,4,overall,D0-omit,next_audit,percent,35.59165509106097
+fixed_10_cap_5,4,overall,D0-omit,next_completed,percent,86.08508997573246
+fixed_10_cap_5,4,overall,D0-omit,next_correct_revision,percent,18.86702169686127
+fixed_10_cap_5,4,overall,D0-omit,next_cost,action_units,2.5782030565490515
+fixed_10_cap_5,4,overall,D0-omit,next_false_revision,percent,1.4628297650104005
+fixed_10_cap_5,4,overall,D0-omit,next_initial_stale,percent,26.788813893064845
+fixed_10_cap_5,4,overall,D0-omit,next_memory_valid,percent,73.21118610693516
+fixed_10_cap_5,4,overall,D0-omit,next_missed_revision,percent,7.921792196203575
+fixed_10_cap_5,4,overall,D0-omit,reference_probe_used,percent,0.0
+fixed_10_cap_5,4,overall,D0-omit,utility,utility_units,1.535109555808663
+fixed_10_cap_5,4,overall,D2,completed_tasks,expected_completed_tasks,1.5458117799758477
+fixed_10_cap_5,4,overall,D2,cost,action_units,5.373612363189815
+fixed_10_cap_5,4,overall,D2,current_audit,percent,25.878594249201274
+fixed_10_cap_5,4,overall,D2,current_completed,percent,68.4960880218523
+fixed_10_cap_5,4,overall,D2,current_correct_revision,percent,7.5601974579762725
+fixed_10_cap_5,4,overall,D2,current_cost,action_units,2.7954093066407624
+fixed_10_cap_5,4,overall,D2,current_false_revision,percent,1.7478374851449867
+fixed_10_cap_5,4,overall,D2,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,4,overall,D2,current_missed_revision,percent,20.619798101836967
+fixed_10_cap_5,4,overall,D2,next_audit,percent,35.59165509106097
+fixed_10_cap_5,4,overall,D2,next_completed,percent,86.08508997573246
+fixed_10_cap_5,4,overall,D2,next_correct_revision,percent,18.86702169686127
+fixed_10_cap_5,4,overall,D2,next_cost,action_units,2.5782030565490515
+fixed_10_cap_5,4,overall,D2,next_false_revision,percent,1.4628297650104005
+fixed_10_cap_5,4,overall,D2,next_initial_stale,percent,26.788813893064845
+fixed_10_cap_5,4,overall,D2,next_memory_valid,percent,73.21118610693516
+fixed_10_cap_5,4,overall,D2,next_missed_revision,percent,7.921792196203575
+fixed_10_cap_5,4,overall,D2,reference_probe_used,percent,0.0
+fixed_10_cap_5,4,overall,D2,utility,utility_units,1.535109555808663
+fixed_10_cap_5,4,overall,Override,completed_tasks,expected_completed_tasks,1.5458117799758477
+fixed_10_cap_5,4,overall,Override,cost,action_units,5.373612363189815
+fixed_10_cap_5,4,overall,Override,current_audit,percent,25.878594249201274
+fixed_10_cap_5,4,overall,Override,current_completed,percent,68.4960880218523
+fixed_10_cap_5,4,overall,Override,current_correct_revision,percent,7.5601974579762725
+fixed_10_cap_5,4,overall,Override,current_cost,action_units,2.7954093066407624
+fixed_10_cap_5,4,overall,Override,current_false_revision,percent,1.7478374851449867
+fixed_10_cap_5,4,overall,Override,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,4,overall,Override,current_missed_revision,percent,20.619798101836967
+fixed_10_cap_5,4,overall,Override,next_audit,percent,35.59165509106097
+fixed_10_cap_5,4,overall,Override,next_completed,percent,86.08508997573246
+fixed_10_cap_5,4,overall,Override,next_correct_revision,percent,18.86702169686127
+fixed_10_cap_5,4,overall,Override,next_cost,action_units,2.5782030565490515
+fixed_10_cap_5,4,overall,Override,next_false_revision,percent,1.4628297650104005
+fixed_10_cap_5,4,overall,Override,next_initial_stale,percent,26.788813893064845
+fixed_10_cap_5,4,overall,Override,next_memory_valid,percent,73.21118610693516
+fixed_10_cap_5,4,overall,Override,next_missed_revision,percent,7.921792196203575
+fixed_10_cap_5,4,overall,Override,reference_probe_used,percent,0.0
+fixed_10_cap_5,4,overall,Override,utility,utility_units,1.535109555808663
+fixed_10_cap_5,4,B,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,cost,action_units,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,current_audit,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,current_completed,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,current_cost,action_units,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,next_audit,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,next_completed,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,next_correct_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,next_cost,action_units,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,next_false_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,next_missed_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,4,B,D2 minus D0-omit,utility,utility_units,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,cost,action_units,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,current_audit,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,current_completed,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,current_cost,action_units,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,next_audit,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,next_completed,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,next_correct_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,next_cost,action_units,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,next_false_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,next_missed_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,4,overall,D2 minus D0-omit,utility,utility_units,0.0
+fixed_10_cap_5,4,B,Override minus D2,completed_tasks,expected_completed_tasks,0.0
+fixed_10_cap_5,4,B,Override minus D2,cost,action_units,0.0
+fixed_10_cap_5,4,B,Override minus D2,current_audit,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,current_completed,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,current_cost,action_units,0.0
+fixed_10_cap_5,4,B,Override minus D2,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,next_audit,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,next_completed,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,next_correct_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,next_cost,action_units,0.0
+fixed_10_cap_5,4,B,Override minus D2,next_false_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,next_missed_revision,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,4,B,Override minus D2,utility,utility_units,0.0
+fixed_10_cap_5,4,overall,Override minus D2,completed_tasks,expected_completed_tasks,0.0
+fixed_10_cap_5,4,overall,Override minus D2,cost,action_units,0.0
+fixed_10_cap_5,4,overall,Override minus D2,current_audit,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,current_completed,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,current_cost,action_units,0.0
+fixed_10_cap_5,4,overall,Override minus D2,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,next_audit,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,next_completed,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,next_correct_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,next_cost,action_units,0.0
+fixed_10_cap_5,4,overall,Override minus D2,next_false_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,next_missed_revision,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,4,overall,Override minus D2,utility,utility_units,0.0
+fixed_10_cap_5,5,B,D0-omit,completed_tasks,expected_completed_tasks,1.625850473488936
+fixed_10_cap_5,5,B,D0-omit,cost,action_units,7.425298345418846
+fixed_10_cap_5,5,B,D0-omit,current_audit,percent,86.31623002076402
+fixed_10_cap_5,5,B,D0-omit,current_completed,percent,78.51843504853304
+fixed_10_cap_5,5,B,D0-omit,current_correct_revision,percent,76.73433054465272
+fixed_10_cap_5,5,B,D0-omit,current_cost,action_units,4.721003480174145
+fixed_10_cap_5,5,B,D0-omit,current_false_revision,percent,0.0
+fixed_10_cap_5,5,B,D0-omit,current_initial_stale,percent,100.0
+fixed_10_cap_5,5,B,D0-omit,current_missed_revision,percent,23.265669455347293
+fixed_10_cap_5,5,B,D0-omit,next_audit,percent,35.5384746853621
+fixed_10_cap_5,5,B,D0-omit,next_completed,percent,84.06661230036056
+fixed_10_cap_5,5,B,D0-omit,next_correct_revision,percent,18.43659369520878
+fixed_10_cap_5,5,B,D0-omit,next_cost,action_units,2.7042948652447003
+fixed_10_cap_5,5,B,D0-omit,next_false_revision,percent,1.5053370579574568
+fixed_10_cap_5,5,B,D0-omit,next_initial_stale,percent,27.543162342491723
+fixed_10_cap_5,5,B,D0-omit,next_memory_valid,percent,72.45683765750827
+fixed_10_cap_5,5,B,D0-omit,next_missed_revision,percent,9.106568647282948
+fixed_10_cap_5,5,B,D0-omit,reference_probe_used,percent,0.0
+fixed_10_cap_5,5,B,D0-omit,utility,utility_units,1.6208326832957447
+fixed_10_cap_5,5,B,D2,completed_tasks,expected_completed_tasks,1.6235159646560764
+fixed_10_cap_5,5,B,D2,cost,action_units,7.42478042726115
+fixed_10_cap_5,5,B,D2,current_audit,percent,86.34641297295515
+fixed_10_cap_5,5,B,D2,current_completed,percent,78.15251876719446
+fixed_10_cap_5,5,B,D2,current_correct_revision,percent,77.71177167565963
+fixed_10_cap_5,5,B,D2,current_cost,action_units,4.756168809952414
+fixed_10_cap_5,5,B,D2,current_false_revision,percent,0.0
+fixed_10_cap_5,5,B,D2,current_initial_stale,percent,100.0
+fixed_10_cap_5,5,B,D2,current_missed_revision,percent,22.288228324340373
+fixed_10_cap_5,5,B,D2,next_audit,percent,34.2919165211826
+fixed_10_cap_5,5,B,D2,next_completed,percent,84.19907769841319
+fixed_10_cap_5,5,B,D2,next_correct_revision,percent,17.815355978338697
+fixed_10_cap_5,5,B,D2,next_cost,action_units,2.668611617308737
+fixed_10_cap_5,5,B,D2,next_false_revision,percent,1.4497076545250718
+fixed_10_cap_5,5,B,D2,next_initial_stale,percent,26.72211179244592
+fixed_10_cap_5,5,B,D2,next_memory_valid,percent,73.27788820755408
+fixed_10_cap_5,5,B,D2,next_missed_revision,percent,8.906755814107218
+fixed_10_cap_5,5,B,D2,reference_probe_used,percent,68.70367481905781
+fixed_10_cap_5,5,B,D2,utility,utility_units,1.6186836058076597
+fixed_10_cap_5,5,B,Override,completed_tasks,expected_completed_tasks,1.6317112876501156
+fixed_10_cap_5,5,B,Override,cost,action_units,7.4361859266901895
+fixed_10_cap_5,5,B,Override,current_audit,percent,86.34641297295515
+fixed_10_cap_5,5,B,Override,current_completed,percent,78.15251876719446
+fixed_10_cap_5,5,B,Override,current_correct_revision,percent,77.71177167565963
+fixed_10_cap_5,5,B,Override,current_cost,action_units,4.756168809952414
+fixed_10_cap_5,5,B,Override,current_false_revision,percent,0.0
+fixed_10_cap_5,5,B,Override,current_initial_stale,percent,100.0
+fixed_10_cap_5,5,B,Override,current_missed_revision,percent,22.288228324340373
+fixed_10_cap_5,5,B,Override,next_audit,percent,36.57861663828443
+fixed_10_cap_5,5,B,Override,next_completed,percent,85.01860999781711
+fixed_10_cap_5,5,B,Override,next_correct_revision,percent,19.82280640477766
+fixed_10_cap_5,5,B,Override,next_cost,action_units,2.6800171167377753
+fixed_10_cap_5,5,B,Override,next_false_revision,percent,1.4553276188531468
+fixed_10_cap_5,5,B,Override,next_initial_stale,percent,26.72211179244592
+fixed_10_cap_5,5,B,Override,next_memory_valid,percent,73.27788820755408
+fixed_10_cap_5,5,B,Override,next_missed_revision,percent,6.899305387668253
+fixed_10_cap_5,5,B,Override,reference_probe_used,percent,68.70367481905781
+fixed_10_cap_5,5,B,Override,utility,utility_units,1.6268601955872717
+fixed_10_cap_5,5,overall,D0-omit,completed_tasks,expected_completed_tasks,1.6398117757169093
+fixed_10_cap_5,5,overall,D0-omit,cost,action_units,5.911926266620811
+fixed_10_cap_5,5,overall,D0-omit,current_audit,percent,47.526445128521914
+fixed_10_cap_5,5,overall,D0-omit,current_completed,percent,76.04785711299758
+fixed_10_cap_5,5,overall,D0-omit,current_correct_revision,percent,20.603303529254095
+fixed_10_cap_5,5,overall,D0-omit,current_cost,action_units,3.717697177716652
+fixed_10_cap_5,5,overall,D0-omit,current_false_revision,percent,2.0857546448298665
+fixed_10_cap_5,5,overall,D0-omit,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,5,overall,D0-omit,current_missed_revision,percent,7.576692030559141
+fixed_10_cap_5,5,overall,D0-omit,next_audit,percent,21.28197434560599
+fixed_10_cap_5,5,overall,D0-omit,next_completed,percent,87.93332045869334
+fixed_10_cap_5,5,overall,D0-omit,next_correct_revision,percent,9.28683939761438
+fixed_10_cap_5,5,overall,D0-omit,next_cost,action_units,2.1942290889041596
+fixed_10_cap_5,5,overall,D0-omit,next_false_revision,percent,1.096326390381224
+fixed_10_cap_5,5,overall,D0-omit,next_initial_stale,percent,16.11645520732677
+fixed_10_cap_5,5,overall,D0-omit,next_memory_valid,percent,83.88354479267323
+fixed_10_cap_5,5,overall,D0-omit,next_missed_revision,percent,6.829615809712387
+fixed_10_cap_5,5,overall,D0-omit,reference_probe_used,percent,0.0
+fixed_10_cap_5,5,overall,D0-omit,utility,utility_units,1.6292048389328722
+fixed_10_cap_5,5,overall,D2,completed_tasks,expected_completed_tasks,1.6430375704715614
+fixed_10_cap_5,5,overall,D2,cost,action_units,5.8367465692977
+fixed_10_cap_5,5,overall,D2,current_audit,percent,40.25732647697897
+fixed_10_cap_5,5,overall,D2,current_completed,percent,76.2117899222866
+fixed_10_cap_5,5,overall,D2,current_correct_revision,percent,20.736111524166585
+fixed_10_cap_5,5,overall,D2,current_cost,action_units,3.6702872011477834
+fixed_10_cap_5,5,overall,D2,current_false_revision,percent,1.721720256123832
+fixed_10_cap_5,5,overall,D2,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,5,overall,D2,current_missed_revision,percent,7.443884035646657
+fixed_10_cap_5,5,overall,D2,next_audit,percent,19.64489080610374
+fixed_10_cap_5,5,overall,D2,next_completed,percent,88.09196712486954
+fixed_10_cap_5,5,overall,D2,next_correct_revision,percent,8.709772657323136
+fixed_10_cap_5,5,overall,D2,next_cost,action_units,2.166459368149917
+fixed_10_cap_5,5,overall,D2,next_false_revision,percent,0.9967365631300253
+fixed_10_cap_5,5,overall,D2,next_initial_stale,percent,15.699107605087212
+fixed_10_cap_5,5,overall,D2,next_memory_valid,percent,84.30089239491278
+fixed_10_cap_5,5,overall,D2,next_missed_revision,percent,6.9893349477640765
+fixed_10_cap_5,5,overall,D2,reference_probe_used,percent,61.34185303514377
+fixed_10_cap_5,5,overall,D2,utility,utility_units,1.633976047740715
+fixed_10_cap_5,5,overall,Override,completed_tasks,expected_completed_tasks,1.6360257785582746
+fixed_10_cap_5,5,overall,Override,cost,action_units,5.960553299110186
+fixed_10_cap_5,5,overall,Override,current_audit,percent,40.25732647697897
+fixed_10_cap_5,5,overall,Override,current_completed,percent,76.2117899222866
+fixed_10_cap_5,5,overall,Override,current_correct_revision,percent,20.736111524166585
+fixed_10_cap_5,5,overall,Override,current_cost,action_units,3.6702872011477834
+fixed_10_cap_5,5,overall,Override,current_false_revision,percent,1.721720256123832
+fixed_10_cap_5,5,overall,Override,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,5,overall,Override,current_missed_revision,percent,7.443884035646657
+fixed_10_cap_5,5,overall,Override,next_audit,percent,30.16383112714676
+fixed_10_cap_5,5,overall,Override,next_completed,percent,87.39078793354086
+fixed_10_cap_5,5,overall,Override,next_correct_revision,percent,11.364701887170666
+fixed_10_cap_5,5,overall,Override,next_cost,action_units,2.2902660979624034
+fixed_10_cap_5,5,overall,Override,next_false_revision,percent,1.7536384585846023
+fixed_10_cap_5,5,overall,Override,next_initial_stale,percent,15.699107605087212
+fixed_10_cap_5,5,overall,Override,next_memory_valid,percent,84.30089239491278
+fixed_10_cap_5,5,overall,Override,next_missed_revision,percent,4.334405717916545
+fixed_10_cap_5,5,overall,Override,reference_probe_used,percent,61.34185303514377
+fixed_10_cap_5,5,overall,Override,utility,utility_units,1.6244412495092464
+fixed_10_cap_5,5,B,D2 minus D0-omit,completed_tasks,expected_completed_tasks,-0.002334508832859612
+fixed_10_cap_5,5,B,D2 minus D0-omit,cost,action_units,-0.0005179181576955077
+fixed_10_cap_5,5,B,D2 minus D0-omit,current_audit,percentage_points,0.030182952191128598
+fixed_10_cap_5,5,B,D2 minus D0-omit,current_completed,percentage_points,-0.36591628133858256
+fixed_10_cap_5,5,B,D2 minus D0-omit,current_correct_revision,percentage_points,0.9774411310069182
+fixed_10_cap_5,5,B,D2 minus D0-omit,current_cost,action_units,0.035165329778268216
+fixed_10_cap_5,5,B,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,5,B,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,5,B,D2 minus D0-omit,current_missed_revision,percentage_points,-0.9774411310069182
+fixed_10_cap_5,5,B,D2 minus D0-omit,next_audit,percentage_points,-1.2465581641794958
+fixed_10_cap_5,5,B,D2 minus D0-omit,next_completed,percentage_points,0.1324653980526214
+fixed_10_cap_5,5,B,D2 minus D0-omit,next_correct_revision,percentage_points,-0.6212377168700807
+fixed_10_cap_5,5,B,D2 minus D0-omit,next_cost,action_units,-0.03568324793596372
+fixed_10_cap_5,5,B,D2 minus D0-omit,next_false_revision,percentage_points,-0.055629403432385045
+fixed_10_cap_5,5,B,D2 minus D0-omit,next_initial_stale,percentage_points,-0.8210505500458114
+fixed_10_cap_5,5,B,D2 minus D0-omit,next_memory_valid,percentage_points,0.8210505500458114
+fixed_10_cap_5,5,B,D2 minus D0-omit,next_missed_revision,percentage_points,-0.19981283317573073
+fixed_10_cap_5,5,B,D2 minus D0-omit,reference_probe_used,percentage_points,68.7036748190578
+fixed_10_cap_5,5,B,D2 minus D0-omit,utility,utility_units,-0.0021490774880849957
+fixed_10_cap_5,5,overall,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.003225794754652154
+fixed_10_cap_5,5,overall,D2 minus D0-omit,cost,action_units,-0.07517969732311135
+fixed_10_cap_5,5,overall,D2 minus D0-omit,current_audit,percentage_points,-7.269118651542946
+fixed_10_cap_5,5,overall,D2 minus D0-omit,current_completed,percentage_points,0.163932809289014
+fixed_10_cap_5,5,overall,D2 minus D0-omit,current_correct_revision,percentage_points,0.13280799491248502
+fixed_10_cap_5,5,overall,D2 minus D0-omit,current_cost,action_units,-0.04740997656886849
+fixed_10_cap_5,5,overall,D2 minus D0-omit,current_false_revision,percentage_points,-0.36403438870603483
+fixed_10_cap_5,5,overall,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,5,overall,D2 minus D0-omit,current_missed_revision,percentage_points,-0.13280799491248502
+fixed_10_cap_5,5,overall,D2 minus D0-omit,next_audit,percentage_points,-1.637083539502256
+fixed_10_cap_5,5,overall,D2 minus D0-omit,next_completed,percentage_points,0.1586466661762014
+fixed_10_cap_5,5,overall,D2 minus D0-omit,next_correct_revision,percentage_points,-0.5770667402912454
+fixed_10_cap_5,5,overall,D2 minus D0-omit,next_cost,action_units,-0.027769720754242867
+fixed_10_cap_5,5,overall,D2 minus D0-omit,next_false_revision,percentage_points,-0.09958982725119833
+fixed_10_cap_5,5,overall,D2 minus D0-omit,next_initial_stale,percentage_points,-0.4173476022395567
+fixed_10_cap_5,5,overall,D2 minus D0-omit,next_memory_valid,percentage_points,0.4173476022395567
+fixed_10_cap_5,5,overall,D2 minus D0-omit,next_missed_revision,percentage_points,0.15971913805168864
+fixed_10_cap_5,5,overall,D2 minus D0-omit,reference_probe_used,percentage_points,61.34185303514377
+fixed_10_cap_5,5,overall,D2 minus D0-omit,utility,utility_units,0.004771208807842931
+fixed_10_cap_5,5,B,Override minus D2,completed_tasks,expected_completed_tasks,0.008195322994039115
+fixed_10_cap_5,5,B,Override minus D2,cost,action_units,0.011405499429038849
+fixed_10_cap_5,5,B,Override minus D2,current_audit,percentage_points,0.0
+fixed_10_cap_5,5,B,Override minus D2,current_completed,percentage_points,0.0
+fixed_10_cap_5,5,B,Override minus D2,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,5,B,Override minus D2,current_cost,action_units,0.0
+fixed_10_cap_5,5,B,Override minus D2,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,5,B,Override minus D2,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,5,B,Override minus D2,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,5,B,Override minus D2,next_audit,percentage_points,2.286700117101822
+fixed_10_cap_5,5,B,Override minus D2,next_completed,percentage_points,0.8195322994039115
+fixed_10_cap_5,5,B,Override minus D2,next_correct_revision,percentage_points,2.0074504264389637
+fixed_10_cap_5,5,B,Override minus D2,next_cost,action_units,0.011405499429038849
+fixed_10_cap_5,5,B,Override minus D2,next_false_revision,percentage_points,0.005619964328075155
+fixed_10_cap_5,5,B,Override minus D2,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,5,B,Override minus D2,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,5,B,Override minus D2,next_missed_revision,percentage_points,-2.0074504264389637
+fixed_10_cap_5,5,B,Override minus D2,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,5,B,Override minus D2,utility,utility_units,0.008176589779612197
+fixed_10_cap_5,5,overall,Override minus D2,completed_tasks,expected_completed_tasks,-0.007011791913286809
+fixed_10_cap_5,5,overall,Override minus D2,cost,action_units,0.12380672981248644
+fixed_10_cap_5,5,overall,Override minus D2,current_audit,percentage_points,0.0
+fixed_10_cap_5,5,overall,Override minus D2,current_completed,percentage_points,0.0
+fixed_10_cap_5,5,overall,Override minus D2,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,5,overall,Override minus D2,current_cost,action_units,0.0
+fixed_10_cap_5,5,overall,Override minus D2,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,5,overall,Override minus D2,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,5,overall,Override minus D2,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,5,overall,Override minus D2,next_audit,percentage_points,10.518940321043024
+fixed_10_cap_5,5,overall,Override minus D2,next_completed,percentage_points,-0.7011791913286809
+fixed_10_cap_5,5,overall,Override minus D2,next_correct_revision,percentage_points,2.6549292298475318
+fixed_10_cap_5,5,overall,Override minus D2,next_cost,action_units,0.12380672981248644
+fixed_10_cap_5,5,overall,Override minus D2,next_false_revision,percentage_points,0.7569018954545766
+fixed_10_cap_5,5,overall,Override minus D2,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,5,overall,Override minus D2,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,5,overall,Override minus D2,next_missed_revision,percentage_points,-2.6549292298475318
+fixed_10_cap_5,5,overall,Override minus D2,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,5,overall,Override minus D2,utility,utility_units,-0.009534798231468732
+fixed_10_cap_5,6,B,D0-omit,completed_tasks,expected_completed_tasks,1.7120299457091146
+fixed_10_cap_5,6,B,D0-omit,cost,action_units,7.544696285046794
+fixed_10_cap_5,6,B,D0-omit,current_audit,percent,93.48201992882638
+fixed_10_cap_5,6,B,D0-omit,current_completed,percent,88.89004460334799
+fixed_10_cap_5,6,B,D0-omit,current_correct_revision,percent,80.65720939793304
+fixed_10_cap_5,6,B,D0-omit,current_cost,action_units,5.0592189028948376
+fixed_10_cap_5,6,B,D0-omit,current_false_revision,percent,0.0
+fixed_10_cap_5,6,B,D0-omit,current_initial_stale,percent,100.0
+fixed_10_cap_5,6,B,D0-omit,current_missed_revision,percent,19.342790602066973
+fixed_10_cap_5,6,B,D0-omit,next_audit,percent,27.115143055841433
+fixed_10_cap_5,6,B,D0-omit,next_completed,percent,82.31294996756345
+fixed_10_cap_5,6,B,D0-omit,next_correct_revision,percent,11.66222308762806
+fixed_10_cap_5,6,B,D0-omit,next_cost,action_units,2.485477382151957
+fixed_10_cap_5,6,B,D0-omit,next_false_revision,percent,1.4157117402921366
+fixed_10_cap_5,6,B,D0-omit,next_initial_stale,percent,24.247944105736256
+fixed_10_cap_5,6,B,D0-omit,next_memory_valid,percent,75.75205589426375
+fixed_10_cap_5,6,B,D0-omit,next_missed_revision,percent,12.585721018108199
+fixed_10_cap_5,6,B,D0-omit,reference_probe_used,percent,0.0
+fixed_10_cap_5,6,B,D0-omit,utility,utility_units,1.7073109065748073
+fixed_10_cap_5,6,B,D2,completed_tasks,expected_completed_tasks,1.697880566182931
+fixed_10_cap_5,6,B,D2,cost,action_units,7.578932424997783
+fixed_10_cap_5,6,B,D2,current_audit,percent,91.49234058867779
+fixed_10_cap_5,6,B,D2,current_completed,percent,87.65439646428658
+fixed_10_cap_5,6,B,D2,current_correct_revision,percent,80.95298795012982
+fixed_10_cap_5,6,B,D2,current_cost,action_units,5.111389899113479
+fixed_10_cap_5,6,B,D2,current_false_revision,percent,0.0
+fixed_10_cap_5,6,B,D2,current_initial_stale,percent,100.0
+fixed_10_cap_5,6,B,D2,current_missed_revision,percent,19.047012049870197
+fixed_10_cap_5,6,B,D2,next_audit,percent,26.43774232125407
+fixed_10_cap_5,6,B,D2,next_completed,percent,82.13366015400652
+fixed_10_cap_5,6,B,D2,next_correct_revision,percent,11.036281939442913
+fixed_10_cap_5,6,B,D2,next_cost,action_units,2.467542525884304
+fixed_10_cap_5,6,B,D2,next_false_revision,percent,1.4175206832984166
+fixed_10_cap_5,6,B,D2,next_initial_stale,percent,23.999490121890965
+fixed_10_cap_5,6,B,D2,next_memory_valid,percent,76.00050987810904
+fixed_10_cap_5,6,B,D2,next_missed_revision,percent,12.96320818244805
+fixed_10_cap_5,6,B,D2,reference_probe_used,percent,37.592614787410064
+fixed_10_cap_5,6,B,D2,utility,utility_units,1.693155497238603
+fixed_10_cap_5,6,B,Override,completed_tasks,expected_completed_tasks,1.7016964099082406
+fixed_10_cap_5,6,B,Override,cost,action_units,7.584394208068258
+fixed_10_cap_5,6,B,Override,current_audit,percent,91.49234058867779
+fixed_10_cap_5,6,B,Override,current_completed,percent,87.65439646428658
+fixed_10_cap_5,6,B,Override,current_correct_revision,percent,80.95298795012982
+fixed_10_cap_5,6,B,Override,current_cost,action_units,5.111389899113479
+fixed_10_cap_5,6,B,Override,current_false_revision,percent,0.0
+fixed_10_cap_5,6,B,Override,current_initial_stale,percent,100.0
+fixed_10_cap_5,6,B,Override,current_missed_revision,percent,19.047012049870197
+fixed_10_cap_5,6,B,Override,next_audit,percent,27.552707940189304
+fixed_10_cap_5,6,B,Override,next_completed,percent,82.51524452653747
+fixed_10_cap_5,6,B,Override,next_correct_revision,percent,12.013080735884195
+fixed_10_cap_5,6,B,Override,next_cost,action_units,2.47300430895478
+fixed_10_cap_5,6,B,Override,next_false_revision,percent,1.4204840455873529
+fixed_10_cap_5,6,B,Override,next_initial_stale,percent,23.999490121890965
+fixed_10_cap_5,6,B,Override,next_memory_valid,percent,76.00050987810904
+fixed_10_cap_5,6,B,Override,next_missed_revision,percent,11.986409386006768
+fixed_10_cap_5,6,B,Override,reference_probe_used,percent,37.592614787410064
+fixed_10_cap_5,6,B,Override,utility,utility_units,1.696961463089616
+fixed_10_cap_5,6,overall,D0-omit,completed_tasks,expected_completed_tasks,1.694114102575426
+fixed_10_cap_5,6,overall,D0-omit,cost,action_units,6.206400333532409
+fixed_10_cap_5,6,overall,D0-omit,current_audit,percent,57.996636655304336
+fixed_10_cap_5,6,overall,D0-omit,current_completed,percent,82.54146803900272
+fixed_10_cap_5,6,overall,D0-omit,current_correct_revision,percent,22.653405553046003
+fixed_10_cap_5,6,overall,D0-omit,current_cost,action_units,4.130500195686434
+fixed_10_cap_5,6,overall,D0-omit,current_false_revision,percent,1.9841496510830936
+fixed_10_cap_5,6,overall,D0-omit,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,6,overall,D0-omit,current_missed_revision,percent,5.526590006767239
+fixed_10_cap_5,6,overall,D0-omit,next_audit,percent,16.49700557032306
+fixed_10_cap_5,6,overall,D0-omit,next_completed,percent,86.86994221853988
+fixed_10_cap_5,6,overall,D0-omit,next_correct_revision,percent,5.506691128986057
+fixed_10_cap_5,6,overall,D0-omit,next_cost,action_units,2.075900137845976
+fixed_10_cap_5,6,overall,D0-omit,next_false_revision,percent,1.0378459871449663
+fixed_10_cap_5,6,overall,D0-omit,next_initial_stale,percent,14.30902131259428
+fixed_10_cap_5,6,overall,D0-omit,next_memory_valid,percent,85.69097868740572
+fixed_10_cap_5,6,overall,D0-omit,next_missed_revision,percent,8.802330183608223
+fixed_10_cap_5,6,overall,D0-omit,reference_probe_used,percent,0.0
+fixed_10_cap_5,6,overall,D0-omit,utility,utility_units,1.6840407837813323
+fixed_10_cap_5,6,overall,D2,completed_tasks,expected_completed_tasks,1.6965850650952252
+fixed_10_cap_5,6,overall,D2,cost,action_units,6.1165676554614405
+fixed_10_cap_5,6,overall,D2,current_audit,percent,44.590588515448566
+fixed_10_cap_5,6,overall,D2,current_completed,percent,82.75491384644793
+fixed_10_cap_5,6,overall,D2,current_correct_revision,percent,22.548361931906207
+fixed_10_cap_5,6,overall,D2,current_cost,action_units,4.050674422533817
+fixed_10_cap_5,6,overall,D2,current_false_revision,percent,1.4927227763706512
+fixed_10_cap_5,6,overall,D2,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,6,overall,D2,current_missed_revision,percent,5.631633627907033
+fixed_10_cap_5,6,overall,D2,next_audit,percent,15.729747374458599
+fixed_10_cap_5,6,overall,D2,next_completed,percent,86.90359266307458
+fixed_10_cap_5,6,overall,D2,next_correct_revision,percent,4.88741220196845
+fixed_10_cap_5,6,overall,D2,next_cost,action_units,2.0658932329276243
+fixed_10_cap_5,6,overall,D2,next_false_revision,percent,1.029928937227143
+fixed_10_cap_5,6,overall,D2,next_initial_stale,percent,13.984459379593254
+fixed_10_cap_5,6,overall,D2,next_memory_valid,percent,86.01554062040675
+fixed_10_cap_5,6,overall,D2,next_missed_revision,percent,9.097047177624804
+fixed_10_cap_5,6,overall,D2,reference_probe_used,percent,36.42172523961661
+fixed_10_cap_5,6,overall,D2,utility,utility_units,1.688176226049899
+fixed_10_cap_5,6,overall,Override,completed_tasks,expected_completed_tasks,1.6902136020673508
+fixed_10_cap_5,6,overall,Override,cost,action_units,6.193090095134874
+fixed_10_cap_5,6,overall,Override,current_audit,percent,44.590588515448566
+fixed_10_cap_5,6,overall,Override,current_completed,percent,82.75491384644793
+fixed_10_cap_5,6,overall,Override,current_correct_revision,percent,22.548361931906207
+fixed_10_cap_5,6,overall,Override,current_cost,action_units,4.050674422533817
+fixed_10_cap_5,6,overall,Override,current_false_revision,percent,1.4927227763706512
+fixed_10_cap_5,6,overall,Override,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,6,overall,Override,current_missed_revision,percent,5.631633627907033
+fixed_10_cap_5,6,overall,Override,next_audit,percent,22.28064117772547
+fixed_10_cap_5,6,overall,Override,next_completed,percent,86.26644636028718
+fixed_10_cap_5,6,overall,Override,next_correct_revision,percent,6.368300685763657
+fixed_10_cap_5,6,overall,Override,next_cost,action_units,2.1424156726010573
+fixed_10_cap_5,6,overall,Override,next_false_revision,percent,1.520475152687696
+fixed_10_cap_5,6,overall,Override,next_initial_stale,percent,13.984459379593254
+fixed_10_cap_5,6,overall,Override,next_memory_valid,percent,86.01554062040675
+fixed_10_cap_5,6,overall,Override,next_missed_revision,percent,7.616158693829597
+fixed_10_cap_5,6,overall,Override,reference_probe_used,percent,36.42172523961661
+fixed_10_cap_5,6,overall,Override,utility,utility_units,1.6801696089704896
+fixed_10_cap_5,6,B,D2 minus D0-omit,completed_tasks,expected_completed_tasks,-0.014149379526183324
+fixed_10_cap_5,6,B,D2 minus D0-omit,cost,action_units,0.034236139950988925
+fixed_10_cap_5,6,B,D2 minus D0-omit,current_audit,percentage_points,-1.9896793401485875
+fixed_10_cap_5,6,B,D2 minus D0-omit,current_completed,percentage_points,-1.235648139061412
+fixed_10_cap_5,6,B,D2 minus D0-omit,current_correct_revision,percentage_points,0.2957785521967786
+fixed_10_cap_5,6,B,D2 minus D0-omit,current_cost,action_units,0.052170996218641734
+fixed_10_cap_5,6,B,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,6,B,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,6,B,D2 minus D0-omit,current_missed_revision,percentage_points,-0.2957785521967786
+fixed_10_cap_5,6,B,D2 minus D0-omit,next_audit,percentage_points,-0.6774007345873644
+fixed_10_cap_5,6,B,D2 minus D0-omit,next_completed,percentage_points,-0.17928981355692042
+fixed_10_cap_5,6,B,D2 minus D0-omit,next_correct_revision,percentage_points,-0.6259411481851466
+fixed_10_cap_5,6,B,D2 minus D0-omit,next_cost,action_units,-0.017934856267652812
+fixed_10_cap_5,6,B,D2 minus D0-omit,next_false_revision,percentage_points,0.0018089430062798654
+fixed_10_cap_5,6,B,D2 minus D0-omit,next_initial_stale,percentage_points,-0.24845398384529407
+fixed_10_cap_5,6,B,D2 minus D0-omit,next_memory_valid,percentage_points,0.24845398384529407
+fixed_10_cap_5,6,B,D2 minus D0-omit,next_missed_revision,percentage_points,0.37748716433985263
+fixed_10_cap_5,6,B,D2 minus D0-omit,reference_probe_used,percentage_points,37.592614787410064
+fixed_10_cap_5,6,B,D2 minus D0-omit,utility,utility_units,-0.014155409336204258
+fixed_10_cap_5,6,overall,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.0024709625197990854
+fixed_10_cap_5,6,overall,D2 minus D0-omit,cost,action_units,-0.08983267807096791
+fixed_10_cap_5,6,overall,D2 minus D0-omit,current_audit,percentage_points,-13.406048139855766
+fixed_10_cap_5,6,overall,D2 minus D0-omit,current_completed,percentage_points,0.213445807445193
+fixed_10_cap_5,6,overall,D2 minus D0-omit,current_correct_revision,percentage_points,-0.10504362113979404
+fixed_10_cap_5,6,overall,D2 minus D0-omit,current_cost,action_units,-0.07982577315261649
+fixed_10_cap_5,6,overall,D2 minus D0-omit,current_false_revision,percentage_points,-0.4914268747124424
+fixed_10_cap_5,6,overall,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,6,overall,D2 minus D0-omit,current_missed_revision,percentage_points,0.10504362113979404
+fixed_10_cap_5,6,overall,D2 minus D0-omit,next_audit,percentage_points,-0.7672581958644622
+fixed_10_cap_5,6,overall,D2 minus D0-omit,next_completed,percentage_points,0.033650444534715565
+fixed_10_cap_5,6,overall,D2 minus D0-omit,next_correct_revision,percentage_points,-0.6192789270176062
+fixed_10_cap_5,6,overall,D2 minus D0-omit,next_cost,action_units,-0.010006904918351404
+fixed_10_cap_5,6,overall,D2 minus D0-omit,next_false_revision,percentage_points,-0.007917049917823299
+fixed_10_cap_5,6,overall,D2 minus D0-omit,next_initial_stale,percentage_points,-0.3245619330010246
+fixed_10_cap_5,6,overall,D2 minus D0-omit,next_memory_valid,percentage_points,0.3245619330010246
+fixed_10_cap_5,6,overall,D2 minus D0-omit,next_missed_revision,percentage_points,0.2947169940165816
+fixed_10_cap_5,6,overall,D2 minus D0-omit,reference_probe_used,percentage_points,36.42172523961661
+fixed_10_cap_5,6,overall,D2 minus D0-omit,utility,utility_units,0.004135442268566638
+fixed_10_cap_5,6,B,Override minus D2,completed_tasks,expected_completed_tasks,0.003815843725309446
+fixed_10_cap_5,6,B,Override minus D2,cost,action_units,0.005461783070475546
+fixed_10_cap_5,6,B,Override minus D2,current_audit,percentage_points,0.0
+fixed_10_cap_5,6,B,Override minus D2,current_completed,percentage_points,0.0
+fixed_10_cap_5,6,B,Override minus D2,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,6,B,Override minus D2,current_cost,action_units,0.0
+fixed_10_cap_5,6,B,Override minus D2,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,6,B,Override minus D2,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,6,B,Override minus D2,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,6,B,Override minus D2,next_audit,percentage_points,1.1149656189352315
+fixed_10_cap_5,6,B,Override minus D2,next_completed,percentage_points,0.38158437253094457
+fixed_10_cap_5,6,B,Override minus D2,next_correct_revision,percentage_points,0.9767987964412823
+fixed_10_cap_5,6,B,Override minus D2,next_cost,action_units,0.005461783070475546
+fixed_10_cap_5,6,B,Override minus D2,next_false_revision,percentage_points,0.002963362288936248
+fixed_10_cap_5,6,B,Override minus D2,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,6,B,Override minus D2,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,6,B,Override minus D2,next_missed_revision,percentage_points,-0.9767987964412823
+fixed_10_cap_5,6,B,Override minus D2,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,6,B,Override minus D2,utility,utility_units,0.0038059658510129924
+fixed_10_cap_5,6,overall,Override minus D2,completed_tasks,expected_completed_tasks,-0.006371463027874093
+fixed_10_cap_5,6,overall,Override minus D2,cost,action_units,0.07652243967343257
+fixed_10_cap_5,6,overall,Override minus D2,current_audit,percentage_points,0.0
+fixed_10_cap_5,6,overall,Override minus D2,current_completed,percentage_points,0.0
+fixed_10_cap_5,6,overall,Override minus D2,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,6,overall,Override minus D2,current_cost,action_units,0.0
+fixed_10_cap_5,6,overall,Override minus D2,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,6,overall,Override minus D2,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,6,overall,Override minus D2,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,6,overall,Override minus D2,next_audit,percentage_points,6.550893803266873
+fixed_10_cap_5,6,overall,Override minus D2,next_completed,percentage_points,-0.6371463027874092
+fixed_10_cap_5,6,overall,Override minus D2,next_correct_revision,percentage_points,1.4808884837952068
+fixed_10_cap_5,6,overall,Override minus D2,next_cost,action_units,0.07652243967343257
+fixed_10_cap_5,6,overall,Override minus D2,next_false_revision,percentage_points,0.49054621546055316
+fixed_10_cap_5,6,overall,Override minus D2,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,6,overall,Override minus D2,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,6,overall,Override minus D2,next_missed_revision,percentage_points,-1.4808884837952068
+fixed_10_cap_5,6,overall,Override minus D2,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,6,overall,Override minus D2,utility,utility_units,-0.00800661707940927
+fixed_10_cap_5,7,B,D0-omit,completed_tasks,expected_completed_tasks,1.7074210387594404
+fixed_10_cap_5,7,B,D0-omit,cost,action_units,7.537661118433669
+fixed_10_cap_5,7,B,D0-omit,current_audit,percent,93.46278197654209
+fixed_10_cap_5,7,B,D0-omit,current_completed,percent,90.49647617124354
+fixed_10_cap_5,7,B,D0-omit,current_correct_revision,percent,81.60863147942848
+fixed_10_cap_5,7,B,D0-omit,current_cost,action_units,5.2059400210362785
+fixed_10_cap_5,7,B,D0-omit,current_false_revision,percent,0.0
+fixed_10_cap_5,7,B,D0-omit,current_initial_stale,percent,100.0
+fixed_10_cap_5,7,B,D0-omit,current_missed_revision,percent,18.391368520571522
+fixed_10_cap_5,7,B,D0-omit,next_audit,percent,20.8016087100958
+fixed_10_cap_5,7,B,D0-omit,next_completed,percent,80.24562770470051
+fixed_10_cap_5,7,B,D0-omit,next_correct_revision,percent,7.0015681009977735
+fixed_10_cap_5,7,B,D0-omit,next_cost,action_units,2.3317210973973914
+fixed_10_cap_5,7,B,D0-omit,next_false_revision,percent,1.3022088597876047
+fixed_10_cap_5,7,B,D0-omit,next_initial_stale,percent,23.44874955728008
+fixed_10_cap_5,7,B,D0-omit,next_memory_valid,percent,76.55125044271993
+fixed_10_cap_5,7,B,D0-omit,next_missed_revision,percent,16.447181456282305
+fixed_10_cap_5,7,B,D0-omit,reference_probe_used,percent,0.0
+fixed_10_cap_5,7,B,D0-omit,utility,utility_units,1.7030803425601486
+fixed_10_cap_5,7,B,D2,completed_tasks,expected_completed_tasks,1.694140231025974
+fixed_10_cap_5,7,B,D2,cost,action_units,7.569806379519193
+fixed_10_cap_5,7,B,D2,current_audit,percent,91.98741693068733
+fixed_10_cap_5,7,B,D2,current_completed,percent,89.73298598762506
+fixed_10_cap_5,7,B,D2,current_correct_revision,percent,81.36414725844384
+fixed_10_cap_5,7,B,D2,current_cost,action_units,5.237789612469912
+fixed_10_cap_5,7,B,D2,current_false_revision,percent,0.0
+fixed_10_cap_5,7,B,D2,current_initial_stale,percent,100.0
+fixed_10_cap_5,7,B,D2,current_missed_revision,percent,18.635852741556178
+fixed_10_cap_5,7,B,D2,next_audit,percent,19.956028184042502
+fixed_10_cap_5,7,B,D2,next_completed,percent,79.68103711497237
+fixed_10_cap_5,7,B,D2,next_correct_revision,percent,6.174467669261047
+fixed_10_cap_5,7,B,D2,next_cost,action_units,2.3320167670492804
+fixed_10_cap_5,7,B,D2,next_false_revision,percent,1.3095508551530226
+fixed_10_cap_5,7,B,D2,next_initial_stale,percent,23.65411630290719
+fixed_10_cap_5,7,B,D2,next_memory_valid,percent,76.3458836970928
+fixed_10_cap_5,7,B,D2,next_missed_revision,percent,17.479648633646143
+fixed_10_cap_5,7,B,D2,reference_probe_used,percent,35.15230051335118
+fixed_10_cap_5,7,B,D2,utility,utility_units,1.6897750615087974
+fixed_10_cap_5,7,B,Override,completed_tasks,expected_completed_tasks,1.6976877962340493
+fixed_10_cap_5,7,B,Override,cost,action_units,7.574903181155314
+fixed_10_cap_5,7,B,Override,current_audit,percent,91.98741693068733
+fixed_10_cap_5,7,B,Override,current_completed,percent,89.73298598762506
+fixed_10_cap_5,7,B,Override,current_correct_revision,percent,81.36414725844384
+fixed_10_cap_5,7,B,Override,current_cost,action_units,5.237789612469912
+fixed_10_cap_5,7,B,Override,current_false_revision,percent,0.0
+fixed_10_cap_5,7,B,Override,current_initial_stale,percent,100.0
+fixed_10_cap_5,7,B,Override,current_missed_revision,percent,18.635852741556178
+fixed_10_cap_5,7,B,Override,next_audit,percent,20.998922963498135
+fixed_10_cap_5,7,B,Override,next_completed,percent,80.03579363577988
+fixed_10_cap_5,7,B,Override,next_correct_revision,percent,7.087885522999743
+fixed_10_cap_5,7,B,Override,next_cost,action_units,2.337113568685401
+fixed_10_cap_5,7,B,Override,next_false_revision,percent,1.312349460460953
+fixed_10_cap_5,7,B,Override,next_initial_stale,percent,23.65411630290719
+fixed_10_cap_5,7,B,Override,next_memory_valid,percent,76.3458836970928
+fixed_10_cap_5,7,B,Override,next_missed_revision,percent,16.56623077990745
+fixed_10_cap_5,7,B,Override,reference_probe_used,percent,35.15230051335118
+fixed_10_cap_5,7,B,Override,utility,utility_units,1.6933132980325127
+fixed_10_cap_5,7,overall,D0-omit,completed_tasks,expected_completed_tasks,1.7267649025367617
+fixed_10_cap_5,7,overall,D0-omit,cost,action_units,6.218656119862144
+fixed_10_cap_5,7,overall,D0-omit,current_audit,percent,53.57977411764164
+fixed_10_cap_5,7,overall,D0-omit,current_completed,percent,86.75159214824647
+fixed_10_cap_5,7,overall,D0-omit,current_correct_revision,percent,23.0709564021501
+fixed_10_cap_5,7,overall,D0-omit,current_cost,action_units,4.314244474366479
+fixed_10_cap_5,7,overall,D0-omit,current_false_revision,percent,1.886147736640954
+fixed_10_cap_5,7,overall,D0-omit,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,7,overall,D0-omit,current_missed_revision,percent,5.10903915766314
+fixed_10_cap_5,7,overall,D0-omit,next_audit,percent,8.195934607908336
+fixed_10_cap_5,7,overall,D0-omit,next_completed,percent,85.92489810542969
+fixed_10_cap_5,7,overall,D0-omit,next_correct_revision,percent,2.379572138364612
+fixed_10_cap_5,7,overall,D0-omit,next_cost,action_units,1.904411645495666
+fixed_10_cap_5,7,overall,D0-omit,next_false_revision,percent,0.555196556528099
+fixed_10_cap_5,7,overall,D0-omit,next_initial_stale,percent,13.875956991215437
+fixed_10_cap_5,7,overall,D0-omit,next_memory_valid,percent,86.12404300878455
+fixed_10_cap_5,7,overall,D0-omit,next_missed_revision,percent,11.496384852850829
+fixed_10_cap_5,7,overall,D0-omit,reference_probe_used,percent,0.0
+fixed_10_cap_5,7,overall,D0-omit,utility,utility_units,1.7186270882261983
+fixed_10_cap_5,7,overall,D2,completed_tasks,expected_completed_tasks,1.7288150371189386
+fixed_10_cap_5,7,overall,D2,cost,action_units,6.143727344308437
+fixed_10_cap_5,7,overall,D2,current_audit,percent,45.2253239073922
+fixed_10_cap_5,7,overall,D2,current_completed,percent,86.92144998483118
+fixed_10_cap_5,7,overall,D2,current_correct_revision,percent,22.797506243939786
+fixed_10_cap_5,7,overall,D2,current_cost,action_units,4.241900767201029
+fixed_10_cap_5,7,overall,D2,current_false_revision,percent,1.5159914508244081
+fixed_10_cap_5,7,overall,D2,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,7,overall,D2,current_missed_revision,percent,5.382489315873458
+fixed_10_cap_5,7,overall,D2,next_audit,percent,7.619264633097543
+fixed_10_cap_5,7,overall,D2,next_completed,percent,85.96005372706267
+fixed_10_cap_5,7,overall,D2,next_correct_revision,percent,2.1080074942928277
+fixed_10_cap_5,7,overall,D2,next_cost,action_units,1.901826577107408
+fixed_10_cap_5,7,overall,D2,next_false_revision,percent,0.527703408388329
+fixed_10_cap_5,7,overall,D2,next_initial_stale,percent,13.794723844026208
+fixed_10_cap_5,7,overall,D2,next_memory_valid,percent,86.20527615597379
+fixed_10_cap_5,7,overall,D2,next_missed_revision,percent,11.686716349733379
+fixed_10_cap_5,7,overall,D2,reference_probe_used,percent,33.22683706070288
+fixed_10_cap_5,7,overall,D2,utility,utility_units,1.7220027209215627
+fixed_10_cap_5,7,overall,Override,completed_tasks,expected_completed_tasks,1.7227428973959593
+fixed_10_cap_5,7,overall,Override,cost,action_units,6.214364192036549
+fixed_10_cap_5,7,overall,Override,current_audit,percent,45.2253239073922
+fixed_10_cap_5,7,overall,Override,current_completed,percent,86.92144998483118
+fixed_10_cap_5,7,overall,Override,current_correct_revision,percent,22.797506243939786
+fixed_10_cap_5,7,overall,Override,current_cost,action_units,4.241900767201029
+fixed_10_cap_5,7,overall,Override,current_false_revision,percent,1.5159914508244081
+fixed_10_cap_5,7,overall,Override,current_initial_stale,percent,28.179995559813243
+fixed_10_cap_5,7,overall,Override,current_missed_revision,percent,5.382489315873458
+fixed_10_cap_5,7,overall,Override,next_audit,percent,13.676424493604413
+fixed_10_cap_5,7,overall,Override,next_completed,percent,85.35283975476476
+fixed_10_cap_5,7,overall,Override,next_correct_revision,percent,3.4640516654758473
+fixed_10_cap_5,7,overall,Override,next_cost,action_units,1.97246342483552
+fixed_10_cap_5,7,overall,Override,next_false_revision,percent,0.9827478198631251
+fixed_10_cap_5,7,overall,Override,next_initial_stale,percent,13.794723844026208
+fixed_10_cap_5,7,overall,Override,next_memory_valid,percent,86.20527615597379
+fixed_10_cap_5,7,overall,Override,next_missed_revision,percent,10.33067217855036
+fixed_10_cap_5,7,overall,Override,reference_probe_used,percent,33.22683706070288
+fixed_10_cap_5,7,overall,Override,utility,utility_units,1.7144137664936676
+fixed_10_cap_5,7,B,D2 minus D0-omit,completed_tasks,expected_completed_tasks,-0.0132808077334664
+fixed_10_cap_5,7,B,D2 minus D0-omit,cost,action_units,0.03214526108552303
+fixed_10_cap_5,7,B,D2 minus D0-omit,current_audit,percentage_points,-1.4753650458547518
+fixed_10_cap_5,7,B,D2 minus D0-omit,current_completed,percentage_points,-0.7634901836184907
+fixed_10_cap_5,7,B,D2 minus D0-omit,current_correct_revision,percentage_points,-0.2444842209846565
+fixed_10_cap_5,7,B,D2 minus D0-omit,current_cost,action_units,0.03184959143363402
+fixed_10_cap_5,7,B,D2 minus D0-omit,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,7,B,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,7,B,D2 minus D0-omit,current_missed_revision,percentage_points,0.2444842209846565
+fixed_10_cap_5,7,B,D2 minus D0-omit,next_audit,percentage_points,-0.8455805260532936
+fixed_10_cap_5,7,B,D2 minus D0-omit,next_completed,percentage_points,-0.5645905897281494
+fixed_10_cap_5,7,B,D2 minus D0-omit,next_correct_revision,percentage_points,-0.8271004317367254
+fixed_10_cap_5,7,B,D2 minus D0-omit,next_cost,action_units,0.0002956696518890055
+fixed_10_cap_5,7,B,D2 minus D0-omit,next_false_revision,percentage_points,0.007341995365417936
+fixed_10_cap_5,7,B,D2 minus D0-omit,next_initial_stale,percentage_points,0.2053667456271114
+fixed_10_cap_5,7,B,D2 minus D0-omit,next_memory_valid,percentage_points,-0.2053667456271114
+fixed_10_cap_5,7,B,D2 minus D0-omit,next_missed_revision,percentage_points,1.0324671773638372
+fixed_10_cap_5,7,B,D2 minus D0-omit,reference_probe_used,percentage_points,35.15230051335118
+fixed_10_cap_5,7,B,D2 minus D0-omit,utility,utility_units,-0.013305281051351127
+fixed_10_cap_5,7,overall,D2 minus D0-omit,completed_tasks,expected_completed_tasks,0.002050134582176827
+fixed_10_cap_5,7,overall,D2 minus D0-omit,cost,action_units,-0.07492877555370735
+fixed_10_cap_5,7,overall,D2 minus D0-omit,current_audit,percentage_points,-8.354450210249444
+fixed_10_cap_5,7,overall,D2 minus D0-omit,current_completed,percentage_points,0.1698578365847071
+fixed_10_cap_5,7,overall,D2 minus D0-omit,current_correct_revision,percentage_points,-0.2734501582103159
+fixed_10_cap_5,7,overall,D2 minus D0-omit,current_cost,action_units,-0.07234370716544948
+fixed_10_cap_5,7,overall,D2 minus D0-omit,current_false_revision,percentage_points,-0.3701562858165462
+fixed_10_cap_5,7,overall,D2 minus D0-omit,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,7,overall,D2 minus D0-omit,current_missed_revision,percentage_points,0.2734501582103159
+fixed_10_cap_5,7,overall,D2 minus D0-omit,next_audit,percentage_points,-0.5766699748107929
+fixed_10_cap_5,7,overall,D2 minus D0-omit,next_completed,percentage_points,0.035155621632975566
+fixed_10_cap_5,7,overall,D2 minus D0-omit,next_correct_revision,percentage_points,-0.2715646440717839
+fixed_10_cap_5,7,overall,D2 minus D0-omit,next_cost,action_units,-0.0025850683882578753
+fixed_10_cap_5,7,overall,D2 minus D0-omit,next_false_revision,percentage_points,-0.02749314813976996
+fixed_10_cap_5,7,overall,D2 minus D0-omit,next_initial_stale,percentage_points,-0.08123314718923348
+fixed_10_cap_5,7,overall,D2 minus D0-omit,next_memory_valid,percentage_points,0.08123314718923348
+fixed_10_cap_5,7,overall,D2 minus D0-omit,next_missed_revision,percentage_points,0.19033149688255038
+fixed_10_cap_5,7,overall,D2 minus D0-omit,reference_probe_used,percentage_points,33.22683706070288
+fixed_10_cap_5,7,overall,D2 minus D0-omit,utility,utility_units,0.003375632695364547
+fixed_10_cap_5,7,B,Override minus D2,completed_tasks,expected_completed_tasks,0.003547565208075227
+fixed_10_cap_5,7,B,Override minus D2,cost,action_units,0.005096801636120968
+fixed_10_cap_5,7,B,Override minus D2,current_audit,percentage_points,0.0
+fixed_10_cap_5,7,B,Override minus D2,current_completed,percentage_points,0.0
+fixed_10_cap_5,7,B,Override minus D2,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,7,B,Override minus D2,current_cost,action_units,0.0
+fixed_10_cap_5,7,B,Override minus D2,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,7,B,Override minus D2,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,7,B,Override minus D2,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,7,B,Override minus D2,next_audit,percentage_points,1.0428947794556298
+fixed_10_cap_5,7,B,Override minus D2,next_completed,percentage_points,0.35475652080752273
+fixed_10_cap_5,7,B,Override minus D2,next_correct_revision,percentage_points,0.9134178537386948
+fixed_10_cap_5,7,B,Override minus D2,next_cost,action_units,0.005096801636120968
+fixed_10_cap_5,7,B,Override minus D2,next_false_revision,percentage_points,0.002798605307930227
+fixed_10_cap_5,7,B,Override minus D2,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,7,B,Override minus D2,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,7,B,Override minus D2,next_missed_revision,percentage_points,-0.9134178537386948
+fixed_10_cap_5,7,B,Override minus D2,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,7,B,Override minus D2,utility,utility_units,0.0035382365237154596
+fixed_10_cap_5,7,overall,Override minus D2,completed_tasks,expected_completed_tasks,-0.0060721397229792
+fixed_10_cap_5,7,overall,Override minus D2,cost,action_units,0.07063684772811187
+fixed_10_cap_5,7,overall,Override minus D2,current_audit,percentage_points,0.0
+fixed_10_cap_5,7,overall,Override minus D2,current_completed,percentage_points,0.0
+fixed_10_cap_5,7,overall,Override minus D2,current_correct_revision,percentage_points,0.0
+fixed_10_cap_5,7,overall,Override minus D2,current_cost,action_units,0.0
+fixed_10_cap_5,7,overall,Override minus D2,current_false_revision,percentage_points,0.0
+fixed_10_cap_5,7,overall,Override minus D2,current_initial_stale,percentage_points,0.0
+fixed_10_cap_5,7,overall,Override minus D2,current_missed_revision,percentage_points,0.0
+fixed_10_cap_5,7,overall,Override minus D2,next_audit,percentage_points,6.05715986050687
+fixed_10_cap_5,7,overall,Override minus D2,next_completed,percentage_points,-0.60721397229792
+fixed_10_cap_5,7,overall,Override minus D2,next_correct_revision,percentage_points,1.3560441711830193
+fixed_10_cap_5,7,overall,Override minus D2,next_cost,action_units,0.07063684772811187
+fixed_10_cap_5,7,overall,Override minus D2,next_false_revision,percentage_points,0.455044411474796
+fixed_10_cap_5,7,overall,Override minus D2,next_initial_stale,percentage_points,0.0
+fixed_10_cap_5,7,overall,Override minus D2,next_memory_valid,percentage_points,0.0
+fixed_10_cap_5,7,overall,Override minus D2,next_missed_revision,percentage_points,-1.3560441711830193
+fixed_10_cap_5,7,overall,Override minus D2,reference_probe_used,percentage_points,0.0
+fixed_10_cap_5,7,overall,Override minus D2,utility,utility_units,-0.007588954427895187

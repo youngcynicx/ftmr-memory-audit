@@ -1,0 +1,512 @@
+{
+  "bootstrap_invalid": 0,
+  "bootstrap_valid": 20000,
+  "completion": {
+    "fixed_5_10": {
+      "D2_minus_D0": {
+        "B": {
+          "estimate": 0.001324653980526217,
+          "interval": [
+            -0.00029102731756322004,
+            0.003226786997791608
+          ]
+        },
+        "overall": {
+          "estimate": 0.0015864666617620162,
+          "interval": [
+            0.0010506578767369012,
+            0.0021967602139014598
+          ]
+        }
+      },
+      "audit_minus_D0": {
+        "B": {
+          "estimate": 0.009519976974565336,
+          "interval": [
+            0.007745899883540051,
+            0.011542657038263345
+          ]
+        },
+        "overall": {
+          "estimate": -0.005425325251524788,
+          "interval": [
+            -0.006461941478520174,
+            -0.004451884156906162
+          ]
+        }
+      },
+      "audit_minus_D2": {
+        "B": {
+          "estimate": 0.00819532299403912,
+          "interval": [
+            0.007383662617009864,
+            0.009010092181542272
+          ]
+        },
+        "overall": {
+          "estimate": -0.0070117919132868115,
+          "interval": [
+            -0.008271414536536686,
+            -0.00584422784970947
+          ]
+        }
+      }
+    },
+    "natural": {
+      "D2_minus_D0": {
+        "B": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "overall": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "audit_minus_D0": {
+        "B": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "overall": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "audit_minus_D2": {
+        "B": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "overall": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "natural_minus_fixed": {
+      "D2_minus_D0": {
+        "B": {
+          "estimate": -0.001324653980526217,
+          "interval": [
+            -0.003226786997791608,
+            0.00029102731756321836
+          ]
+        },
+        "overall": {
+          "estimate": -0.0015864666617620162,
+          "interval": [
+            -0.0021967602139014598,
+            -0.0010506578767369022
+          ]
+        }
+      },
+      "audit_minus_D0": {
+        "B": {
+          "estimate": -0.009519976974565336,
+          "interval": [
+            -0.011542657038263349,
+            -0.007745899883540052
+          ]
+        },
+        "overall": {
+          "estimate": 0.005425325251524788,
+          "interval": [
+            0.0044518841569061605,
+            0.006461941478520174
+          ]
+        }
+      },
+      "audit_minus_D2": {
+        "B": {
+          "estimate": -0.00819532299403912,
+          "interval": [
+            -0.009010092181542272,
+            -0.007383662617009864
+          ]
+        },
+        "overall": {
+          "estimate": 0.0070117919132868115,
+          "interval": [
+            0.005844227849709471,
+            0.008271414536536688
+          ]
+        }
+      }
+    }
+  },
+  "distinct_histories": 72,
+  "eligible": 313,
+  "freeze": "592dcceb8783c83f8c25364d7a6b21508388cb91",
+  "initial_B": {
+    "realized_worlds": 82,
+    "weighted_mass": 66.8079035098798
+  },
+  "model_requests": 0,
+  "natural_arm_means": {
+    "B": {
+      "D0": {
+        "completed_tasks": 1.2843669103126107,
+        "cost": 7.389078623362725,
+        "current_audit": 0.30850015070093667,
+        "current_completed": 0.49293110479604046,
+        "current_correct_revision": 0.277650135630843,
+        "current_cost": 3.6027603999463773,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 1.0,
+        "current_missed_revision": 0.722349864369157,
+        "next_audit": 0.7010062338945671,
+        "next_completed": 0.7914358055165703,
+        "next_correct_revision": 0.5488620272061795,
+        "next_cost": 3.7863182234163477,
+        "next_false_revision": 0.009115953699881201,
+        "next_initial_stale": 0.6867738860700919,
+        "next_memory_valid": 0.3132261139299081,
+        "next_missed_revision": 0.13791185886391244,
+        "reference_probe_used": 0.0,
+        "utility": 1.2813282590793171
+      },
+      "D2": {
+        "completed_tasks": 1.2843669103126107,
+        "cost": 7.389078623362725,
+        "current_audit": 0.30850015070093667,
+        "current_completed": 0.49293110479604046,
+        "current_correct_revision": 0.277650135630843,
+        "current_cost": 3.6027603999463773,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 1.0,
+        "current_missed_revision": 0.722349864369157,
+        "next_audit": 0.7010062338945671,
+        "next_completed": 0.7914358055165703,
+        "next_correct_revision": 0.5488620272061795,
+        "next_cost": 3.7863182234163477,
+        "next_false_revision": 0.009115953699881201,
+        "next_initial_stale": 0.6867738860700919,
+        "next_memory_valid": 0.3132261139299081,
+        "next_missed_revision": 0.13791185886391244,
+        "reference_probe_used": 0.0,
+        "utility": 1.2813282590793171
+      },
+      "audit": {
+        "completed_tasks": 1.2843669103126107,
+        "cost": 7.389078623362725,
+        "current_audit": 0.30850015070093667,
+        "current_completed": 0.49293110479604046,
+        "current_correct_revision": 0.277650135630843,
+        "current_cost": 3.6027603999463773,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 1.0,
+        "current_missed_revision": 0.722349864369157,
+        "next_audit": 0.7010062338945671,
+        "next_completed": 0.7914358055165703,
+        "next_correct_revision": 0.5488620272061795,
+        "next_cost": 3.7863182234163477,
+        "next_false_revision": 0.009115953699881201,
+        "next_initial_stale": 0.6867738860700919,
+        "next_memory_valid": 0.3132261139299081,
+        "next_missed_revision": 0.13791185886391244,
+        "reference_probe_used": 0.0,
+        "utility": 1.2813282590793171
+      }
+    },
+    "overall": {
+      "D0": {
+        "completed_tasks": 1.5478710123783557,
+        "cost": 5.3965547098110696,
+        "current_audit": 0.24600638977635783,
+        "current_completed": 0.6843698890283494,
+        "current_correct_revision": 0.0713744096579299,
+        "current_cost": 2.7758654020758984,
+        "current_false_revision": 0.016670149015643572,
+        "current_initial_stale": 0.2817999555981324,
+        "current_missed_revision": 0.2104255459402025,
+        "next_audit": 0.386320862459901,
+        "next_completed": 0.8635011233500064,
+        "next_correct_revision": 0.20448898496268766,
+        "next_cost": 2.620689307735171,
+        "next_false_revision": 0.015911087916802583,
+        "next_initial_stale": 0.27076038376291073,
+        "next_memory_valid": 0.7292396162370892,
+        "next_missed_revision": 0.06627139880022302,
+        "reference_probe_used": 0.0,
+        "utility": 1.5370106000675403
+      },
+      "D2": {
+        "completed_tasks": 1.5478710123783557,
+        "cost": 5.3965547098110696,
+        "current_audit": 0.24600638977635783,
+        "current_completed": 0.6843698890283494,
+        "current_correct_revision": 0.0713744096579299,
+        "current_cost": 2.7758654020758984,
+        "current_false_revision": 0.016670149015643572,
+        "current_initial_stale": 0.2817999555981324,
+        "current_missed_revision": 0.2104255459402025,
+        "next_audit": 0.386320862459901,
+        "next_completed": 0.8635011233500064,
+        "next_correct_revision": 0.20448898496268766,
+        "next_cost": 2.620689307735171,
+        "next_false_revision": 0.015911087916802583,
+        "next_initial_stale": 0.27076038376291073,
+        "next_memory_valid": 0.7292396162370892,
+        "next_missed_revision": 0.06627139880022302,
+        "reference_probe_used": 0.0,
+        "utility": 1.5370106000675403
+      },
+      "audit": {
+        "completed_tasks": 1.5478710123783557,
+        "cost": 5.3965547098110696,
+        "current_audit": 0.24600638977635783,
+        "current_completed": 0.6843698890283494,
+        "current_correct_revision": 0.0713744096579299,
+        "current_cost": 2.7758654020758984,
+        "current_false_revision": 0.016670149015643572,
+        "current_initial_stale": 0.2817999555981324,
+        "current_missed_revision": 0.2104255459402025,
+        "next_audit": 0.386320862459901,
+        "next_completed": 0.8635011233500064,
+        "next_correct_revision": 0.20448898496268766,
+        "next_cost": 2.620689307735171,
+        "next_false_revision": 0.015911087916802583,
+        "next_initial_stale": 0.27076038376291073,
+        "next_memory_valid": 0.7292396162370892,
+        "next_missed_revision": 0.06627139880022302,
+        "reference_probe_used": 0.0,
+        "utility": 1.5370106000675403
+      }
+    }
+  },
+  "natural_next_local_release": {
+    "B": {
+      "D0": {
+        "4": 0.0327923186484937,
+        "5": 0.9279540919038384,
+        "6": 0.03925358944766887
+      },
+      "D2": {
+        "4": 0.0327923186484937,
+        "5": 0.9279540919038384,
+        "6": 0.03925358944766887
+      },
+      "audit": {
+        "4": 0.0327923186484937,
+        "5": 0.9279540919038384,
+        "6": 0.03925358944766887
+      }
+    },
+    "overall": {
+      "D0": {
+        "4": 0.031113547405919945,
+        "5": 0.827262814728951,
+        "6": 0.14162363786512963
+      },
+      "D2": {
+        "4": 0.031113547405919945,
+        "5": 0.827262814728951,
+        "6": 0.14162363786512963
+      },
+      "audit": {
+        "4": 0.031113547405919945,
+        "5": 0.827262814728951,
+        "6": 0.14162363786512963
+      }
+    }
+  },
+  "natural_opposing_directions": {
+    "D2_minus_D0": {
+      "denominator": 313,
+      "distinct": 0,
+      "distinct_denominator": 72,
+      "interval": [
+        0.0,
+        0.012124230316929798
+      ],
+      "worlds": 0
+    },
+    "audit_minus_D2": {
+      "denominator": 313,
+      "distinct": 0,
+      "distinct_denominator": 72,
+      "interval": [
+        0.0,
+        0.012124230316929798
+      ],
+      "worlds": 0
+    }
+  },
+  "natural_other_mean_differences": {
+    "D2_minus_D0": {
+      "B": {
+        "completed_tasks": 0.0,
+        "cost": 0.0,
+        "current_audit": 0.0,
+        "current_completed": 0.0,
+        "current_correct_revision": 0.0,
+        "current_cost": 0.0,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": 0.0,
+        "next_audit": 0.0,
+        "next_completed": 0.0,
+        "next_correct_revision": 0.0,
+        "next_cost": 0.0,
+        "next_false_revision": 0.0,
+        "next_initial_stale": 0.0,
+        "next_memory_valid": 0.0,
+        "next_missed_revision": 0.0,
+        "reference_probe_used": 0.0,
+        "utility": 0.0
+      },
+      "overall": {
+        "completed_tasks": 0.0,
+        "cost": 0.0,
+        "current_audit": 0.0,
+        "current_completed": 0.0,
+        "current_correct_revision": 0.0,
+        "current_cost": 0.0,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": 0.0,
+        "next_audit": 0.0,
+        "next_completed": 0.0,
+        "next_correct_revision": 0.0,
+        "next_cost": 0.0,
+        "next_false_revision": 0.0,
+        "next_initial_stale": 0.0,
+        "next_memory_valid": 0.0,
+        "next_missed_revision": 0.0,
+        "reference_probe_used": 0.0,
+        "utility": 0.0
+      }
+    },
+    "audit_minus_D0": {
+      "B": {
+        "completed_tasks": 0.0,
+        "cost": 0.0,
+        "current_audit": 0.0,
+        "current_completed": 0.0,
+        "current_correct_revision": 0.0,
+        "current_cost": 0.0,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": 0.0,
+        "next_audit": 0.0,
+        "next_completed": 0.0,
+        "next_correct_revision": 0.0,
+        "next_cost": 0.0,
+        "next_false_revision": 0.0,
+        "next_initial_stale": 0.0,
+        "next_memory_valid": 0.0,
+        "next_missed_revision": 0.0,
+        "reference_probe_used": 0.0,
+        "utility": 0.0
+      },
+      "overall": {
+        "completed_tasks": 0.0,
+        "cost": 0.0,
+        "current_audit": 0.0,
+        "current_completed": 0.0,
+        "current_correct_revision": 0.0,
+        "current_cost": 0.0,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": 0.0,
+        "next_audit": 0.0,
+        "next_completed": 0.0,
+        "next_correct_revision": 0.0,
+        "next_cost": 0.0,
+        "next_false_revision": 0.0,
+        "next_initial_stale": 0.0,
+        "next_memory_valid": 0.0,
+        "next_missed_revision": 0.0,
+        "reference_probe_used": 0.0,
+        "utility": 0.0
+      }
+    },
+    "audit_minus_D2": {
+      "B": {
+        "completed_tasks": 0.0,
+        "cost": 0.0,
+        "current_audit": 0.0,
+        "current_completed": 0.0,
+        "current_correct_revision": 0.0,
+        "current_cost": 0.0,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": 0.0,
+        "next_audit": 0.0,
+        "next_completed": 0.0,
+        "next_correct_revision": 0.0,
+        "next_cost": 0.0,
+        "next_false_revision": 0.0,
+        "next_initial_stale": 0.0,
+        "next_memory_valid": 0.0,
+        "next_missed_revision": 0.0,
+        "reference_probe_used": 0.0,
+        "utility": 0.0
+      },
+      "overall": {
+        "completed_tasks": 0.0,
+        "cost": 0.0,
+        "current_audit": 0.0,
+        "current_completed": 0.0,
+        "current_correct_revision": 0.0,
+        "current_cost": 0.0,
+        "current_false_revision": 0.0,
+        "current_initial_stale": 0.0,
+        "current_missed_revision": 0.0,
+        "next_audit": 0.0,
+        "next_completed": 0.0,
+        "next_correct_revision": 0.0,
+        "next_cost": 0.0,
+        "next_false_revision": 0.0,
+        "next_initial_stale": 0.0,
+        "next_memory_valid": 0.0,
+        "next_missed_revision": 0.0,
+        "reference_probe_used": 0.0,
+        "utility": 0.0
+      }
+    }
+  },
+  "natural_trigger": {
+    "B_probability": 0.0,
+    "overall_probability": 0.0,
+    "p_B_given_trigger": null,
+    "positive_distinct": 0,
+    "positive_worlds": 0
+  },
+  "new_worlds": 0,
+  "parent": "f062f71729f86dd6f443f985929d2723fd5ce28b",
+  "supports_natural_mean_tradeoff": false,
+  "trigger_shift": {
+    "completion_contributions": {
+      "B": {
+        "earlier_D2_action_changed": -0.00819532299403912
+      },
+      "overall": {
+        "earlier_D2_action_changed": 0.00701179191328681
+      }
+    },
+    "world_weighted_path_counts": {
+      "earlier_D2_action_changed": 782
+    }
+  },
+  "worlds": 1200
+}

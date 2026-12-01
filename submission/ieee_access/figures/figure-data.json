@@ -1,0 +1,115 @@
+{
+  "budget_mechanism": {
+    "A": {
+      "ordinary_task5_audit": 0.3591465579997834,
+      "probe": 0.0,
+      "trigger": 0.0
+    },
+    "B": {
+      "ordinary_task5_audit": 0.19228812039525256,
+      "probe": 0.6134185303514377,
+      "trigger": 0.10321177098929617
+    },
+    "fixed_5_10": {
+      "ordinary_task5_audit": 0.19644890806103738,
+      "probe": 0.6134185303514377,
+      "trigger": 0.10518940321043024
+    },
+    "natural": {
+      "ordinary_task5_audit": 0.386320862459901,
+      "probe": 0.0,
+      "trigger": 0.0
+    }
+  },
+  "cohort": {
+    "actual_B": 82,
+    "eligible": 313,
+    "histories": 72,
+    "worlds": 1200
+  },
+  "factorial_summary_sha256": "7b1db1565f304ccacfeaf17e88ac766b8b275760422394f35acab497a7a01c9b",
+  "forest": {
+    "fixed_5_10": {
+      "B": {
+        "estimate": 0.00819532299403912,
+        "interval": [
+          0.007383662617009864,
+          0.009010092181542272
+        ]
+      },
+      "overall": {
+        "estimate": -0.0070117919132868115,
+        "interval": [
+          -0.008271414536536686,
+          -0.00584422784970947
+        ]
+      }
+    },
+    "natural": {
+      "B": {
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "overall": {
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "natural_staircase_percent": [
+    {
+      "local": 3,
+      "purchase": 0.0,
+      "trigger": 0.0
+    },
+    {
+      "local": 4,
+      "purchase": 0.0,
+      "trigger": 0.0
+    },
+    {
+      "local": 5,
+      "purchase": 61.34185303514377,
+      "trigger": 10.321177098929617
+    },
+    {
+      "local": 6,
+      "purchase": 38.977635782747605,
+      "trigger": 7.120232040502343
+    },
+    {
+      "local": 7,
+      "purchase": 31.948881789137378,
+      "trigger": 6.092622479031165
+    },
+    {
+      "local": 15,
+      "purchase": 16.523728373022365,
+      "trigger": 0.0
+    },
+    {
+      "local": 20,
+      "purchase": 26.28524127590447,
+      "trigger": 0.7398899746265737
+    }
+  ],
+  "trigger_fixed": {
+    "B_contribution_to_overall": 0.001749240727853242,
+    "B_weight_sum": 66.80790350987984,
+    "P_B_and_T": 0.004880819194229056,
+    "P_B_given_T": 0.046400293615745984,
+    "P_T": 0.10518940321043024,
+    "P_T_given_B": 0.022867001171018222,
+    "completion_delta_B": 0.008195322994039116,
+    "completion_delta_given_B_and_T": 0.3583908065927735,
+    "completion_delta_given_nonB_and_T": -0.08734080664248063,
+    "completion_delta_overall": -0.007011791913286809,
+    "nonB_contribution_to_overall": -0.008761032641140051
+  }
+}

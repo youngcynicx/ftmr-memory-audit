@@ -1,0 +1,31 @@
+{
+  "adaptive": {
+    "log_loss": 1.4276646863174856,
+    "ordinal": 1,
+    "parameters": {
+      "fast": "0.25",
+      "gain": "1.0",
+      "slow": "0.75"
+    },
+    "rounded_log_loss": 1.427664686317
+  },
+  "dynamic": {
+    "log_loss": 1.4130217455605985,
+    "ordinal": 10,
+    "parameters": {
+      "jam_scale": "1.00",
+      "rule_scale": "1.00"
+    },
+    "rounded_log_loss": 1.413021745561
+  },
+  "multiscale": {
+    "log_loss": 1.4284204692658609,
+    "ordinal": 11,
+    "parameters": {
+      "fast": "0.50",
+      "fast_weight": "0.80",
+      "slow": "0.75"
+    },
+    "rounded_log_loss": 1.428420469266
+  }
+}

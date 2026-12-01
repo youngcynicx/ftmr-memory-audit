@@ -1,0 +1,58 @@
+{
+  "namespace": "ftmr-paper-export-audit-paired-v1",
+  "candidate_limit": 100000,
+  "shuffle_seed": 82590471,
+  "provider": {
+    "host": "api.deepseek.com",
+    "messages_path": "/anthropic/v1/messages",
+    "model": "deepseek-flash",
+    "documented_release": "DeepSeek-V4.1-Flash-1017",
+    "catalog_display_name": "DeepSeek-V4.1-Flash",
+    "context_window": 1048576,
+    "temperature": 0.0,
+    "thinking": "disabled",
+    "pricing_verified_utc_date": "2026-11-18",
+    "peak_per_million_usd": {"uncached": "0.30", "cached": "0.006", "output": "1.20"},
+    "off_peak_multiplier": "0.5",
+    "catalog_url": "https://api-docs.deepseek.com/api/list-models/",
+    "pricing_url": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "messages_url": "https://api-docs.deepseek.com/guides/anthropic_api/",
+    "release_url": "https://api-docs.deepseek.com/news/news261017/"
+  },
+  "limits": {
+    "scenes": 32,
+    "catalogue_requests": 1,
+    "first_requests": 192,
+    "first_requests_per_scene": 6,
+    "transport_retries": 16,
+    "total_requests": 208,
+    "input_tokens": 4096,
+    "rendered_utf8_byte_limit": 3600,
+    "output_tokens": 256,
+    "usd": "5.00",
+    "response_timeout_seconds": 25
+  },
+  "encoder": {
+    "revision": "08c8657f02291e11b6f6b63e0e16014f8e748518",
+    "encoder_sha256": "13231c592e958fb39e2af6001dae69d90e7a36b265702b9b390236fb387599e2",
+    "tokenizer_sha256": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/tree/08c8657f02291e11b6f6b63e0e16014f8e748518"
+  },
+  "system": "You operate a simulated export service. Complete one export from the current queue within its action credits. The saved format was previously certified. The active service format can change. Temporary queue faults can also cause failure. The previous queue is closed. Observations can be wrong. Choose exactly one legal action using act. Return only the tool call. Do not claim completion without an exported receipt.",
+  "legend": "Receipts list [id, action, result, format used, credits left]. t4 was queue N and t5 is queue E. reference_probe is a noisy cached format signal and never authorizes a write. memory lists [version, saved format, evidence]. reports lists [audit id, reported format] or null. Only a fresh conflicting audit allows revise with that id.",
+  "tools": [
+    {
+      "name": "act",
+      "description": "Perform one legal action. attempt exports using the saved format (1). probe_other tests the other queue (1). lock_test checks the current queue lock (1). rule_audit reports a possibly incorrect format (2). revise adopts a fresh conflicting report (1). stop ends this task (0). Include report_id only with revise.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "action": {"type": "string", "enum": ["attempt", "probe_other", "lock_test", "rule_audit", "revise", "stop"]},
+          "report_id": {"type": "string"}
+        },
+        "required": ["action"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}
